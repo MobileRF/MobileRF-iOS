@@ -7,23 +7,341 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0023D40B17582405E708B71F /* vauno_en8822c.c in Sources */ = {isa = PBXBuildFile; fileRef = E863413F18A7DB735C455F07 /* vauno_en8822c.c */; };
+		002CFE25E996395826F7D5A8 /* audiovox_pro_oe3b.c in Sources */ = {isa = PBXBuildFile; fileRef = BC8E49701EE4CF71B9E4465F /* audiovox_pro_oe3b.c */; };
+		016C0A22ADFD89D706EAA117 /* hcs362.c in Sources */ = {isa = PBXBuildFile; fileRef = CCFD09FC7288B3994B263F9B /* hcs362.c */; };
+		01B06298CE7CBCCBEBCE1D4A /* logger.c in Sources */ = {isa = PBXBuildFile; fileRef = 22E30D29C882EA28AD1A0C1C /* logger.c */; };
+		0215CC1CB3B1FCAAEA6F3443 /* tpms_imars_t240.c in Sources */ = {isa = PBXBuildFile; fileRef = EFD62AEDC0983094D9E3A6F6 /* tpms_imars_t240.c */; };
+		04099273DDCB4F83316B26A4 /* mic6sc2_car_remote.c in Sources */ = {isa = PBXBuildFile; fileRef = C8F3F25640FD43D03DAE5622 /* mic6sc2_car_remote.c */; };
+		0449CEBDA9D040D70EB5096E /* oria_wa150km.c in Sources */ = {isa = PBXBuildFile; fileRef = 94EC0D9AD8608497502FA6F5 /* oria_wa150km.c */; };
+		051B353280832003F1C0F524 /* lacrosse_ws7000.c in Sources */ = {isa = PBXBuildFile; fileRef = 21A8DDBF9EE46CC349DB9E12 /* lacrosse_ws7000.c */; };
+		0709787FB62A11B435B6BFAA /* regency_fan.c in Sources */ = {isa = PBXBuildFile; fileRef = 486A9959602A416086832C99 /* regency_fan.c */; };
+		07813C6A6DF92D8179ED2BEC /* code_alarm_car_remote.c in Sources */ = {isa = PBXBuildFile; fileRef = F985554FEAB97CAF2E6ECC3C /* code_alarm_car_remote.c */; };
+		07FB575E381ED3AC9D97AC3A /* ctt_life_power_hybrid.c in Sources */ = {isa = PBXBuildFile; fileRef = 8C0FBBF8C0AFE1014FDE94FF /* ctt_life_power_hybrid.c */; };
+		08D0937F6236EEFE9FAA5103 /* kingheight_5107.c in Sources */ = {isa = PBXBuildFile; fileRef = 81261FA39C08937363D82091 /* kingheight_5107.c */; };
+		0AA56BAFAAC39E5B080856B9 /* tpms_renault.c in Sources */ = {isa = PBXBuildFile; fileRef = 972B9EBACB3F190E2915B010 /* tpms_renault.c */; };
+		0AFB7CFD8BF68333CFC68FBF /* silvercrest.c in Sources */ = {isa = PBXBuildFile; fileRef = 95115C9D4A5B414404C83FE7 /* silvercrest.c */; };
+		0B9F22B4312DA8DE3CB01510 /* mcpower_kinetic.c in Sources */ = {isa = PBXBuildFile; fileRef = 90CA8682FAFE39F9EE6662E8 /* mcpower_kinetic.c */; };
+		0E095E80E8B69349CAC01B38 /* fineoffset.c in Sources */ = {isa = PBXBuildFile; fileRef = 38B0059654369B9FA67FA639 /* fineoffset.c */; };
+		0E7BEEB6EBF09BB7C9977AD8 /* tpms_jansite_solar.c in Sources */ = {isa = PBXBuildFile; fileRef = 473D102CCED1629214D97C32 /* tpms_jansite_solar.c */; };
+		0ECD3F260DCD1D07679ED166 /* tfa_pool_thermometer.c in Sources */ = {isa = PBXBuildFile; fileRef = 0A481610D249F2DFF456193B /* tfa_pool_thermometer.c */; };
+		0F9701568FDC74B6A89D7744 /* govee_h5059.c in Sources */ = {isa = PBXBuildFile; fileRef = 64B2FE8F9738F6D485E31044 /* govee_h5059.c */; };
+		0FBB26718F5495867B14C2BA /* flowis.c in Sources */ = {isa = PBXBuildFile; fileRef = 535A2CCE55469A1B6614939D /* flowis.c */; };
+		0FCAB370946A117CCB43E1DE /* marlec_solar.c in Sources */ = {isa = PBXBuildFile; fileRef = 4F5FD794D6B0BDE71D548B60 /* marlec_solar.c */; };
+		10B343DEDAF542891EBC7F76 /* digitech_xc0324.c in Sources */ = {isa = PBXBuildFile; fileRef = 1373E27F75EE93DF11E9AA6B /* digitech_xc0324.c */; };
+		12EE40694E2FBBAD3B74E414 /* arexx_ml.c in Sources */ = {isa = PBXBuildFile; fileRef = 9EA5A8BA86C3D62144A3DEC1 /* arexx_ml.c */; };
+		13CA64618399797D23A29D51 /* steelmate.c in Sources */ = {isa = PBXBuildFile; fileRef = A99482FDF1D6A9C1FD989960 /* steelmate.c */; };
+		15659DF0F57C63228C0420A4 /* springfield.c in Sources */ = {isa = PBXBuildFile; fileRef = 71C154543B5FA9920E36DCE0 /* springfield.c */; };
+		15A03362FEB688A6409B0869 /* thermopro_tp211b.c in Sources */ = {isa = PBXBuildFile; fileRef = F3C64B97EC925544D430EB38 /* thermopro_tp211b.c */; };
+		15C339759CA7A294C2C28773 /* gt_tmbbq05.c in Sources */ = {isa = PBXBuildFile; fileRef = 9BDBC52631BC673A772DCEA9 /* gt_tmbbq05.c */; };
+		15C3C5DA1D787D65CB353D7C /* govee_h5310.c in Sources */ = {isa = PBXBuildFile; fileRef = 8E597C98075F06EF468E6A55 /* govee_h5310.c */; };
+		161A5CC867AC3DBCC5DA1A27 /* ambient_weather.c in Sources */ = {isa = PBXBuildFile; fileRef = 760CDC05C657F5C62CB8F6BD /* ambient_weather.c */; };
+		170554A27C283710DC0964AE /* wec2103.c in Sources */ = {isa = PBXBuildFile; fileRef = C2F8DB4E90BE7470A9C951F8 /* wec2103.c */; };
+		17620482CB232C00F9A4AF57 /* auriol_ahfl.c in Sources */ = {isa = PBXBuildFile; fileRef = 6073CF609A19594F622106BE /* auriol_ahfl.c */; };
+		176C1A9A8E2F34BC40E464A2 /* revolt_nc5462.c in Sources */ = {isa = PBXBuildFile; fileRef = 11869D142285B721DFFB16A6 /* revolt_nc5462.c */; };
+		17977ED1322B1DA0A7F16C63 /* cavius.c in Sources */ = {isa = PBXBuildFile; fileRef = A7475B117ACFF1F2AF94885B /* cavius.c */; };
+		199E3E84499422F9F53B54CC /* x10_sec.c in Sources */ = {isa = PBXBuildFile; fileRef = 85FFC4212C6C527DC76B3DAC /* x10_sec.c */; };
+		19B156792C065646EEF33104 /* chrysler_car_remote.c in Sources */ = {isa = PBXBuildFile; fileRef = 8C78234C3A9D40550BA5F470 /* chrysler_car_remote.c */; };
+		1A862E1123CE5D1D1ACE7819 /* rainpoint.c in Sources */ = {isa = PBXBuildFile; fileRef = B466627D092F5A736C799A25 /* rainpoint.c */; };
+		1ABA6A35ACA45C0BA84A2864 /* oregon_scientific_sl109h.c in Sources */ = {isa = PBXBuildFile; fileRef = 68928D02DF324198DA673906 /* oregon_scientific_sl109h.c */; };
+		1C0345AA7112534E1B81A692 /* quhwa.c in Sources */ = {isa = PBXBuildFile; fileRef = A621ACBB7C573C54C184EF9D /* quhwa.c */; };
+		1E4D4F6D7DB57F55F6A1AA6A /* silver_spring_mesh.c in Sources */ = {isa = PBXBuildFile; fileRef = 4C62B1C9FDD88978AF1EC7B4 /* silver_spring_mesh.c */; };
+		1E7330157160C678AF843DE3 /* watts_vision.c in Sources */ = {isa = PBXBuildFile; fileRef = E0A09405340BE246F40B58AA /* watts_vision.c */; };
+		1ED83D1206B9332A34C924AB /* current_cost.c in Sources */ = {isa = PBXBuildFile; fileRef = 51057E236DF5B452CB90D652 /* current_cost.c */; };
+		1F14142E66E269D0271D3EAB /* simplisafe.c in Sources */ = {isa = PBXBuildFile; fileRef = 513A8704EFEA1AB80FE7225D /* simplisafe.c */; };
+		1F4F67F0583B6CF193992FEE /* fineoffset_wh46.c in Sources */ = {isa = PBXBuildFile; fileRef = 93CDD7C5D7A1B180160FF93F /* fineoffset_wh46.c */; };
+		1F80645110DE8DE4BFB063AF /* alps_fwb1u545.c in Sources */ = {isa = PBXBuildFile; fileRef = 3AF6EE727AC5563372E89F6E /* alps_fwb1u545.c */; };
+		1FC8F2F6530808E625FE222B /* dsc.c in Sources */ = {isa = PBXBuildFile; fileRef = 0CB23742C962430D14298103 /* dsc.c */; };
+		1FFF216CCF369E5F7EE0FF6C /* solight_te44.c in Sources */ = {isa = PBXBuildFile; fileRef = 5EC728E0DAD8DE6CE34F364C /* solight_te44.c */; };
+		20AE69B4020DCC691907D333 /* bresser_lightning.c in Sources */ = {isa = PBXBuildFile; fileRef = 3C0B2D2282067392EE196B85 /* bresser_lightning.c */; };
 		2258A5F02B29ED491F42C9F1 /* Desk.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63BF85D95FABB7DCB4D73B0B /* Desk.swift */; };
+		23BAFEA98A4712C371113478 /* geo_minim.c in Sources */ = {isa = PBXBuildFile; fileRef = E571BFF7CD81F4546AEDEDDF /* geo_minim.c */; };
+		24C0203F3CCAB5C24368CE6D /* inkbird_ith20r.c in Sources */ = {isa = PBXBuildFile; fileRef = D76CBD645D157FEBC6EC4A33 /* inkbird_ith20r.c */; };
+		24C18739B6DECE33BF8D0BFE /* gasmate_ba1008.c in Sources */ = {isa = PBXBuildFile; fileRef = 4CCFFCA11C2934D99182A5FE /* gasmate_ba1008.c */; };
+		252664C11FD09F1532E259AA /* lacrosse_tx34.c in Sources */ = {isa = PBXBuildFile; fileRef = E108EE086FE0089647223536 /* lacrosse_tx34.c */; };
+		28F55FF27CCF208392F734D3 /* watts_wfht_rf.c in Sources */ = {isa = PBXBuildFile; fileRef = 26AFC47189D3B8014C86D7DA /* watts_wfht_rf.c */; };
+		294E05135A024CB9E077E638 /* honeywell_cm921.c in Sources */ = {isa = PBXBuildFile; fileRef = EB75BF3A20833A2B976E2B6E /* honeywell_cm921.c */; };
+		2A5EDE08AE9647F494100BCC /* rojaflex.c in Sources */ = {isa = PBXBuildFile; fileRef = A2B1B3D42F45B2F564C7F823 /* rojaflex.c */; };
+		2B697B35E13053126AB686FA /* generic_remote.c in Sources */ = {isa = PBXBuildFile; fileRef = 47E90D61A7B50BA6F2C8FDD1 /* generic_remote.c */; };
+		2B784ACFA93CBE139541E4F4 /* thermopro_tx7b.c in Sources */ = {isa = PBXBuildFile; fileRef = CDE236B0881B3A580F0E0415 /* thermopro_tx7b.c */; };
+		2C71BF45588EFCAB9D6D5F64 /* tpms_citroen.c in Sources */ = {isa = PBXBuildFile; fileRef = 0C46F4F9D0BBD24FC64F283A /* tpms_citroen.c */; };
+		2C78A7EE09F7B13C42510873 /* abmt.c in Sources */ = {isa = PBXBuildFile; fileRef = 7C42E2516A3A7C89EE6A6D36 /* abmt.c */; };
+		2D3ACA9E322C1E3263FB5446 /* renault_keyfob.c in Sources */ = {isa = PBXBuildFile; fileRef = E33D2D705754C176E70A6608 /* renault_keyfob.c */; };
+		2DC7C065103A16F6FD4FF64C /* maverick_et73.c in Sources */ = {isa = PBXBuildFile; fileRef = CF59B7A432AB86EF827899A0 /* maverick_et73.c */; };
+		2E1A593CB2F95AC35DB2678E /* martec_mplcd.c in Sources */ = {isa = PBXBuildFile; fileRef = 172D8AFB7A3D6CF2434BACB4 /* martec_mplcd.c */; };
+		2E317246BD180CD1C25FB5FC /* sharp_spc775.c in Sources */ = {isa = PBXBuildFile; fileRef = 8154F90D9FD087D880332144 /* sharp_spc775.c */; };
+		2E838CDE3DB8062F4860FFCB /* neptune_r900.c in Sources */ = {isa = PBXBuildFile; fileRef = 36D0E1F38A243D71CCDA7C0F /* neptune_r900.c */; };
+		2EDF109CCD23089F1DAA1DFD /* telldus_ft0385r.c in Sources */ = {isa = PBXBuildFile; fileRef = 13F98F816CBE99443827F744 /* telldus_ft0385r.c */; };
+		2F1F31F63AA898163E05C959 /* srsmith_pool_srs_2c_tx.c in Sources */ = {isa = PBXBuildFile; fileRef = B978A5EC8334400F4CC6ED08 /* srsmith_pool_srs_2c_tx.c */; };
+		2FA16CF8D02A57837E40CEB6 /* gangqi.c in Sources */ = {isa = PBXBuildFile; fileRef = 2EEFD7939989525D9C616981 /* gangqi.c */; };
+		302976115CBC751F91ED8366 /* tr_502msv.c in Sources */ = {isa = PBXBuildFile; fileRef = 2561955A43012E908281BFDA /* tr_502msv.c */; };
+		3107401D2F4E8BAB652E11C5 /* philips_aj3650.c in Sources */ = {isa = PBXBuildFile; fileRef = 5278602B8ACDB7BBDF77102B /* philips_aj3650.c */; };
+		32096391ED136AA75BF4DDEC /* blyss.c in Sources */ = {isa = PBXBuildFile; fileRef = CAC8E082607DEA74D2FD5A44 /* blyss.c */; };
+		334638DFF0315DE3E9AF39F1 /* fineoffset_wh31l.c in Sources */ = {isa = PBXBuildFile; fileRef = 2109ACBD33EB847DF85DD025 /* fineoffset_wh31l.c */; };
+		338DE4D2D552BBB8346A6F6E /* ec3k.c in Sources */ = {isa = PBXBuildFile; fileRef = FAA7B537390DE333FCB54420 /* ec3k.c */; };
+		33E0C8753890AA275F42F63F /* telco_remote.c in Sources */ = {isa = PBXBuildFile; fileRef = 248C160E50B54229DC7CB671 /* telco_remote.c */; };
+		3415D87DB60056936783D522 /* netatmo_thw.c in Sources */ = {isa = PBXBuildFile; fileRef = 54ED760939D2913974CE64D7 /* netatmo_thw.c */; };
+		341659D989BD56089F7615EB /* generic_motion.c in Sources */ = {isa = PBXBuildFile; fileRef = 145E2396BFCD281629B6323F /* generic_motion.c */; };
+		34310E5A00978D98CF11A280 /* lacrosse_tx35.c in Sources */ = {isa = PBXBuildFile; fileRef = 5C075F321216720FEF527AC1 /* lacrosse_tx35.c */; };
+		35D5E1B82FAA286BA84B3ACD /* data.c in Sources */ = {isa = PBXBuildFile; fileRef = 3BC7075D2A9AF200608E1BBA /* data.c */; };
+		3699268C93B347A918BEC63A /* tpms_gear_hive.c in Sources */ = {isa = PBXBuildFile; fileRef = D48360A1B4136F74ACBC5022 /* tpms_gear_hive.c */; };
+		36DA849AF4BE518439604AB4 /* decoder_bridge.c in Sources */ = {isa = PBXBuildFile; fileRef = 8B9A1CB8166DB6FD6ADF11F5 /* decoder_bridge.c */; };
+		36F78470F74C8ABECA5C0488 /* bresser_st1005h.c in Sources */ = {isa = PBXBuildFile; fileRef = 476BC4E1B4BDB9E8AFAB1586 /* bresser_st1005h.c */; };
+		3707D23ACF495905D62AC402 /* atlantic_hp270.c in Sources */ = {isa = PBXBuildFile; fileRef = D18DB8286CE911A887E901EE /* atlantic_hp270.c */; };
+		379C94A15F8BCEF16C131AB5 /* oil_smart.c in Sources */ = {isa = PBXBuildFile; fileRef = E953C0B860DBC896FCDBCACD /* oil_smart.c */; };
+		37A73FA00CD65D442295F009 /* acurite.c in Sources */ = {isa = PBXBuildFile; fileRef = 8BFD8CC678B9199D60830DF7 /* acurite.c */; };
+		3836162B5F06969E42A94CC0 /* atech_ws308.c in Sources */ = {isa = PBXBuildFile; fileRef = CCA027757983427720F06B34 /* atech_ws308.c */; };
+		392F26F15CDD0F5C6925E19C /* opus_xt300.c in Sources */ = {isa = PBXBuildFile; fileRef = D2C63DF18AABE93FF38B9C2F /* opus_xt300.c */; };
+		3A6AB45476B2C36F628FBB3D /* oil_watchman.c in Sources */ = {isa = PBXBuildFile; fileRef = 02A30E87D2D5A4BF82D884DD /* oil_watchman.c */; };
 		3B5D5AA00DBBB5F35BE2BF66 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 684434AF0C0A423B72C77DD0 /* Foundation.framework */; };
+		3C057F2BCA27D379896CF97C /* schraeder.c in Sources */ = {isa = PBXBuildFile; fileRef = 42917F61C9E18220A19219E1 /* schraeder.c */; };
+		3C8137DCC972516F3F3AE27F /* ecoeye.c in Sources */ = {isa = PBXBuildFile; fileRef = E63720BF51012EF30EE1021F /* ecoeye.c */; };
+		3CC6E50785816D210F55519D /* efth800.c in Sources */ = {isa = PBXBuildFile; fileRef = 14C2A65EA180AEA74091C8B0 /* efth800.c */; };
+		3D65E37D5D8F4365EDB32DD0 /* lacrosse_ws6868.c in Sources */ = {isa = PBXBuildFile; fileRef = 137FCEC09DDB4413CE531A73 /* lacrosse_ws6868.c */; };
+		3E98A68C5BA44F5BBA5290B3 /* baldr_therm.c in Sources */ = {isa = PBXBuildFile; fileRef = 7882D036FBD0B2A5416D0E4A /* baldr_therm.c */; };
+		3EA85C55986FBDFEF58C64C6 /* auriol_aft77b2.c in Sources */ = {isa = PBXBuildFile; fileRef = 8EB195751EF0B8A7CA4D7436 /* auriol_aft77b2.c */; };
+		3EB0CA1B0331BD2102E4D709 /* badger_orion_endpoint.c in Sources */ = {isa = PBXBuildFile; fileRef = 6CEB6F155114388A69A0EBEF /* badger_orion_endpoint.c */; };
+		419CBA90DC7401CD7337CB25 /* tpms_bmw_g3.c in Sources */ = {isa = PBXBuildFile; fileRef = 1D6B4C8725D7001723A0FB65 /* tpms_bmw_g3.c */; };
+		42B8086BBA0B05B03822CE70 /* tpms_sefis_m3.c in Sources */ = {isa = PBXBuildFile; fileRef = 357A15D3033F05AB803B4635 /* tpms_sefis_m3.c */; };
+		4439B1A40549C5D0B8BB8762 /* s3318p.c in Sources */ = {isa = PBXBuildFile; fileRef = 87A6ED46C33D4A69E62E4A49 /* s3318p.c */; };
+		4486DC6B700E31D76B4602BF /* opel_mokka.c in Sources */ = {isa = PBXBuildFile; fileRef = 4ED7639B33141B1F35228699 /* opel_mokka.c */; };
+		44956876BD7A78B22F0EC260 /* tpms_tyreguard400.c in Sources */ = {isa = PBXBuildFile; fileRef = BFD169E3AB240B8FA23EFAF2 /* tpms_tyreguard400.c */; };
+		45D01990ABC30C53B482007A /* wt0124.c in Sources */ = {isa = PBXBuildFile; fileRef = DDFADF1D4241DC3A972CAAF7 /* wt0124.c */; };
+		45F7EDCA498C4F0B98B198A0 /* gm_car_remote.c in Sources */ = {isa = PBXBuildFile; fileRef = 43095516080FE31CB445F9A8 /* gm_car_remote.c */; };
+		462D5B78221C9E32938E5897 /* rfxmeter.c in Sources */ = {isa = PBXBuildFile; fileRef = 98AE1F85AE02241E239925F3 /* rfxmeter.c */; };
+		4650A185ED516CCC2C405692 /* thermopro_tp11.c in Sources */ = {isa = PBXBuildFile; fileRef = 8024A57CB8123EB17506D377 /* thermopro_tp11.c */; };
+		46C11ADA089973CD14C9AD3C /* chamberlain_cwpirc.c in Sources */ = {isa = PBXBuildFile; fileRef = 107D9CBEA9364994DCED8F65 /* chamberlain_cwpirc.c */; };
+		478844A8F0901A998A7434DA /* apator_metra_erm30.c in Sources */ = {isa = PBXBuildFile; fileRef = F228EAE0CE3A6AB64C5A0EBB /* apator_metra_erm30.c */; };
+		4937D93DC02C5F88E3D59A23 /* hormann.c in Sources */ = {isa = PBXBuildFile; fileRef = 9DA347CAAE245797078EEBCB /* hormann.c */; };
+		4A2CA6E632D02160F5C573C0 /* wt450.c in Sources */ = {isa = PBXBuildFile; fileRef = A31DA7636D884180BE549004 /* wt450.c */; };
+		4BA7B2F7023DD57071974F48 /* honeywell_wdb.c in Sources */ = {isa = PBXBuildFile; fileRef = DA607D1D9A4A5F84796FAFFA /* honeywell_wdb.c */; };
+		4C1C6EE8D63C4250D3487653 /* ht680.c in Sources */ = {isa = PBXBuildFile; fileRef = 5053874A576861ECEB37F698 /* ht680.c */; };
+		4C2D8615507162FEED134E4F /* hcs361.c in Sources */ = {isa = PBXBuildFile; fileRef = 124C45AC0B5C5D3F92D6101A /* hcs361.c */; };
+		4C54C92752C143D83AB47B92 /* x10_rf.c in Sources */ = {isa = PBXBuildFile; fileRef = 6A517914EFE6B945819A0A69 /* x10_rf.c */; };
+		4C5D3933AD5B001D9D55195D /* revolt_zx7717.c in Sources */ = {isa = PBXBuildFile; fileRef = B95AEDD0B939DA4FE11CE868 /* revolt_zx7717.c */; };
+		4DBFA04674F6EE5447072ED2 /* fsl_scoreboard.c in Sources */ = {isa = PBXBuildFile; fileRef = 3C3014B7BA42A615B26F057F /* fsl_scoreboard.c */; };
+		4DC778D62BB6C1A91ED0F125 /* tfa_30_390x.c in Sources */ = {isa = PBXBuildFile; fileRef = 2DD2FCE61B04EA9EEBF90665 /* tfa_30_390x.c */; };
+		4FDAC0F82C160C9B947F219F /* tfa_twin_plus_30.3049.c in Sources */ = {isa = PBXBuildFile; fileRef = C0218681250B3E4D5AB26FE4 /* tfa_twin_plus_30.3049.c */; };
+		51746AC8B1624ADA4AC08080 /* tpms_ave.c in Sources */ = {isa = PBXBuildFile; fileRef = F337D81B2136F363D3BC4498 /* tpms_ave.c */; };
+		5221F4B9F7028A5075E393CC /* rubicson_48659.c in Sources */ = {isa = PBXBuildFile; fileRef = 2EC8342682EE2CD31CD48C9A /* rubicson_48659.c */; };
+		52BD5204900BCC780F5CD191 /* abuf.c in Sources */ = {isa = PBXBuildFile; fileRef = 660D309800097BB0EC74F267 /* abuf.c */; };
+		531FB96735B28D1BEF1EA591 /* lacrosse_breezepro.c in Sources */ = {isa = PBXBuildFile; fileRef = 729E13A00DF11934836AA27C /* lacrosse_breezepro.c */; };
+		541F24673162C013FF8DC196 /* tpms_porsche.c in Sources */ = {isa = PBXBuildFile; fileRef = D8957939219CED3C27D85849 /* tpms_porsche.c */; };
+		5495EB9094576F0DDB88386C /* fineoffset_wh1050.c in Sources */ = {isa = PBXBuildFile; fileRef = AFA1980A29CA2AA81CBB6B4C /* fineoffset_wh1050.c */; };
+		551C95047F903DBAACB4DC7D /* generic_temperature_sensor.c in Sources */ = {isa = PBXBuildFile; fileRef = 8AC6CCB73A68A85D8BE80F1A /* generic_temperature_sensor.c */; };
+		55523C2E763C30C32168F9B5 /* emontx.c in Sources */ = {isa = PBXBuildFile; fileRef = 8C8B6519E5E35F6D3C7A5286 /* emontx.c */; };
+		562A299D8A8B40E7CBAF39A6 /* pulse_slicer.c in Sources */ = {isa = PBXBuildFile; fileRef = 532DCFA2B3E58EFCE0639162 /* pulse_slicer.c */; };
+		5751FC8CED7A29EE0EBA9FF0 /* tfa_30_3221.c in Sources */ = {isa = PBXBuildFile; fileRef = 73B076ED2BF56A2204E7F693 /* tfa_30_3221.c */; };
+		57629576CE68472FD9079C64 /* tpms_bmw.c in Sources */ = {isa = PBXBuildFile; fileRef = 3773F3080784356AD0DE40EE /* tpms_bmw.c */; };
+		5762E9753913ADFBF7DBFE8A /* lacrosse_wr1.c in Sources */ = {isa = PBXBuildFile; fileRef = 58F5CD7DF030E950389B68EB /* lacrosse_wr1.c */; };
+		58212F53DD15CC4081F33E87 /* tpms_honda.c in Sources */ = {isa = PBXBuildFile; fileRef = E7237E1D1EA91A505474C5A1 /* tpms_honda.c */; };
+		58602E4A58FA770BEF18F685 /* visonic_powercode.c in Sources */ = {isa = PBXBuildFile; fileRef = 893E6FAC2B04F7B11FCD44FE /* visonic_powercode.c */; };
+		5866B78AA1C21C05664C73E4 /* fineoffset_ws90.c in Sources */ = {isa = PBXBuildFile; fileRef = 298BF61FA74080E13DB6A7CB /* fineoffset_ws90.c */; };
+		58B61268800169B470C7BFD0 /* tpms_jansite_ty588.c in Sources */ = {isa = PBXBuildFile; fileRef = 3A6D236F8179DD0E3D746862 /* tpms_jansite_ty588.c */; };
+		5C30C2D7BBC24C5C51850234 /* tpms_truck.c in Sources */ = {isa = PBXBuildFile; fileRef = 8265F64D5DD5B7E5879F001E /* tpms_truck.c */; };
+		5CE51281B6D1818EF20B982F /* alecto.c in Sources */ = {isa = PBXBuildFile; fileRef = 292C95EB7945DE504A6A8326 /* alecto.c */; };
+		5CE8E161E8E066C7D6A59304 /* sainlogic_sa8.c in Sources */ = {isa = PBXBuildFile; fileRef = F08802F6ADADE5BDD9BBD135 /* sainlogic_sa8.c */; };
 		5CEE6F7F38064412A9405279 /* Compatibility.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A824AE70997CED4AFE1DCE9 /* Compatibility.swift */; };
+		5D79B82B8331339BCF060046 /* lacrosse_r1.c in Sources */ = {isa = PBXBuildFile; fileRef = 24DEAAB4526E611E4A6D332E /* lacrosse_r1.c */; };
+		5F522EF66AC6780E7E48B0DF /* ft004b.c in Sources */ = {isa = PBXBuildFile; fileRef = 435AA249070E94E03A8D72A2 /* ft004b.c */; };
+		600320727F022DE50A80F771 /* typhur_sync_gold.c in Sources */ = {isa = PBXBuildFile; fileRef = AA565F6EDC96986B2B35D4ED /* typhur_sync_gold.c */; };
+		60C46F9C6713C0B4E0355EE8 /* fineoffset_ws85.c in Sources */ = {isa = PBXBuildFile; fileRef = 7DE0869E51E775E84070C8B7 /* fineoffset_ws85.c */; };
+		642AF6F23A1ACC0595981C9D /* ert_idm.c in Sources */ = {isa = PBXBuildFile; fileRef = B2ED5B45580089B365BB0D92 /* ert_idm.c */; };
+		6515515AE13EA5A631738ECC /* mueller_hotrod.c in Sources */ = {isa = PBXBuildFile; fileRef = 753F9AC9EF0F0D43BBCED7F2 /* mueller_hotrod.c */; };
+		654151EB4D321CA65F343642 /* oregon_scientific_v1.c in Sources */ = {isa = PBXBuildFile; fileRef = 6389E4C78E5D496F0E860369 /* oregon_scientific_v1.c */; };
+		65CA7E77AAF68B53BA4B6F06 /* nexa.c in Sources */ = {isa = PBXBuildFile; fileRef = 9B94476E1E32835A844AEBF0 /* nexa.c */; };
+		660722CC058B46D06285EC30 /* tpms_schrader_motorcycle.c in Sources */ = {isa = PBXBuildFile; fileRef = F659E43E0407034E8EF644AC /* tpms_schrader_motorcycle.c */; };
+		6618B6C14A58EB50422C7F06 /* honeywell.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B8CD5FC9C3B8E5BB157FD51 /* honeywell.c */; };
+		6709FBB82244E36961A275EC /* paradox_magellan.c in Sources */ = {isa = PBXBuildFile; fileRef = 8DE9F3A77DA7DD11DBCCE8CC /* paradox_magellan.c */; };
+		6727CEF91167BC5AD5449234 /* missil_ml0757.c in Sources */ = {isa = PBXBuildFile; fileRef = B19C7F735AF642CC4A2EB2A2 /* missil_ml0757.c */; };
+		68E2A35967C1F828AEC218D6 /* en2058.c in Sources */ = {isa = PBXBuildFile; fileRef = C20FB3C77501AB8DBDC1F6EF /* en2058.c */; };
+		68ED8A8B7CC0B46EDF9D3402 /* tpms_valvecap_solar.c in Sources */ = {isa = PBXBuildFile; fileRef = 239DB803E0AC00CDAC6D10CD /* tpms_valvecap_solar.c */; };
+		69B0410DDB80DA2E9F312487 /* newkaku.c in Sources */ = {isa = PBXBuildFile; fileRef = 5D94C240EA400BC2A96E1411 /* newkaku.c */; };
+		6A1B8198C826D8E265C87ADB /* vion_c6500.c in Sources */ = {isa = PBXBuildFile; fileRef = 0D9087CE2E684B1D5AF38BF0 /* vion_c6500.c */; };
 		6AEC885455D4CDF30DA36821 /* mobilerf.bin in Resources */ = {isa = PBXBuildFile; fileRef = 462F34215657DFF50F9B241F /* mobilerf.bin */; };
+		6B000E48D11F106C9380C095 /* rainpoint_hcs012arf.c in Sources */ = {isa = PBXBuildFile; fileRef = 538A308BD2CD4A96BBFF8366 /* rainpoint_hcs012arf.c */; };
+		6B2A5D35DB111F930F438E2E /* watts_thermostat.c in Sources */ = {isa = PBXBuildFile; fileRef = 9DC8196D2C55E1C612E18128 /* watts_thermostat.c */; };
+		6BA27637C64DFE6199EB5271 /* interlogix.c in Sources */ = {isa = PBXBuildFile; fileRef = 94210668F8231150EF5BF1A1 /* interlogix.c */; };
+		6C7E4BA87E0682A04DB81836 /* cotech_36_7959.c in Sources */ = {isa = PBXBuildFile; fileRef = 3A99786BA099618DFDE2921C /* cotech_36_7959.c */; };
+		6C9F3017EF950A339FA0291A /* scmplus.c in Sources */ = {isa = PBXBuildFile; fileRef = EFCF1E9B6ABC1BBF6B63755B /* scmplus.c */; };
 		6CDDC58EE802345A66BFAB91 /* Offline.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B61E858CC327AA4510574F1 /* Offline.swift */; };
+		6E93EF931409A9134C7145C3 /* tpms_hyundai_vdo.c in Sources */ = {isa = PBXBuildFile; fileRef = BB6E4E0918A0B4161617F540 /* tpms_hyundai_vdo.c */; };
+		703AE949126C64ED1119B61C /* ttx201.c in Sources */ = {isa = PBXBuildFile; fileRef = 3A74A0C5BB2A8B3A4EF19A83 /* ttx201.c */; };
+		712D1AEA35A123F3823B6169 /* lacrosse_tx22uit.c in Sources */ = {isa = PBXBuildFile; fileRef = AC830B63EBC74E4500FB9765 /* lacrosse_tx22uit.c */; };
+		71DD15EAACB3EA824C859FFC /* emos_e6016.c in Sources */ = {isa = PBXBuildFile; fileRef = 91D23A166A1F96BE9031C604 /* emos_e6016.c */; };
+		727D15539614C7B1C6CD19D0 /* ecowitt.c in Sources */ = {isa = PBXBuildFile; fileRef = 69B7C61A0329715A2E1FD263 /* ecowitt.c */; };
+		72FE10876914E8B9CC89F360 /* elster_power_meter.c in Sources */ = {isa = PBXBuildFile; fileRef = E7C865D562D2C1B8C8B58694 /* elster_power_meter.c */; };
+		73A93D8858768820BCF85E46 /* bitbuffer.c in Sources */ = {isa = PBXBuildFile; fileRef = 070C3E88843271F0AB4B2983 /* bitbuffer.c */; };
+		73EF16B8EBC4DCBFB40C80A1 /* oregon_scientific_wmr500.c in Sources */ = {isa = PBXBuildFile; fileRef = BFCBBBE6B8DB56211A4A267F /* oregon_scientific_wmr500.c */; };
 		740945A09EAFA2362AD9252C /* Protocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AFF884F89F3012982CF0581 /* Protocol.swift */; };
+		742C237836D7F3DD1AE4B507 /* efergy_optical.c in Sources */ = {isa = PBXBuildFile; fileRef = 2DB76EDD86F466DAA7DDC2AF /* efergy_optical.c */; };
+		76179EF56FCF8191F8B1C770 /* thermopro_tp12.c in Sources */ = {isa = PBXBuildFile; fileRef = 4C9EB5A4B63EE611862EDFCE /* thermopro_tp12.c */; };
+		76687EB5C7AD2EB71B25D8C4 /* efergy_e2_classic.c in Sources */ = {isa = PBXBuildFile; fileRef = 6B433FE536407C0406A8D642 /* efergy_e2_classic.c */; };
+		7669BB39A65315A543327A6B /* yale_hsa.c in Sources */ = {isa = PBXBuildFile; fileRef = 4F90A29C7E4ECFE3AE237253 /* yale_hsa.c */; };
+		7684E3140D5D0C11D142B1BB /* fineoffset_wh43.c in Sources */ = {isa = PBXBuildFile; fileRef = 1EF5307DD4178FAB10A69611 /* fineoffset_wh43.c */; };
+		77ABE77300D1FD8F38428DAF /* fineoffset_wh55.c in Sources */ = {isa = PBXBuildFile; fileRef = 30D4822B2B6A2E3F10392D37 /* fineoffset_wh55.c */; };
+		77ECD48A8021F5B7FA7B2F3D /* thermopro_tp28b.c in Sources */ = {isa = PBXBuildFile; fileRef = 881302682DDB0CC91D890A0F /* thermopro_tp28b.c */; };
+		7A136E0518BA12C59B03D917 /* esun_en2053.c in Sources */ = {isa = PBXBuildFile; fileRef = AD715FF697C595A067DE696A /* esun_en2053.c */; };
 		7AE8BEF691E784B0891EB637 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 684434AF0C0A423B72C77DD0 /* Foundation.framework */; };
+		7B15AE10AA53E22B5CF55694 /* deltadore_x3d.c in Sources */ = {isa = PBXBuildFile; fileRef = 033AA10B6CA3D9886228DFE4 /* deltadore_x3d.c */; };
+		7BF4CDE2AB0958F18B9ED258 /* elsner_solexa.c in Sources */ = {isa = PBXBuildFile; fileRef = A3BEFDA89631ECBC18DF8B36 /* elsner_solexa.c */; };
+		80BDB06CE97DE64E382161E0 /* emos_e6016_rain.c in Sources */ = {isa = PBXBuildFile; fileRef = 7B967590158AEE1E0112A77C /* emos_e6016_rain.c */; };
+		835493CD623D6B356866FEBA /* tpms_eezrv.c in Sources */ = {isa = PBXBuildFile; fileRef = 44E0C91A3B2FFD2C9D90E9F4 /* tpms_eezrv.c */; };
+		8399B77836816BCFC19D4571 /* risco_agility.c in Sources */ = {isa = PBXBuildFile; fileRef = ABB529043E8557505806238B /* risco_agility.c */; };
+		83D27F64304D103724105363 /* gt_wt_03.c in Sources */ = {isa = PBXBuildFile; fileRef = CCBA989ABFD96CFBC94D582B /* gt_wt_03.c */; };
+		84A6C5E0E585EED6EBC2EBAA /* auriol_hg04641a.c in Sources */ = {isa = PBXBuildFile; fileRef = 81BF6FC016E38A6146903E70 /* auriol_hg04641a.c */; };
+		858D15B4281A5B997F502996 /* omni.c in Sources */ = {isa = PBXBuildFile; fileRef = F45A5E9E28AA9C405F8FC7B6 /* omni.c */; };
+		85BE6816609F4EDB60CD80D0 /* thermopro_tp82xb.c in Sources */ = {isa = PBXBuildFile; fileRef = 72DF6715DF0E8434E9FF1D08 /* thermopro_tp82xb.c */; };
+		85FD49921D166A7496C93630 /* thermor.c in Sources */ = {isa = PBXBuildFile; fileRef = C8777B9398C628E5D0BB97D2 /* thermor.c */; };
+		8662082809EC827475E2C47D /* fineoffset_wn35.c in Sources */ = {isa = PBXBuildFile; fileRef = D4C4AD29860688013DA320F7 /* fineoffset_wn35.c */; };
+		86F8494B1FD9B530DD2AB28A /* rubicson_pool_48942.c in Sources */ = {isa = PBXBuildFile; fileRef = 6724D644B20E18FB1DC7A8FD /* rubicson_pool_48942.c */; };
+		8878A4A3561A91CC32410834 /* rubicson.c in Sources */ = {isa = PBXBuildFile; fileRef = 9E2888DA858CC479727C9D34 /* rubicson.c */; };
+		896A72CF4ED7AB7B3DB1771E /* vevor_7in1.c in Sources */ = {isa = PBXBuildFile; fileRef = DD05E6B84016D68300ED8DD6 /* vevor_7in1.c */; };
+		8AD8CD9351293512F319D225 /* tpms_jansite_ty468.c in Sources */ = {isa = PBXBuildFile; fileRef = 66327EC379604C4C0B3CC00E /* tpms_jansite_ty468.c */; };
+		8B036E675B7CC34552E4A1BF /* ws2032.c in Sources */ = {isa = PBXBuildFile; fileRef = F92C39F59C10CFC8BEE25793 /* ws2032.c */; };
+		8C9FEB7EADCED3F012E24A9B /* oil_watchman_advanced.c in Sources */ = {isa = PBXBuildFile; fileRef = 483623BB977FA8FD5B3EFB9C /* oil_watchman_advanced.c */; };
+		8D7AFF0350D72F52322B27A1 /* watchman_plus.c in Sources */ = {isa = PBXBuildFile; fileRef = 18D1763F101139454C66C122 /* watchman_plus.c */; };
+		8D9AB5F21358932D970F8F6C /* tpms_elantra2012.c in Sources */ = {isa = PBXBuildFile; fileRef = 3C9B1F73288FCFD3316C1D61 /* tpms_elantra2012.c */; };
+		8DAEBF987C55DCFF08270EC0 /* schou_72543_rain.c in Sources */ = {isa = PBXBuildFile; fileRef = 4998C6CD23474FB1B755AE37 /* schou_72543_rain.c */; };
+		8EC64FBFCB6069A2C7DD2D8B /* tpms_nissan.c in Sources */ = {isa = PBXBuildFile; fileRef = 2E3D5F9EB1050C4A31320C86 /* tpms_nissan.c */; };
+		8EC916F3F45D8132C5E34C6E /* oregon_scientific.c in Sources */ = {isa = PBXBuildFile; fileRef = 2B0853BD174C7C8402FA4EE6 /* oregon_scientific.c */; };
+		8ED47508C96E08A50CA79B8A /* ts_ft002.c in Sources */ = {isa = PBXBuildFile; fileRef = 29776835CA58473B408A89A1 /* ts_ft002.c */; };
+		8ED6FB14A25BE62A8D37D7DC /* radiohead_ask.c in Sources */ = {isa = PBXBuildFile; fileRef = C53CF95CBEC448803343AC2B /* radiohead_ask.c */; };
+		8EE462BC3E9B2A932989AC67 /* malibu_surfband.c in Sources */ = {isa = PBXBuildFile; fileRef = CEAEFC650045E6B064182B9D /* malibu_surfband.c */; };
 		8F881424AF5AF0C18626CA74 /* redgreen.jsonl in Resources */ = {isa = PBXBuildFile; fileRef = 0AB5B56DFAFF3FA3C0BE7A25 /* redgreen.jsonl */; };
+		8FDCBB61DEDB82F90D2247A2 /* tpms_pmv107j.c in Sources */ = {isa = PBXBuildFile; fileRef = 178DB81CE0603CAD3B3491EC /* tpms_pmv107j.c */; };
+		9268AE49A9C6FCA8C78F802A /* bresser_6in1.c in Sources */ = {isa = PBXBuildFile; fileRef = 317148A33ED8FB8A863F595F /* bresser_6in1.c */; };
+		93AADBB8BA65ADA5E0CB7D82 /* tpms_mercedes_benz.c in Sources */ = {isa = PBXBuildFile; fileRef = 02DF0BD3C8A2CEB2AD963B51 /* tpms_mercedes_benz.c */; };
+		941B1E66A10276143D2B6932 /* thermor_a6n_132tx.c in Sources */ = {isa = PBXBuildFile; fileRef = F7294872BC95C9C1463B4C52 /* thermor_a6n_132tx.c */; };
+		955D5A19F9AAFD148271CD5F /* maverick_et73x.c in Sources */ = {isa = PBXBuildFile; fileRef = 3D6F0DD3BAA1BED96DC0384C /* maverick_et73x.c */; };
+		95703E76FE35A2EAB92B0D95 /* tfa_marbella.c in Sources */ = {isa = PBXBuildFile; fileRef = 91621EC840145848895AF674 /* tfa_marbella.c */; };
+		96001E7F88289F555870DA6C /* cmr113.c in Sources */ = {isa = PBXBuildFile; fileRef = 30B3DCA416755EE49C94D79F /* cmr113.c */; };
+		9706A68ED70EE3812FE17267 /* wg_pb12v1.c in Sources */ = {isa = PBXBuildFile; fileRef = 69375785F4C0177CC7B3A23B /* wg_pb12v1.c */; };
+		973BA4A08980784699451E3D /* power_smart.c in Sources */ = {isa = PBXBuildFile; fileRef = F9E9ABED7181E89F7A886561 /* power_smart.c */; };
+		973E4A2AB375708D059A00F6 /* hcs200.c in Sources */ = {isa = PBXBuildFile; fileRef = A51F111A4701104985AD3441 /* hcs200.c */; };
+		9821A05E76628D410CF1BC41 /* philips_aj7010.c in Sources */ = {isa = PBXBuildFile; fileRef = 5E50CEB8AF3A1711C2EBBAB0 /* philips_aj7010.c */; };
+		9861AB3BEC0097F6F188F36F /* wssensor.c in Sources */ = {isa = PBXBuildFile; fileRef = D51022AA4E7DC86B6BE7E1CD /* wssensor.c */; };
+		98BC2719E82C33449838C674 /* olympia_9571.c in Sources */ = {isa = PBXBuildFile; fileRef = E71DE70F4E378B4D76A10A2B /* olympia_9571.c */; };
+		994B89B87DDACC741F0919CB /* holman_ws5029.c in Sources */ = {isa = PBXBuildFile; fileRef = 3EF4A9CAE8491EED5DAE9174 /* holman_ws5029.c */; };
+		99957A69F11EDFCDAA0C12F7 /* companion_wtr001.c in Sources */ = {isa = PBXBuildFile; fileRef = C31B81F9F59F26A40878AD01 /* companion_wtr001.c */; };
+		9CE747F7EA7F564E46648184 /* eberle_instat868r1.c in Sources */ = {isa = PBXBuildFile; fileRef = A42FC4FA0C6FA05F0110CCE7 /* eberle_instat868r1.c */; };
+		9CE8770768EA96D0AE383E51 /* tfa_30_3307.c in Sources */ = {isa = PBXBuildFile; fileRef = 1559BC5CF1645C3AAA36F160 /* tfa_30_3307.c */; };
+		9D4EED34FFA3E75A71599710 /* wallarge_cltx001.c in Sources */ = {isa = PBXBuildFile; fileRef = DBF018F0041BDB4160B993BD /* wallarge_cltx001.c */; };
+		9E404F283454CE8C5856979D /* somfy_rts.c in Sources */ = {isa = PBXBuildFile; fileRef = C964E44EB260B51872988CF3 /* somfy_rts.c */; };
+		9EDF90119D9BB054B130490D /* archos_tbh.c in Sources */ = {isa = PBXBuildFile; fileRef = 76D15D6F86FEE768A1F35BE3 /* archos_tbh.c */; };
+		A06288DB386B742F3EFBA9FA /* prologue.c in Sources */ = {isa = PBXBuildFile; fileRef = 3532ABF6533529E03737464E /* prologue.c */; };
+		A0E3ABBB40684105BC0C12AB /* tpms_ford.c in Sources */ = {isa = PBXBuildFile; fileRef = 2FF8F301AFF1B5EB1BC886F3 /* tpms_ford.c */; };
+		A2610C300205713547BDB912 /* danfoss.c in Sources */ = {isa = PBXBuildFile; fileRef = 54B8B99166E97DFB378AAD98 /* danfoss.c */; };
+		A29D58F2B5666B5BEA6EE358 /* tpms_kia.c in Sources */ = {isa = PBXBuildFile; fileRef = D575C5640ED090EB32436E8D /* tpms_kia.c */; };
+		A4105E980B512C2B9422544D /* siemens_5wy72xx.c in Sources */ = {isa = PBXBuildFile; fileRef = B7166E21CD58A000BA9D7A92 /* siemens_5wy72xx.c */; };
+		A509F1A91B10B26159C598C9 /* tpms_airpuxem.c in Sources */ = {isa = PBXBuildFile; fileRef = BB06D9E16DCFB1E872F69E91 /* tpms_airpuxem.c */; };
 		A7083C25F170A67326B780A6 /* Stage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BABFDF768400063F2FAE286D /* Stage.swift */; };
+		A71026D75270C65AFCA07853 /* geevon.c in Sources */ = {isa = PBXBuildFile; fileRef = EF0AC9937993A9D3FB399F56 /* geevon.c */; };
+		A7394C3E72DEAD0EC372B2A1 /* tpms_smartire.c in Sources */ = {isa = PBXBuildFile; fileRef = 3C05FB45E802AFE3C223C03F /* tpms_smartire.c */; };
+		A7C4260587953FADA92835F1 /* auriol_hg02832.c in Sources */ = {isa = PBXBuildFile; fileRef = 2A1369E9A6D480E537DBCBD3 /* auriol_hg02832.c */; };
+		A8028733ED83F688339A8D0E /* vaillant_vrt340f.c in Sources */ = {isa = PBXBuildFile; fileRef = ABD6480888FAFCE2EDE6161B /* vaillant_vrt340f.c */; };
+		AB35EEF2371591C8AFDA65CF /* fineoffset_wh45.c in Sources */ = {isa = PBXBuildFile; fileRef = B6A5CFCD023BDADC519E17D3 /* fineoffset_wh45.c */; };
+		AB9BC0A6D5909D5D6B3BFBE2 /* ibis_beacon.c in Sources */ = {isa = PBXBuildFile; fileRef = E7CA255D7C906048DC6C4CEB /* ibis_beacon.c */; };
+		AC2AC2257C8F5960DBC959CD /* ge_coloreffects.c in Sources */ = {isa = PBXBuildFile; fileRef = 3EE31D943D8BF7B44EEF62B3 /* ge_coloreffects.c */; };
+		AEC6F5E6DFA8A0C25CFA2E81 /* esic_emt7110.c in Sources */ = {isa = PBXBuildFile; fileRef = 7B28030A538004853CD5F714 /* esic_emt7110.c */; };
+		AF7ED7700821D0EB8F9803CE /* oil_standard.c in Sources */ = {isa = PBXBuildFile; fileRef = 262546B23BBDEBF92E054177 /* oil_standard.c */; };
+		B0DBD866A2E920A4824324A5 /* funkbus.c in Sources */ = {isa = PBXBuildFile; fileRef = 1EE1AD0DC900AC54644FD47B /* funkbus.c */; };
+		B120B5D89DD7C790934E013F /* ecodhome.c in Sources */ = {isa = PBXBuildFile; fileRef = DD7BD97CEA5B7D58F3364C05 /* ecodhome.c */; };
+		B1A772D4BCF1FF07758C52CE /* norgo.c in Sources */ = {isa = PBXBuildFile; fileRef = 060CB631B4E662892EE26E95 /* norgo.c */; };
+		B1D2A4156E9BFEB58287D97D /* davis_vp1.c in Sources */ = {isa = PBXBuildFile; fileRef = D8916239754A86702784E618 /* davis_vp1.c */; };
+		B44CEE0FE627839AD8CDB710 /* florabest.c in Sources */ = {isa = PBXBuildFile; fileRef = 8C010F08F59C7E3BE679629D /* florabest.c */; };
+		B45E7218A567D4C5106D0E58 /* bresser_7in1.c in Sources */ = {isa = PBXBuildFile; fileRef = 3BD7F6AEFDAA84042E788B1F /* bresser_7in1.c */; };
+		B4651F2D9C3E08BE4FA20BF8 /* lacrosse_tx141x.c in Sources */ = {isa = PBXBuildFile; fileRef = D2865D3295B42582B1EC3000 /* lacrosse_tx141x.c */; };
 		B4B410C986E6D92A3614203A /* Archive.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48C74459E40C913557258D22 /* Archive.swift */; };
+		B6D372937A679A7CA122D5CF /* lacrosse_tx31u.c in Sources */ = {isa = PBXBuildFile; fileRef = 9BCF3A1F34D6190FC0B269FE /* lacrosse_tx31u.c */; };
+		B6DD6599EC8356F6F2277794 /* ambientweather_wh31e.c in Sources */ = {isa = PBXBuildFile; fileRef = 18BA699A55FA743CAB1EBBEB /* ambientweather_wh31e.c */; };
+		B6F373F9DE649F0D70F96AAB /* homelead_hg9901.c in Sources */ = {isa = PBXBuildFile; fileRef = 25D8C856BFBE48CB63B30240 /* homelead_hg9901.c */; };
+		B7627C0B901AA7B77EA97F42 /* proove.c in Sources */ = {isa = PBXBuildFile; fileRef = 8E8696CFEE130FF60C6B46DC /* proove.c */; };
+		BA17FA62A33BB68B0B8D9BFD /* compat_time.c in Sources */ = {isa = PBXBuildFile; fileRef = BB450F5FD2DCD71B1B1134CB /* compat_time.c */; };
+		BA190C773BBD23A393652E90 /* badger_water.c in Sources */ = {isa = PBXBuildFile; fileRef = 9A321DBA3CE99816AFD6199B /* badger_water.c */; };
+		BA7A5F1D1129E4A8AEAF8A83 /* m_bus.c in Sources */ = {isa = PBXBuildFile; fileRef = E0F50E3DEC9E44890B5F1B24 /* m_bus.c */; };
+		BAD703B58C05B348EEA9D2B3 /* bresser_5in1.c in Sources */ = {isa = PBXBuildFile; fileRef = E541CC56453A024B0F826644 /* bresser_5in1.c */; };
+		BC15107C8DF6A54F55656A3F /* fineoffset_wh1080.c in Sources */ = {isa = PBXBuildFile; fileRef = 1C27D45178A3AC84731C3A18 /* fineoffset_wh1080.c */; };
+		BC470BFDB9CB72041A1B03A8 /* davis_vantage.c in Sources */ = {isa = PBXBuildFile; fileRef = 004FAA691330C856FCAF9A84 /* davis_vantage.c */; };
+		BC7A9CE5A4407D5F31907A9E /* proflame2.c in Sources */ = {isa = PBXBuildFile; fileRef = 55D0E231482FA5FBBCB1598B /* proflame2.c */; };
+		BE29B327FD5757E557AC1380 /* jasco.c in Sources */ = {isa = PBXBuildFile; fileRef = F74ABD590360F99530191E34 /* jasco.c */; };
+		BF16C92878B39E4E2285F80C /* tfa_30_3196.c in Sources */ = {isa = PBXBuildFile; fileRef = 401C9ADC60FA578C510E8F1A /* tfa_30_3196.c */; };
+		C0AE37A905ACE532D751E66E /* rfm69_lowpowerlab_moteino.c in Sources */ = {isa = PBXBuildFile; fileRef = D3D8496CB0C6FD8011DE5DDD /* rfm69_lowpowerlab_moteino.c */; };
+		C22CAD20FD55710504DDC122 /* geevon_tx19.c in Sources */ = {isa = PBXBuildFile; fileRef = 4A646183F19ACA9CCDCB30B2 /* geevon_tx19.c */; };
+		C2E0D27227C4871008D7A092 /* compustar_1wg3r.c in Sources */ = {isa = PBXBuildFile; fileRef = 7EF4A6D9392C04D486525E74 /* compustar_1wg3r.c */; };
+		C3021A65C2821212E526EAF6 /* govee_h5112.c in Sources */ = {isa = PBXBuildFile; fileRef = 25963ED3D8854E17783E241E /* govee_h5112.c */; };
+		C5BE4BFCEBCC8D94147E6EBE /* ert_scm.c in Sources */ = {isa = PBXBuildFile; fileRef = E9EB05E4F9848541CBF74FE4 /* ert_scm.c */; };
+		C69D1526A56C5DC15A387948 /* baylan_um1.c in Sources */ = {isa = PBXBuildFile; fileRef = 78DDC9EF63608FF1CB9AC872 /* baylan_um1.c */; };
+		C6FD51724A343716895C676B /* kedsum.c in Sources */ = {isa = PBXBuildFile; fileRef = A1ACCFCD219ED79FABD7A1C1 /* kedsum.c */; };
+		C83B43E87592E159CB1626FF /* emax.c in Sources */ = {isa = PBXBuildFile; fileRef = 1D3F5CE3085F1F4ADDB5D945 /* emax.c */; };
+		C865E9CF58418EDEBC3AAB95 /* bresser_3ch.c in Sources */ = {isa = PBXBuildFile; fileRef = 798B65E98FD9DFF1D25F16B9 /* bresser_3ch.c */; };
+		C8F2AF62B63D8F9BD9C34B0E /* ambientweather_tx8300.c in Sources */ = {isa = PBXBuildFile; fileRef = A9DE8923BBEE45CB42245041 /* ambientweather_tx8300.c */; };
 		C9126EC082BFDEAD36AEBF9C /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3605647992505A3ED4B6F668 /* LibraryView.swift */; };
+		C99879F08A8927A077099C78 /* maverick_xr50.c in Sources */ = {isa = PBXBuildFile; fileRef = 58752A09EDD4BCBD21E1C540 /* maverick_xr50.c */; };
+		C9D7A5802814410016A6DE02 /* forever_young_rth11.c in Sources */ = {isa = PBXBuildFile; fileRef = 150B6067CC0457D17ACB8EAA /* forever_young_rth11.c */; };
+		C9EEF85C10D6298D8A9005BC /* burnhardbbq.c in Sources */ = {isa = PBXBuildFile; fileRef = D327EFAAA53E9A1F8AED1A75 /* burnhardbbq.c */; };
 		CA2A7A1EA3CD1EDFF434F7AD /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = 469D32ABBA68C43447CB1106 /* Player.swift */; };
+		CA90912B9DF43FF31EECBC06 /* tfa_drop_30.3233.c in Sources */ = {isa = PBXBuildFile; fileRef = 4AA90B2DC15022EC7571530C /* tfa_drop_30.3233.c */; };
+		CADDA980393A52132FC6999C /* gridstream.c in Sources */ = {isa = PBXBuildFile; fileRef = C8B22A82F53D6F12A4483632 /* gridstream.c */; };
+		CBE57E53C355369475570FDC /* acurite_01185m.c in Sources */ = {isa = PBXBuildFile; fileRef = 843220555B99089D0EB2183F /* acurite_01185m.c */; };
+		CC7112FE5DC2388CEBAF3CD1 /* maverick_xr30.c in Sources */ = {isa = PBXBuildFile; fileRef = B46021BA851850EA2EBFE0C1 /* maverick_xr30.c */; };
+		CD25E7E94C95C644970DDB92 /* decoder_util.c in Sources */ = {isa = PBXBuildFile; fileRef = ABF3FF48F8D6299AE9EB8567 /* decoder_util.c */; };
+		CE1E28889B3DE4801B573BB4 /* baldr_hcs528arf.c in Sources */ = {isa = PBXBuildFile; fileRef = F8E1D6098A84F7066CAAE513 /* baldr_hcs528arf.c */; };
+		CE3D928F3266C6711386798D /* tpms_abarth124.c in Sources */ = {isa = PBXBuildFile; fileRef = AC0F7658DA4CF0CE47C24BF5 /* tpms_abarth124.c */; };
+		CF14D0BECAFB770D9196C9D6 /* baldr_hcs706.c in Sources */ = {isa = PBXBuildFile; fileRef = F2DE8F554A06435C5C175146 /* baldr_hcs706.c */; };
+		CF30B9392E7C1B4F1CE8195A /* shenzhen_wale_wl_th6r.c in Sources */ = {isa = PBXBuildFile; fileRef = 9FE9643B9956F0EB5E90DBED /* shenzhen_wale_wl_th6r.c */; };
+		CF311B2553BA3188DDBFDEA4 /* cardin.c in Sources */ = {isa = PBXBuildFile; fileRef = 3E8A697C9BF438543F8AC1CD /* cardin.c */; };
+		CF676DAF62D4894E45BC23A0 /* apator_metra_eitn30.c in Sources */ = {isa = PBXBuildFile; fileRef = 3B185364EC7A76EC600FF02C /* apator_metra_eitn30.c */; };
+		CF86A02BFF3FAE8BF2D6B0DB /* tpms_renault_0435r.c in Sources */ = {isa = PBXBuildFile; fileRef = 42F9E772E17B2EE2A714D33B /* tpms_renault_0435r.c */; };
+		D1990C5DA9994889111134E2 /* lacrosse.c in Sources */ = {isa = PBXBuildFile; fileRef = 0C0C19F26CC5DA9767D04695 /* lacrosse.c */; };
+		D28DB081C5640AF134DABF47 /* simplisafe_gen3.c in Sources */ = {isa = PBXBuildFile; fileRef = 495BFC1B01A2CD94E2AED2A6 /* simplisafe_gen3.c */; };
+		D2EA67852007FE2BEB0A3322 /* infactory.c in Sources */ = {isa = PBXBuildFile; fileRef = E4A13DAD5198EAA4E772628F /* infactory.c */; };
+		D3222425335902C13EB89B74 /* fineoffset_wn34.c in Sources */ = {isa = PBXBuildFile; fileRef = 2063FA4EDE133D1801137986 /* fineoffset_wn34.c */; };
+		D38FAF46AF2FF8D5401AF65D /* elero.c in Sources */ = {isa = PBXBuildFile; fileRef = 64BDDF67FC07BB88CBDC80CF /* elero.c */; };
+		D6D33C2D179DC59BAA8F2A36 /* tpms_schrader_fsk.c in Sources */ = {isa = PBXBuildFile; fileRef = 967F000A59D75695E1B910CD /* tpms_schrader_fsk.c */; };
+		D6E55F4F597410998FA1BF10 /* bresser_garden.c in Sources */ = {isa = PBXBuildFile; fileRef = 5512A9FDEE6FAF6894CEED19 /* bresser_garden.c */; };
+		D71271087E0922D536E5109B /* universalfanctrl.c in Sources */ = {isa = PBXBuildFile; fileRef = 07310D52A23913F9350A071A /* universalfanctrl.c */; };
+		DAF235B95EBA9E6557786106 /* calibeur.c in Sources */ = {isa = PBXBuildFile; fileRef = A6B3D7F3AAF5B47D4BD272B3 /* calibeur.c */; };
+		DB51B445970B3009A347D6E4 /* waveman.c in Sources */ = {isa = PBXBuildFile; fileRef = B9DE702C6822695BC4DDA86C /* waveman.c */; };
+		DBF93B006722138EC2958C4B /* bresser_leakage.c in Sources */ = {isa = PBXBuildFile; fileRef = 5BF7CDF1F3B9E6AE241D4DDD /* bresser_leakage.c */; };
+		DC1437595E4463A2FB8D6952 /* tpms_trw.c in Sources */ = {isa = PBXBuildFile; fileRef = 30104F6536B5262E3DB8C0FB /* tpms_trw.c */; };
 		DD118DA640BB87C472C5D4EC /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 684434AF0C0A423B72C77DD0 /* Foundation.framework */; };
+		DEC4CACAC801F1DE27F2AF0E /* marantec.c in Sources */ = {isa = PBXBuildFile; fileRef = 4EABC3BBD5A6D4341FFBF9C7 /* marantec.c */; };
+		E2BAFB3423C49968660483FC /* nexus.c in Sources */ = {isa = PBXBuildFile; fileRef = E630457028524F1DE626083E /* nexus.c */; };
+		E4454B008179AFD22660D50B /* heatmiser_prtw.c in Sources */ = {isa = PBXBuildFile; fileRef = 2149789AE99E7E294650C5C5 /* heatmiser_prtw.c */; };
+		E4D7DA0B596864326825FBE9 /* fineoffset_ws80.c in Sources */ = {isa = PBXBuildFile; fileRef = A49FF6349D62719AF2CE6A90 /* fineoffset_ws80.c */; };
+		E608FBD35A539CE1AE2A94EA /* tfa_14_1504_v2.c in Sources */ = {isa = PBXBuildFile; fileRef = 1327D5C22D38CFF43B550B3E /* tfa_14_1504_v2.c */; };
+		E62091FE88B44A722E8A2ABD /* continental_car_remote.c in Sources */ = {isa = PBXBuildFile; fileRef = 62C6904B4767C6F23A380E05 /* continental_car_remote.c */; };
+		E737B1930AA943715618E1AA /* tpms_toyota.c in Sources */ = {isa = PBXBuildFile; fileRef = 8DEA6FEF841FD344603D2384 /* tpms_toyota.c */; };
+		E7ACE5580A849E927B3B91F1 /* firstalert_onelink.c in Sources */ = {isa = PBXBuildFile; fileRef = 9B2499C9D21974E51C6E4CB1 /* firstalert_onelink.c */; };
+		E890FC26D7440845B537735A /* bit_util.c in Sources */ = {isa = PBXBuildFile; fileRef = B271DD8C4DDC1583A276B0DF /* bit_util.c */; };
+		E94B89771C1E3E9002B4EFD2 /* tpms_careud.c in Sources */ = {isa = PBXBuildFile; fileRef = 6CF0542F2FC24B2F8CBCB296 /* tpms_careud.c */; };
+		ECE8FD31420DC022359BB5AF /* kerui.c in Sources */ = {isa = PBXBuildFile; fileRef = E3EFBC6AD677CC991B4BB50B /* kerui.c */; };
 		ECE92C103AB7DD6EC9FD5087 /* dongguan.json in Resources */ = {isa = PBXBuildFile; fileRef = 4A2B41B885711D30C14B38B5 /* dongguan.json */; };
+		ED3D058E74DF289536FB3591 /* lacrosse_th3.c in Sources */ = {isa = PBXBuildFile; fileRef = EB4BF8EB2A5242DBA9C08397 /* lacrosse_th3.c */; };
+		EDE15D4DC02953E01029BF6E /* gt_wt_02.c in Sources */ = {isa = PBXBuildFile; fileRef = C7C2409D3ADED6FDE1334A50 /* gt_wt_02.c */; };
+		EF3313E4E2212AAB13DF5557 /* ismartalarm.c in Sources */ = {isa = PBXBuildFile; fileRef = D9CE0CDD029356BE518DEAB4 /* ismartalarm.c */; };
 		EFC03C30A9BF1756CC43C9BC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CE3A9E0CA263970ACE01BB45 /* Assets.xcassets */; };
+		F0054F0CBED1748771640950 /* grill_thermometer.c in Sources */ = {isa = PBXBuildFile; fileRef = E9AF4CCE5BFE7D09D0A88223 /* grill_thermometer.c */; };
+		F0E9331FED1148D2B5FB8F52 /* celsia_czc1.c in Sources */ = {isa = PBXBuildFile; fileRef = 52A5DBFD1DFF0D771F3FE585 /* celsia_czc1.c */; };
+		F1DE57D3B9567A92B8B7DB94 /* esperanza_ews.c in Sources */ = {isa = PBXBuildFile; fileRef = 9DF616AAB41247BD0BE01E35 /* esperanza_ews.c */; };
+		F386FA5840650993D9EBF36E /* astrostart_2000.c in Sources */ = {isa = PBXBuildFile; fileRef = 7169785E502102DC65459AA0 /* astrostart_2000.c */; };
+		F3EF2D92145429B438997BDC /* ecowitt_lds01.c in Sources */ = {isa = PBXBuildFile; fileRef = A33CB71F441101C401DB30E1 /* ecowitt_lds01.c */; };
+		F41D05E9E1DED78208334857 /* tpms_gm.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D7D4648ECDA7AC47C79D8A4 /* tpms_gm.c */; };
+		F49F191F207B060936D4D9FD /* auriol_afw2a1.c in Sources */ = {isa = PBXBuildFile; fileRef = 3A8F90EF47D18DE6E1FBF1CF /* auriol_afw2a1.c */; };
+		F5C5E780BCDA976D41F332C6 /* tpms_zeepin.c in Sources */ = {isa = PBXBuildFile; fileRef = 25245A5085680CC3824E01A9 /* tpms_zeepin.c */; };
+		F69F7843D872E37551DE3C6F /* thermopro_tp86xb.c in Sources */ = {isa = PBXBuildFile; fileRef = 61ECEC0DF3212F82E0315387 /* thermopro_tp86xb.c */; };
+		F704E103065CAAA8951AE2E0 /* insteon.c in Sources */ = {isa = PBXBuildFile; fileRef = 77763DA8248C3602E867CABC /* insteon.c */; };
+		F8D6639CCA708FC67E23A88A /* directv.c in Sources */ = {isa = PBXBuildFile; fileRef = D88C6118D7D4AD335A42E133 /* directv.c */; };
+		FA17FF046309DCD0A2AF37A1 /* rosstech_dcu706.c in Sources */ = {isa = PBXBuildFile; fileRef = 4A8F63B658E7175C229C7E24 /* rosstech_dcu706.c */; };
+		FB055C9771C160B804945E9E /* fineoffset_wh52.c in Sources */ = {isa = PBXBuildFile; fileRef = D37C4F1A22B9310C53622008 /* fineoffset_wh52.c */; };
 		FBE1D707122AC0BC92C4494C /* Upgrade.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDF7CF71C917DD0989F3C81E /* Upgrade.swift */; };
 		FBFF6CE578AE52C10FFD4C09 /* Radio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29FC899E8BACD4651735A227 /* Radio.swift */; };
+		FE1174750BED3FB4078AC367 /* lacrossews.c in Sources */ = {isa = PBXBuildFile; fileRef = FB576A7E30F5C5CF8EEC5184 /* lacrossews.c */; };
+		FE2A97C6605A2838E143A72E /* somfy_iohc.c in Sources */ = {isa = PBXBuildFile; fileRef = 2403B41FF794F62FC67A7DA2 /* somfy_iohc.c */; };
+		FE37EBE6EC01F275A5913CB6 /* hideki.c in Sources */ = {isa = PBXBuildFile; fileRef = E53CB6D2082F3EB9B296CBDE /* hideki.c */; };
+		FE96BA8D1B237704502D2870 /* bm5.c in Sources */ = {isa = PBXBuildFile; fileRef = 64EDD8D6AAFCC351BC894B0D /* bm5.c */; };
+		FF149DD50BB48D8271035FA1 /* govee.c in Sources */ = {isa = PBXBuildFile; fileRef = A471F88DA5AA93B9F75A6571 /* govee.c */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -44,24 +362,343 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		004FAA691330C856FCAF9A84 /* davis_vantage.c */ = {isa = PBXFileReference; includeInIndex = 1; name = davis_vantage.c; path = rtl433/davis_vantage.c; sourceTree = "<group>"; };
+		02A30E87D2D5A4BF82D884DD /* oil_watchman.c */ = {isa = PBXFileReference; includeInIndex = 1; name = oil_watchman.c; path = rtl433/oil_watchman.c; sourceTree = "<group>"; };
+		02DF0BD3C8A2CEB2AD963B51 /* tpms_mercedes_benz.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_mercedes_benz.c; path = rtl433/tpms_mercedes_benz.c; sourceTree = "<group>"; };
+		033AA10B6CA3D9886228DFE4 /* deltadore_x3d.c */ = {isa = PBXFileReference; includeInIndex = 1; name = deltadore_x3d.c; path = rtl433/deltadore_x3d.c; sourceTree = "<group>"; };
+		060CB631B4E662892EE26E95 /* norgo.c */ = {isa = PBXFileReference; includeInIndex = 1; name = norgo.c; path = rtl433/norgo.c; sourceTree = "<group>"; };
+		070C3E88843271F0AB4B2983 /* bitbuffer.c */ = {isa = PBXFileReference; includeInIndex = 1; name = bitbuffer.c; path = rtl433/bitbuffer.c; sourceTree = "<group>"; };
+		07310D52A23913F9350A071A /* universalfanctrl.c */ = {isa = PBXFileReference; includeInIndex = 1; name = universalfanctrl.c; path = rtl433/universalfanctrl.c; sourceTree = "<group>"; };
+		0A481610D249F2DFF456193B /* tfa_pool_thermometer.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tfa_pool_thermometer.c; path = rtl433/tfa_pool_thermometer.c; sourceTree = "<group>"; };
 		0AB5B56DFAFF3FA3C0BE7A25 /* redgreen.jsonl */ = {isa = PBXFileReference; includeInIndex = 1; path = redgreen.jsonl; sourceTree = "<group>"; };
+		0C0C19F26CC5DA9767D04695 /* lacrosse.c */ = {isa = PBXFileReference; includeInIndex = 1; name = lacrosse.c; path = rtl433/lacrosse.c; sourceTree = "<group>"; };
+		0C46F4F9D0BBD24FC64F283A /* tpms_citroen.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_citroen.c; path = rtl433/tpms_citroen.c; sourceTree = "<group>"; };
+		0CB23742C962430D14298103 /* dsc.c */ = {isa = PBXFileReference; includeInIndex = 1; name = dsc.c; path = rtl433/dsc.c; sourceTree = "<group>"; };
+		0D9087CE2E684B1D5AF38BF0 /* vion_c6500.c */ = {isa = PBXFileReference; includeInIndex = 1; name = vion_c6500.c; path = rtl433/vion_c6500.c; sourceTree = "<group>"; };
+		107D9CBEA9364994DCED8F65 /* chamberlain_cwpirc.c */ = {isa = PBXFileReference; includeInIndex = 1; name = chamberlain_cwpirc.c; path = rtl433/chamberlain_cwpirc.c; sourceTree = "<group>"; };
+		11869D142285B721DFFB16A6 /* revolt_nc5462.c */ = {isa = PBXFileReference; includeInIndex = 1; name = revolt_nc5462.c; path = rtl433/revolt_nc5462.c; sourceTree = "<group>"; };
+		124C45AC0B5C5D3F92D6101A /* hcs361.c */ = {isa = PBXFileReference; includeInIndex = 1; name = hcs361.c; path = rtl433/hcs361.c; sourceTree = "<group>"; };
+		1327D5C22D38CFF43B550B3E /* tfa_14_1504_v2.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tfa_14_1504_v2.c; path = rtl433/tfa_14_1504_v2.c; sourceTree = "<group>"; };
+		1373E27F75EE93DF11E9AA6B /* digitech_xc0324.c */ = {isa = PBXFileReference; includeInIndex = 1; name = digitech_xc0324.c; path = rtl433/digitech_xc0324.c; sourceTree = "<group>"; };
+		137FCEC09DDB4413CE531A73 /* lacrosse_ws6868.c */ = {isa = PBXFileReference; includeInIndex = 1; name = lacrosse_ws6868.c; path = rtl433/lacrosse_ws6868.c; sourceTree = "<group>"; };
+		13F98F816CBE99443827F744 /* telldus_ft0385r.c */ = {isa = PBXFileReference; includeInIndex = 1; name = telldus_ft0385r.c; path = rtl433/telldus_ft0385r.c; sourceTree = "<group>"; };
+		145E2396BFCD281629B6323F /* generic_motion.c */ = {isa = PBXFileReference; includeInIndex = 1; name = generic_motion.c; path = rtl433/generic_motion.c; sourceTree = "<group>"; };
+		14C2A65EA180AEA74091C8B0 /* efth800.c */ = {isa = PBXFileReference; includeInIndex = 1; name = efth800.c; path = rtl433/efth800.c; sourceTree = "<group>"; };
+		150B6067CC0457D17ACB8EAA /* forever_young_rth11.c */ = {isa = PBXFileReference; includeInIndex = 1; name = forever_young_rth11.c; path = rtl433/forever_young_rth11.c; sourceTree = "<group>"; };
+		1559BC5CF1645C3AAA36F160 /* tfa_30_3307.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tfa_30_3307.c; path = rtl433/tfa_30_3307.c; sourceTree = "<group>"; };
+		172D8AFB7A3D6CF2434BACB4 /* martec_mplcd.c */ = {isa = PBXFileReference; includeInIndex = 1; name = martec_mplcd.c; path = rtl433/martec_mplcd.c; sourceTree = "<group>"; };
+		178DB81CE0603CAD3B3491EC /* tpms_pmv107j.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_pmv107j.c; path = rtl433/tpms_pmv107j.c; sourceTree = "<group>"; };
+		18BA699A55FA743CAB1EBBEB /* ambientweather_wh31e.c */ = {isa = PBXFileReference; includeInIndex = 1; name = ambientweather_wh31e.c; path = rtl433/ambientweather_wh31e.c; sourceTree = "<group>"; };
+		18D1763F101139454C66C122 /* watchman_plus.c */ = {isa = PBXFileReference; includeInIndex = 1; name = watchman_plus.c; path = rtl433/watchman_plus.c; sourceTree = "<group>"; };
+		1C27D45178A3AC84731C3A18 /* fineoffset_wh1080.c */ = {isa = PBXFileReference; includeInIndex = 1; name = fineoffset_wh1080.c; path = rtl433/fineoffset_wh1080.c; sourceTree = "<group>"; };
+		1D3F5CE3085F1F4ADDB5D945 /* emax.c */ = {isa = PBXFileReference; includeInIndex = 1; name = emax.c; path = rtl433/emax.c; sourceTree = "<group>"; };
+		1D6B4C8725D7001723A0FB65 /* tpms_bmw_g3.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_bmw_g3.c; path = rtl433/tpms_bmw_g3.c; sourceTree = "<group>"; };
+		1EE1AD0DC900AC54644FD47B /* funkbus.c */ = {isa = PBXFileReference; includeInIndex = 1; name = funkbus.c; path = rtl433/funkbus.c; sourceTree = "<group>"; };
+		1EF5307DD4178FAB10A69611 /* fineoffset_wh43.c */ = {isa = PBXFileReference; includeInIndex = 1; name = fineoffset_wh43.c; path = rtl433/fineoffset_wh43.c; sourceTree = "<group>"; };
+		2063FA4EDE133D1801137986 /* fineoffset_wn34.c */ = {isa = PBXFileReference; includeInIndex = 1; name = fineoffset_wn34.c; path = rtl433/fineoffset_wn34.c; sourceTree = "<group>"; };
+		2109ACBD33EB847DF85DD025 /* fineoffset_wh31l.c */ = {isa = PBXFileReference; includeInIndex = 1; name = fineoffset_wh31l.c; path = rtl433/fineoffset_wh31l.c; sourceTree = "<group>"; };
+		2149789AE99E7E294650C5C5 /* heatmiser_prtw.c */ = {isa = PBXFileReference; includeInIndex = 1; name = heatmiser_prtw.c; path = rtl433/heatmiser_prtw.c; sourceTree = "<group>"; };
+		21A8DDBF9EE46CC349DB9E12 /* lacrosse_ws7000.c */ = {isa = PBXFileReference; includeInIndex = 1; name = lacrosse_ws7000.c; path = rtl433/lacrosse_ws7000.c; sourceTree = "<group>"; };
+		22E30D29C882EA28AD1A0C1C /* logger.c */ = {isa = PBXFileReference; includeInIndex = 1; name = logger.c; path = rtl433/logger.c; sourceTree = "<group>"; };
+		239DB803E0AC00CDAC6D10CD /* tpms_valvecap_solar.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_valvecap_solar.c; path = rtl433/tpms_valvecap_solar.c; sourceTree = "<group>"; };
+		2403B41FF794F62FC67A7DA2 /* somfy_iohc.c */ = {isa = PBXFileReference; includeInIndex = 1; name = somfy_iohc.c; path = rtl433/somfy_iohc.c; sourceTree = "<group>"; };
+		248C160E50B54229DC7CB671 /* telco_remote.c */ = {isa = PBXFileReference; includeInIndex = 1; name = telco_remote.c; path = rtl433/telco_remote.c; sourceTree = "<group>"; };
+		24DEAAB4526E611E4A6D332E /* lacrosse_r1.c */ = {isa = PBXFileReference; includeInIndex = 1; name = lacrosse_r1.c; path = rtl433/lacrosse_r1.c; sourceTree = "<group>"; };
+		25245A5085680CC3824E01A9 /* tpms_zeepin.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_zeepin.c; path = rtl433/tpms_zeepin.c; sourceTree = "<group>"; };
+		2561955A43012E908281BFDA /* tr_502msv.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tr_502msv.c; path = rtl433/tr_502msv.c; sourceTree = "<group>"; };
+		25963ED3D8854E17783E241E /* govee_h5112.c */ = {isa = PBXFileReference; includeInIndex = 1; name = govee_h5112.c; path = rtl433/govee_h5112.c; sourceTree = "<group>"; };
+		25D8C856BFBE48CB63B30240 /* homelead_hg9901.c */ = {isa = PBXFileReference; includeInIndex = 1; name = homelead_hg9901.c; path = rtl433/homelead_hg9901.c; sourceTree = "<group>"; };
+		262546B23BBDEBF92E054177 /* oil_standard.c */ = {isa = PBXFileReference; includeInIndex = 1; name = oil_standard.c; path = rtl433/oil_standard.c; sourceTree = "<group>"; };
+		26AFC47189D3B8014C86D7DA /* watts_wfht_rf.c */ = {isa = PBXFileReference; includeInIndex = 1; name = watts_wfht_rf.c; path = rtl433/watts_wfht_rf.c; sourceTree = "<group>"; };
+		292C95EB7945DE504A6A8326 /* alecto.c */ = {isa = PBXFileReference; includeInIndex = 1; name = alecto.c; path = rtl433/alecto.c; sourceTree = "<group>"; };
+		29776835CA58473B408A89A1 /* ts_ft002.c */ = {isa = PBXFileReference; includeInIndex = 1; name = ts_ft002.c; path = rtl433/ts_ft002.c; sourceTree = "<group>"; };
+		298BF61FA74080E13DB6A7CB /* fineoffset_ws90.c */ = {isa = PBXFileReference; includeInIndex = 1; name = fineoffset_ws90.c; path = rtl433/fineoffset_ws90.c; sourceTree = "<group>"; };
 		29FC899E8BACD4651735A227 /* Radio.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Radio.swift; sourceTree = "<group>"; };
+		2A1369E9A6D480E537DBCBD3 /* auriol_hg02832.c */ = {isa = PBXFileReference; includeInIndex = 1; name = auriol_hg02832.c; path = rtl433/auriol_hg02832.c; sourceTree = "<group>"; };
 		2A824AE70997CED4AFE1DCE9 /* Compatibility.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Compatibility.swift; sourceTree = "<group>"; };
+		2B0853BD174C7C8402FA4EE6 /* oregon_scientific.c */ = {isa = PBXFileReference; includeInIndex = 1; name = oregon_scientific.c; path = rtl433/oregon_scientific.c; sourceTree = "<group>"; };
+		2DB76EDD86F466DAA7DDC2AF /* efergy_optical.c */ = {isa = PBXFileReference; includeInIndex = 1; name = efergy_optical.c; path = rtl433/efergy_optical.c; sourceTree = "<group>"; };
+		2DD2FCE61B04EA9EEBF90665 /* tfa_30_390x.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tfa_30_390x.c; path = rtl433/tfa_30_390x.c; sourceTree = "<group>"; };
+		2E3D5F9EB1050C4A31320C86 /* tpms_nissan.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_nissan.c; path = rtl433/tpms_nissan.c; sourceTree = "<group>"; };
+		2EC8342682EE2CD31CD48C9A /* rubicson_48659.c */ = {isa = PBXFileReference; includeInIndex = 1; name = rubicson_48659.c; path = rtl433/rubicson_48659.c; sourceTree = "<group>"; };
+		2EEFD7939989525D9C616981 /* gangqi.c */ = {isa = PBXFileReference; includeInIndex = 1; name = gangqi.c; path = rtl433/gangqi.c; sourceTree = "<group>"; };
+		2FF8F301AFF1B5EB1BC886F3 /* tpms_ford.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_ford.c; path = rtl433/tpms_ford.c; sourceTree = "<group>"; };
+		30104F6536B5262E3DB8C0FB /* tpms_trw.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_trw.c; path = rtl433/tpms_trw.c; sourceTree = "<group>"; };
+		30B3DCA416755EE49C94D79F /* cmr113.c */ = {isa = PBXFileReference; includeInIndex = 1; name = cmr113.c; path = rtl433/cmr113.c; sourceTree = "<group>"; };
+		30D4822B2B6A2E3F10392D37 /* fineoffset_wh55.c */ = {isa = PBXFileReference; includeInIndex = 1; name = fineoffset_wh55.c; path = rtl433/fineoffset_wh55.c; sourceTree = "<group>"; };
+		317148A33ED8FB8A863F595F /* bresser_6in1.c */ = {isa = PBXFileReference; includeInIndex = 1; name = bresser_6in1.c; path = rtl433/bresser_6in1.c; sourceTree = "<group>"; };
+		3303879AA2423BF5988191AE /* decoder_bridge.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = decoder_bridge.h; sourceTree = "<group>"; };
+		3532ABF6533529E03737464E /* prologue.c */ = {isa = PBXFileReference; includeInIndex = 1; name = prologue.c; path = rtl433/prologue.c; sourceTree = "<group>"; };
+		357A15D3033F05AB803B4635 /* tpms_sefis_m3.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_sefis_m3.c; path = rtl433/tpms_sefis_m3.c; sourceTree = "<group>"; };
 		3605647992505A3ED4B6F668 /* LibraryView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		36D0E1F38A243D71CCDA7C0F /* neptune_r900.c */ = {isa = PBXFileReference; includeInIndex = 1; name = neptune_r900.c; path = rtl433/neptune_r900.c; sourceTree = "<group>"; };
+		3773F3080784356AD0DE40EE /* tpms_bmw.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_bmw.c; path = rtl433/tpms_bmw.c; sourceTree = "<group>"; };
+		38B0059654369B9FA67FA639 /* fineoffset.c */ = {isa = PBXFileReference; includeInIndex = 1; name = fineoffset.c; path = rtl433/fineoffset.c; sourceTree = "<group>"; };
+		3A6D236F8179DD0E3D746862 /* tpms_jansite_ty588.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_jansite_ty588.c; path = rtl433/tpms_jansite_ty588.c; sourceTree = "<group>"; };
+		3A74A0C5BB2A8B3A4EF19A83 /* ttx201.c */ = {isa = PBXFileReference; includeInIndex = 1; name = ttx201.c; path = rtl433/ttx201.c; sourceTree = "<group>"; };
+		3A8F90EF47D18DE6E1FBF1CF /* auriol_afw2a1.c */ = {isa = PBXFileReference; includeInIndex = 1; name = auriol_afw2a1.c; path = rtl433/auriol_afw2a1.c; sourceTree = "<group>"; };
+		3A99786BA099618DFDE2921C /* cotech_36_7959.c */ = {isa = PBXFileReference; includeInIndex = 1; name = cotech_36_7959.c; path = rtl433/cotech_36_7959.c; sourceTree = "<group>"; };
+		3AF6EE727AC5563372E89F6E /* alps_fwb1u545.c */ = {isa = PBXFileReference; includeInIndex = 1; name = alps_fwb1u545.c; path = rtl433/alps_fwb1u545.c; sourceTree = "<group>"; };
+		3B185364EC7A76EC600FF02C /* apator_metra_eitn30.c */ = {isa = PBXFileReference; includeInIndex = 1; name = apator_metra_eitn30.c; path = rtl433/apator_metra_eitn30.c; sourceTree = "<group>"; };
+		3BC7075D2A9AF200608E1BBA /* data.c */ = {isa = PBXFileReference; includeInIndex = 1; name = data.c; path = rtl433/data.c; sourceTree = "<group>"; };
+		3BD7F6AEFDAA84042E788B1F /* bresser_7in1.c */ = {isa = PBXFileReference; includeInIndex = 1; name = bresser_7in1.c; path = rtl433/bresser_7in1.c; sourceTree = "<group>"; };
+		3C05FB45E802AFE3C223C03F /* tpms_smartire.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_smartire.c; path = rtl433/tpms_smartire.c; sourceTree = "<group>"; };
+		3C0B2D2282067392EE196B85 /* bresser_lightning.c */ = {isa = PBXFileReference; includeInIndex = 1; name = bresser_lightning.c; path = rtl433/bresser_lightning.c; sourceTree = "<group>"; };
+		3C3014B7BA42A615B26F057F /* fsl_scoreboard.c */ = {isa = PBXFileReference; includeInIndex = 1; name = fsl_scoreboard.c; path = rtl433/fsl_scoreboard.c; sourceTree = "<group>"; };
+		3C9B1F73288FCFD3316C1D61 /* tpms_elantra2012.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_elantra2012.c; path = rtl433/tpms_elantra2012.c; sourceTree = "<group>"; };
+		3D6F0DD3BAA1BED96DC0384C /* maverick_et73x.c */ = {isa = PBXFileReference; includeInIndex = 1; name = maverick_et73x.c; path = rtl433/maverick_et73x.c; sourceTree = "<group>"; };
+		3E8A697C9BF438543F8AC1CD /* cardin.c */ = {isa = PBXFileReference; includeInIndex = 1; name = cardin.c; path = rtl433/cardin.c; sourceTree = "<group>"; };
+		3EE31D943D8BF7B44EEF62B3 /* ge_coloreffects.c */ = {isa = PBXFileReference; includeInIndex = 1; name = ge_coloreffects.c; path = rtl433/ge_coloreffects.c; sourceTree = "<group>"; };
+		3EF4A9CAE8491EED5DAE9174 /* holman_ws5029.c */ = {isa = PBXFileReference; includeInIndex = 1; name = holman_ws5029.c; path = rtl433/holman_ws5029.c; sourceTree = "<group>"; };
+		401C9ADC60FA578C510E8F1A /* tfa_30_3196.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tfa_30_3196.c; path = rtl433/tfa_30_3196.c; sourceTree = "<group>"; };
+		42917F61C9E18220A19219E1 /* schraeder.c */ = {isa = PBXFileReference; includeInIndex = 1; name = schraeder.c; path = rtl433/schraeder.c; sourceTree = "<group>"; };
+		42F9E772E17B2EE2A714D33B /* tpms_renault_0435r.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_renault_0435r.c; path = rtl433/tpms_renault_0435r.c; sourceTree = "<group>"; };
+		43095516080FE31CB445F9A8 /* gm_car_remote.c */ = {isa = PBXFileReference; includeInIndex = 1; name = gm_car_remote.c; path = rtl433/gm_car_remote.c; sourceTree = "<group>"; };
+		435AA249070E94E03A8D72A2 /* ft004b.c */ = {isa = PBXFileReference; includeInIndex = 1; name = ft004b.c; path = rtl433/ft004b.c; sourceTree = "<group>"; };
+		44E0C91A3B2FFD2C9D90E9F4 /* tpms_eezrv.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_eezrv.c; path = rtl433/tpms_eezrv.c; sourceTree = "<group>"; };
 		462F34215657DFF50F9B241F /* mobilerf.bin */ = {isa = PBXFileReference; includeInIndex = 1; path = mobilerf.bin; sourceTree = "<group>"; };
 		469D32ABBA68C43447CB1106 /* Player.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Player.swift; sourceTree = "<group>"; };
+		473D102CCED1629214D97C32 /* tpms_jansite_solar.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_jansite_solar.c; path = rtl433/tpms_jansite_solar.c; sourceTree = "<group>"; };
+		476BC4E1B4BDB9E8AFAB1586 /* bresser_st1005h.c */ = {isa = PBXFileReference; includeInIndex = 1; name = bresser_st1005h.c; path = rtl433/bresser_st1005h.c; sourceTree = "<group>"; };
+		47E90D61A7B50BA6F2C8FDD1 /* generic_remote.c */ = {isa = PBXFileReference; includeInIndex = 1; name = generic_remote.c; path = rtl433/generic_remote.c; sourceTree = "<group>"; };
+		483623BB977FA8FD5B3EFB9C /* oil_watchman_advanced.c */ = {isa = PBXFileReference; includeInIndex = 1; name = oil_watchman_advanced.c; path = rtl433/oil_watchman_advanced.c; sourceTree = "<group>"; };
+		486A9959602A416086832C99 /* regency_fan.c */ = {isa = PBXFileReference; includeInIndex = 1; name = regency_fan.c; path = rtl433/regency_fan.c; sourceTree = "<group>"; };
 		48C74459E40C913557258D22 /* Archive.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Archive.swift; sourceTree = "<group>"; };
+		495BFC1B01A2CD94E2AED2A6 /* simplisafe_gen3.c */ = {isa = PBXFileReference; includeInIndex = 1; name = simplisafe_gen3.c; path = rtl433/simplisafe_gen3.c; sourceTree = "<group>"; };
+		4998C6CD23474FB1B755AE37 /* schou_72543_rain.c */ = {isa = PBXFileReference; includeInIndex = 1; name = schou_72543_rain.c; path = rtl433/schou_72543_rain.c; sourceTree = "<group>"; };
 		4A2B41B885711D30C14B38B5 /* dongguan.json */ = {isa = PBXFileReference; includeInIndex = 1; path = dongguan.json; sourceTree = "<group>"; };
+		4A646183F19ACA9CCDCB30B2 /* geevon_tx19.c */ = {isa = PBXFileReference; includeInIndex = 1; name = geevon_tx19.c; path = rtl433/geevon_tx19.c; sourceTree = "<group>"; };
+		4A8F63B658E7175C229C7E24 /* rosstech_dcu706.c */ = {isa = PBXFileReference; includeInIndex = 1; name = rosstech_dcu706.c; path = rtl433/rosstech_dcu706.c; sourceTree = "<group>"; };
+		4AA90B2DC15022EC7571530C /* tfa_drop_30.3233.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tfa_drop_30.3233.c; path = rtl433/tfa_drop_30.3233.c; sourceTree = "<group>"; };
+		4B8CD5FC9C3B8E5BB157FD51 /* honeywell.c */ = {isa = PBXFileReference; includeInIndex = 1; name = honeywell.c; path = rtl433/honeywell.c; sourceTree = "<group>"; };
+		4C62B1C9FDD88978AF1EC7B4 /* silver_spring_mesh.c */ = {isa = PBXFileReference; includeInIndex = 1; name = silver_spring_mesh.c; path = rtl433/silver_spring_mesh.c; sourceTree = "<group>"; };
+		4C9EB5A4B63EE611862EDFCE /* thermopro_tp12.c */ = {isa = PBXFileReference; includeInIndex = 1; name = thermopro_tp12.c; path = rtl433/thermopro_tp12.c; sourceTree = "<group>"; };
+		4CCFFCA11C2934D99182A5FE /* gasmate_ba1008.c */ = {isa = PBXFileReference; includeInIndex = 1; name = gasmate_ba1008.c; path = rtl433/gasmate_ba1008.c; sourceTree = "<group>"; };
+		4EABC3BBD5A6D4341FFBF9C7 /* marantec.c */ = {isa = PBXFileReference; includeInIndex = 1; name = marantec.c; path = rtl433/marantec.c; sourceTree = "<group>"; };
+		4ED7639B33141B1F35228699 /* opel_mokka.c */ = {isa = PBXFileReference; includeInIndex = 1; name = opel_mokka.c; path = rtl433/opel_mokka.c; sourceTree = "<group>"; };
+		4F5FD794D6B0BDE71D548B60 /* marlec_solar.c */ = {isa = PBXFileReference; includeInIndex = 1; name = marlec_solar.c; path = rtl433/marlec_solar.c; sourceTree = "<group>"; };
+		4F90A29C7E4ECFE3AE237253 /* yale_hsa.c */ = {isa = PBXFileReference; includeInIndex = 1; name = yale_hsa.c; path = rtl433/yale_hsa.c; sourceTree = "<group>"; };
+		5053874A576861ECEB37F698 /* ht680.c */ = {isa = PBXFileReference; includeInIndex = 1; name = ht680.c; path = rtl433/ht680.c; sourceTree = "<group>"; };
+		51057E236DF5B452CB90D652 /* current_cost.c */ = {isa = PBXFileReference; includeInIndex = 1; name = current_cost.c; path = rtl433/current_cost.c; sourceTree = "<group>"; };
+		513A8704EFEA1AB80FE7225D /* simplisafe.c */ = {isa = PBXFileReference; includeInIndex = 1; name = simplisafe.c; path = rtl433/simplisafe.c; sourceTree = "<group>"; };
+		5278602B8ACDB7BBDF77102B /* philips_aj3650.c */ = {isa = PBXFileReference; includeInIndex = 1; name = philips_aj3650.c; path = rtl433/philips_aj3650.c; sourceTree = "<group>"; };
+		52A5DBFD1DFF0D771F3FE585 /* celsia_czc1.c */ = {isa = PBXFileReference; includeInIndex = 1; name = celsia_czc1.c; path = rtl433/celsia_czc1.c; sourceTree = "<group>"; };
+		532DCFA2B3E58EFCE0639162 /* pulse_slicer.c */ = {isa = PBXFileReference; includeInIndex = 1; name = pulse_slicer.c; path = rtl433/pulse_slicer.c; sourceTree = "<group>"; };
+		535A2CCE55469A1B6614939D /* flowis.c */ = {isa = PBXFileReference; includeInIndex = 1; name = flowis.c; path = rtl433/flowis.c; sourceTree = "<group>"; };
+		538A308BD2CD4A96BBFF8366 /* rainpoint_hcs012arf.c */ = {isa = PBXFileReference; includeInIndex = 1; name = rainpoint_hcs012arf.c; path = rtl433/rainpoint_hcs012arf.c; sourceTree = "<group>"; };
+		54B8B99166E97DFB378AAD98 /* danfoss.c */ = {isa = PBXFileReference; includeInIndex = 1; name = danfoss.c; path = rtl433/danfoss.c; sourceTree = "<group>"; };
+		54ED760939D2913974CE64D7 /* netatmo_thw.c */ = {isa = PBXFileReference; includeInIndex = 1; name = netatmo_thw.c; path = rtl433/netatmo_thw.c; sourceTree = "<group>"; };
+		5512A9FDEE6FAF6894CEED19 /* bresser_garden.c */ = {isa = PBXFileReference; includeInIndex = 1; name = bresser_garden.c; path = rtl433/bresser_garden.c; sourceTree = "<group>"; };
+		55D0E231482FA5FBBCB1598B /* proflame2.c */ = {isa = PBXFileReference; includeInIndex = 1; name = proflame2.c; path = rtl433/proflame2.c; sourceTree = "<group>"; };
+		58752A09EDD4BCBD21E1C540 /* maverick_xr50.c */ = {isa = PBXFileReference; includeInIndex = 1; name = maverick_xr50.c; path = rtl433/maverick_xr50.c; sourceTree = "<group>"; };
+		58F5CD7DF030E950389B68EB /* lacrosse_wr1.c */ = {isa = PBXFileReference; includeInIndex = 1; name = lacrosse_wr1.c; path = rtl433/lacrosse_wr1.c; sourceTree = "<group>"; };
+		5BF7CDF1F3B9E6AE241D4DDD /* bresser_leakage.c */ = {isa = PBXFileReference; includeInIndex = 1; name = bresser_leakage.c; path = rtl433/bresser_leakage.c; sourceTree = "<group>"; };
+		5C075F321216720FEF527AC1 /* lacrosse_tx35.c */ = {isa = PBXFileReference; includeInIndex = 1; name = lacrosse_tx35.c; path = rtl433/lacrosse_tx35.c; sourceTree = "<group>"; };
 		5C7D7AF0E5F2B6B85548A7DE /* MobileRFUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MobileRFUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5D94C240EA400BC2A96E1411 /* newkaku.c */ = {isa = PBXFileReference; includeInIndex = 1; name = newkaku.c; path = rtl433/newkaku.c; sourceTree = "<group>"; };
+		5E50CEB8AF3A1711C2EBBAB0 /* philips_aj7010.c */ = {isa = PBXFileReference; includeInIndex = 1; name = philips_aj7010.c; path = rtl433/philips_aj7010.c; sourceTree = "<group>"; };
+		5EC728E0DAD8DE6CE34F364C /* solight_te44.c */ = {isa = PBXFileReference; includeInIndex = 1; name = solight_te44.c; path = rtl433/solight_te44.c; sourceTree = "<group>"; };
+		6073CF609A19594F622106BE /* auriol_ahfl.c */ = {isa = PBXFileReference; includeInIndex = 1; name = auriol_ahfl.c; path = rtl433/auriol_ahfl.c; sourceTree = "<group>"; };
+		61ECEC0DF3212F82E0315387 /* thermopro_tp86xb.c */ = {isa = PBXFileReference; includeInIndex = 1; name = thermopro_tp86xb.c; path = rtl433/thermopro_tp86xb.c; sourceTree = "<group>"; };
+		62C6904B4767C6F23A380E05 /* continental_car_remote.c */ = {isa = PBXFileReference; includeInIndex = 1; name = continental_car_remote.c; path = rtl433/continental_car_remote.c; sourceTree = "<group>"; };
+		6389E4C78E5D496F0E860369 /* oregon_scientific_v1.c */ = {isa = PBXFileReference; includeInIndex = 1; name = oregon_scientific_v1.c; path = rtl433/oregon_scientific_v1.c; sourceTree = "<group>"; };
 		63BF85D95FABB7DCB4D73B0B /* Desk.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Desk.swift; sourceTree = "<group>"; };
+		64B2FE8F9738F6D485E31044 /* govee_h5059.c */ = {isa = PBXFileReference; includeInIndex = 1; name = govee_h5059.c; path = rtl433/govee_h5059.c; sourceTree = "<group>"; };
+		64BDDF67FC07BB88CBDC80CF /* elero.c */ = {isa = PBXFileReference; includeInIndex = 1; name = elero.c; path = rtl433/elero.c; sourceTree = "<group>"; };
+		64EDD8D6AAFCC351BC894B0D /* bm5.c */ = {isa = PBXFileReference; includeInIndex = 1; name = bm5.c; path = rtl433/bm5.c; sourceTree = "<group>"; };
+		660D309800097BB0EC74F267 /* abuf.c */ = {isa = PBXFileReference; includeInIndex = 1; name = abuf.c; path = rtl433/abuf.c; sourceTree = "<group>"; };
+		66327EC379604C4C0B3CC00E /* tpms_jansite_ty468.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_jansite_ty468.c; path = rtl433/tpms_jansite_ty468.c; sourceTree = "<group>"; };
+		6724D644B20E18FB1DC7A8FD /* rubicson_pool_48942.c */ = {isa = PBXFileReference; includeInIndex = 1; name = rubicson_pool_48942.c; path = rtl433/rubicson_pool_48942.c; sourceTree = "<group>"; };
 		684434AF0C0A423B72C77DD0 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		68928D02DF324198DA673906 /* oregon_scientific_sl109h.c */ = {isa = PBXFileReference; includeInIndex = 1; name = oregon_scientific_sl109h.c; path = rtl433/oregon_scientific_sl109h.c; sourceTree = "<group>"; };
+		69375785F4C0177CC7B3A23B /* wg_pb12v1.c */ = {isa = PBXFileReference; includeInIndex = 1; name = wg_pb12v1.c; path = rtl433/wg_pb12v1.c; sourceTree = "<group>"; };
+		69B7C61A0329715A2E1FD263 /* ecowitt.c */ = {isa = PBXFileReference; includeInIndex = 1; name = ecowitt.c; path = rtl433/ecowitt.c; sourceTree = "<group>"; };
+		6A517914EFE6B945819A0A69 /* x10_rf.c */ = {isa = PBXFileReference; includeInIndex = 1; name = x10_rf.c; path = rtl433/x10_rf.c; sourceTree = "<group>"; };
+		6B433FE536407C0406A8D642 /* efergy_e2_classic.c */ = {isa = PBXFileReference; includeInIndex = 1; name = efergy_e2_classic.c; path = rtl433/efergy_e2_classic.c; sourceTree = "<group>"; };
 		6B61E858CC327AA4510574F1 /* Offline.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Offline.swift; sourceTree = "<group>"; };
+		6CEB6F155114388A69A0EBEF /* badger_orion_endpoint.c */ = {isa = PBXFileReference; includeInIndex = 1; name = badger_orion_endpoint.c; path = rtl433/badger_orion_endpoint.c; sourceTree = "<group>"; };
+		6CF0542F2FC24B2F8CBCB296 /* tpms_careud.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_careud.c; path = rtl433/tpms_careud.c; sourceTree = "<group>"; };
+		7169785E502102DC65459AA0 /* astrostart_2000.c */ = {isa = PBXFileReference; includeInIndex = 1; name = astrostart_2000.c; path = rtl433/astrostart_2000.c; sourceTree = "<group>"; };
+		71C154543B5FA9920E36DCE0 /* springfield.c */ = {isa = PBXFileReference; includeInIndex = 1; name = springfield.c; path = rtl433/springfield.c; sourceTree = "<group>"; };
+		729E13A00DF11934836AA27C /* lacrosse_breezepro.c */ = {isa = PBXFileReference; includeInIndex = 1; name = lacrosse_breezepro.c; path = rtl433/lacrosse_breezepro.c; sourceTree = "<group>"; };
+		72DF6715DF0E8434E9FF1D08 /* thermopro_tp82xb.c */ = {isa = PBXFileReference; includeInIndex = 1; name = thermopro_tp82xb.c; path = rtl433/thermopro_tp82xb.c; sourceTree = "<group>"; };
+		73B076ED2BF56A2204E7F693 /* tfa_30_3221.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tfa_30_3221.c; path = rtl433/tfa_30_3221.c; sourceTree = "<group>"; };
+		753F9AC9EF0F0D43BBCED7F2 /* mueller_hotrod.c */ = {isa = PBXFileReference; includeInIndex = 1; name = mueller_hotrod.c; path = rtl433/mueller_hotrod.c; sourceTree = "<group>"; };
+		760CDC05C657F5C62CB8F6BD /* ambient_weather.c */ = {isa = PBXFileReference; includeInIndex = 1; name = ambient_weather.c; path = rtl433/ambient_weather.c; sourceTree = "<group>"; };
+		76D15D6F86FEE768A1F35BE3 /* archos_tbh.c */ = {isa = PBXFileReference; includeInIndex = 1; name = archos_tbh.c; path = rtl433/archos_tbh.c; sourceTree = "<group>"; };
+		77763DA8248C3602E867CABC /* insteon.c */ = {isa = PBXFileReference; includeInIndex = 1; name = insteon.c; path = rtl433/insteon.c; sourceTree = "<group>"; };
+		7882D036FBD0B2A5416D0E4A /* baldr_therm.c */ = {isa = PBXFileReference; includeInIndex = 1; name = baldr_therm.c; path = rtl433/baldr_therm.c; sourceTree = "<group>"; };
+		78DDC9EF63608FF1CB9AC872 /* baylan_um1.c */ = {isa = PBXFileReference; includeInIndex = 1; name = baylan_um1.c; path = rtl433/baylan_um1.c; sourceTree = "<group>"; };
+		798B65E98FD9DFF1D25F16B9 /* bresser_3ch.c */ = {isa = PBXFileReference; includeInIndex = 1; name = bresser_3ch.c; path = rtl433/bresser_3ch.c; sourceTree = "<group>"; };
 		7AFF884F89F3012982CF0581 /* Protocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Protocol.swift; sourceTree = "<group>"; };
+		7B28030A538004853CD5F714 /* esic_emt7110.c */ = {isa = PBXFileReference; includeInIndex = 1; name = esic_emt7110.c; path = rtl433/esic_emt7110.c; sourceTree = "<group>"; };
+		7B967590158AEE1E0112A77C /* emos_e6016_rain.c */ = {isa = PBXFileReference; includeInIndex = 1; name = emos_e6016_rain.c; path = rtl433/emos_e6016_rain.c; sourceTree = "<group>"; };
+		7C42E2516A3A7C89EE6A6D36 /* abmt.c */ = {isa = PBXFileReference; includeInIndex = 1; name = abmt.c; path = rtl433/abmt.c; sourceTree = "<group>"; };
+		7DE0869E51E775E84070C8B7 /* fineoffset_ws85.c */ = {isa = PBXFileReference; includeInIndex = 1; name = fineoffset_ws85.c; path = rtl433/fineoffset_ws85.c; sourceTree = "<group>"; };
+		7EF4A6D9392C04D486525E74 /* compustar_1wg3r.c */ = {isa = PBXFileReference; includeInIndex = 1; name = compustar_1wg3r.c; path = rtl433/compustar_1wg3r.c; sourceTree = "<group>"; };
+		8024A57CB8123EB17506D377 /* thermopro_tp11.c */ = {isa = PBXFileReference; includeInIndex = 1; name = thermopro_tp11.c; path = rtl433/thermopro_tp11.c; sourceTree = "<group>"; };
+		81261FA39C08937363D82091 /* kingheight_5107.c */ = {isa = PBXFileReference; includeInIndex = 1; name = kingheight_5107.c; path = rtl433/kingheight_5107.c; sourceTree = "<group>"; };
+		8154F90D9FD087D880332144 /* sharp_spc775.c */ = {isa = PBXFileReference; includeInIndex = 1; name = sharp_spc775.c; path = rtl433/sharp_spc775.c; sourceTree = "<group>"; };
+		81BF6FC016E38A6146903E70 /* auriol_hg04641a.c */ = {isa = PBXFileReference; includeInIndex = 1; name = auriol_hg04641a.c; path = rtl433/auriol_hg04641a.c; sourceTree = "<group>"; };
+		8265F64D5DD5B7E5879F001E /* tpms_truck.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_truck.c; path = rtl433/tpms_truck.c; sourceTree = "<group>"; };
+		843220555B99089D0EB2183F /* acurite_01185m.c */ = {isa = PBXFileReference; includeInIndex = 1; name = acurite_01185m.c; path = rtl433/acurite_01185m.c; sourceTree = "<group>"; };
+		85FFC4212C6C527DC76B3DAC /* x10_sec.c */ = {isa = PBXFileReference; includeInIndex = 1; name = x10_sec.c; path = rtl433/x10_sec.c; sourceTree = "<group>"; };
+		87A6ED46C33D4A69E62E4A49 /* s3318p.c */ = {isa = PBXFileReference; includeInIndex = 1; name = s3318p.c; path = rtl433/s3318p.c; sourceTree = "<group>"; };
+		881302682DDB0CC91D890A0F /* thermopro_tp28b.c */ = {isa = PBXFileReference; includeInIndex = 1; name = thermopro_tp28b.c; path = rtl433/thermopro_tp28b.c; sourceTree = "<group>"; };
+		893E6FAC2B04F7B11FCD44FE /* visonic_powercode.c */ = {isa = PBXFileReference; includeInIndex = 1; name = visonic_powercode.c; path = rtl433/visonic_powercode.c; sourceTree = "<group>"; };
+		8AC6CCB73A68A85D8BE80F1A /* generic_temperature_sensor.c */ = {isa = PBXFileReference; includeInIndex = 1; name = generic_temperature_sensor.c; path = rtl433/generic_temperature_sensor.c; sourceTree = "<group>"; };
+		8B9A1CB8166DB6FD6ADF11F5 /* decoder_bridge.c */ = {isa = PBXFileReference; includeInIndex = 1; path = decoder_bridge.c; sourceTree = "<group>"; };
+		8BFD8CC678B9199D60830DF7 /* acurite.c */ = {isa = PBXFileReference; includeInIndex = 1; name = acurite.c; path = rtl433/acurite.c; sourceTree = "<group>"; };
+		8C010F08F59C7E3BE679629D /* florabest.c */ = {isa = PBXFileReference; includeInIndex = 1; name = florabest.c; path = rtl433/florabest.c; sourceTree = "<group>"; };
+		8C0FBBF8C0AFE1014FDE94FF /* ctt_life_power_hybrid.c */ = {isa = PBXFileReference; includeInIndex = 1; name = ctt_life_power_hybrid.c; path = rtl433/ctt_life_power_hybrid.c; sourceTree = "<group>"; };
+		8C78234C3A9D40550BA5F470 /* chrysler_car_remote.c */ = {isa = PBXFileReference; includeInIndex = 1; name = chrysler_car_remote.c; path = rtl433/chrysler_car_remote.c; sourceTree = "<group>"; };
+		8C8B6519E5E35F6D3C7A5286 /* emontx.c */ = {isa = PBXFileReference; includeInIndex = 1; name = emontx.c; path = rtl433/emontx.c; sourceTree = "<group>"; };
+		8D7D4648ECDA7AC47C79D8A4 /* tpms_gm.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_gm.c; path = rtl433/tpms_gm.c; sourceTree = "<group>"; };
+		8DE9F3A77DA7DD11DBCCE8CC /* paradox_magellan.c */ = {isa = PBXFileReference; includeInIndex = 1; name = paradox_magellan.c; path = rtl433/paradox_magellan.c; sourceTree = "<group>"; };
+		8DEA6FEF841FD344603D2384 /* tpms_toyota.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_toyota.c; path = rtl433/tpms_toyota.c; sourceTree = "<group>"; };
+		8E597C98075F06EF468E6A55 /* govee_h5310.c */ = {isa = PBXFileReference; includeInIndex = 1; name = govee_h5310.c; path = rtl433/govee_h5310.c; sourceTree = "<group>"; };
+		8E8696CFEE130FF60C6B46DC /* proove.c */ = {isa = PBXFileReference; includeInIndex = 1; name = proove.c; path = rtl433/proove.c; sourceTree = "<group>"; };
+		8EB195751EF0B8A7CA4D7436 /* auriol_aft77b2.c */ = {isa = PBXFileReference; includeInIndex = 1; name = auriol_aft77b2.c; path = rtl433/auriol_aft77b2.c; sourceTree = "<group>"; };
+		90CA8682FAFE39F9EE6662E8 /* mcpower_kinetic.c */ = {isa = PBXFileReference; includeInIndex = 1; name = mcpower_kinetic.c; path = rtl433/mcpower_kinetic.c; sourceTree = "<group>"; };
+		91621EC840145848895AF674 /* tfa_marbella.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tfa_marbella.c; path = rtl433/tfa_marbella.c; sourceTree = "<group>"; };
+		91D23A166A1F96BE9031C604 /* emos_e6016.c */ = {isa = PBXFileReference; includeInIndex = 1; name = emos_e6016.c; path = rtl433/emos_e6016.c; sourceTree = "<group>"; };
+		93CDD7C5D7A1B180160FF93F /* fineoffset_wh46.c */ = {isa = PBXFileReference; includeInIndex = 1; name = fineoffset_wh46.c; path = rtl433/fineoffset_wh46.c; sourceTree = "<group>"; };
+		94210668F8231150EF5BF1A1 /* interlogix.c */ = {isa = PBXFileReference; includeInIndex = 1; name = interlogix.c; path = rtl433/interlogix.c; sourceTree = "<group>"; };
+		94EC0D9AD8608497502FA6F5 /* oria_wa150km.c */ = {isa = PBXFileReference; includeInIndex = 1; name = oria_wa150km.c; path = rtl433/oria_wa150km.c; sourceTree = "<group>"; };
+		95115C9D4A5B414404C83FE7 /* silvercrest.c */ = {isa = PBXFileReference; includeInIndex = 1; name = silvercrest.c; path = rtl433/silvercrest.c; sourceTree = "<group>"; };
+		967F000A59D75695E1B910CD /* tpms_schrader_fsk.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_schrader_fsk.c; path = rtl433/tpms_schrader_fsk.c; sourceTree = "<group>"; };
+		972B9EBACB3F190E2915B010 /* tpms_renault.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_renault.c; path = rtl433/tpms_renault.c; sourceTree = "<group>"; };
+		98AE1F85AE02241E239925F3 /* rfxmeter.c */ = {isa = PBXFileReference; includeInIndex = 1; name = rfxmeter.c; path = rtl433/rfxmeter.c; sourceTree = "<group>"; };
+		9A321DBA3CE99816AFD6199B /* badger_water.c */ = {isa = PBXFileReference; includeInIndex = 1; name = badger_water.c; path = rtl433/badger_water.c; sourceTree = "<group>"; };
+		9B2499C9D21974E51C6E4CB1 /* firstalert_onelink.c */ = {isa = PBXFileReference; includeInIndex = 1; name = firstalert_onelink.c; path = rtl433/firstalert_onelink.c; sourceTree = "<group>"; };
+		9B94476E1E32835A844AEBF0 /* nexa.c */ = {isa = PBXFileReference; includeInIndex = 1; name = nexa.c; path = rtl433/nexa.c; sourceTree = "<group>"; };
+		9BCF3A1F34D6190FC0B269FE /* lacrosse_tx31u.c */ = {isa = PBXFileReference; includeInIndex = 1; name = lacrosse_tx31u.c; path = rtl433/lacrosse_tx31u.c; sourceTree = "<group>"; };
+		9BDBC52631BC673A772DCEA9 /* gt_tmbbq05.c */ = {isa = PBXFileReference; includeInIndex = 1; name = gt_tmbbq05.c; path = rtl433/gt_tmbbq05.c; sourceTree = "<group>"; };
+		9DA347CAAE245797078EEBCB /* hormann.c */ = {isa = PBXFileReference; includeInIndex = 1; name = hormann.c; path = rtl433/hormann.c; sourceTree = "<group>"; };
+		9DC8196D2C55E1C612E18128 /* watts_thermostat.c */ = {isa = PBXFileReference; includeInIndex = 1; name = watts_thermostat.c; path = rtl433/watts_thermostat.c; sourceTree = "<group>"; };
+		9DF616AAB41247BD0BE01E35 /* esperanza_ews.c */ = {isa = PBXFileReference; includeInIndex = 1; name = esperanza_ews.c; path = rtl433/esperanza_ews.c; sourceTree = "<group>"; };
+		9E2888DA858CC479727C9D34 /* rubicson.c */ = {isa = PBXFileReference; includeInIndex = 1; name = rubicson.c; path = rtl433/rubicson.c; sourceTree = "<group>"; };
+		9EA5A8BA86C3D62144A3DEC1 /* arexx_ml.c */ = {isa = PBXFileReference; includeInIndex = 1; name = arexx_ml.c; path = rtl433/arexx_ml.c; sourceTree = "<group>"; };
+		9FE9643B9956F0EB5E90DBED /* shenzhen_wale_wl_th6r.c */ = {isa = PBXFileReference; includeInIndex = 1; name = shenzhen_wale_wl_th6r.c; path = rtl433/shenzhen_wale_wl_th6r.c; sourceTree = "<group>"; };
 		A18D3CB62C7AD01B8509C40C /* MobileRF.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MobileRF.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1ACCFCD219ED79FABD7A1C1 /* kedsum.c */ = {isa = PBXFileReference; includeInIndex = 1; name = kedsum.c; path = rtl433/kedsum.c; sourceTree = "<group>"; };
+		A2B1B3D42F45B2F564C7F823 /* rojaflex.c */ = {isa = PBXFileReference; includeInIndex = 1; name = rojaflex.c; path = rtl433/rojaflex.c; sourceTree = "<group>"; };
+		A31DA7636D884180BE549004 /* wt450.c */ = {isa = PBXFileReference; includeInIndex = 1; name = wt450.c; path = rtl433/wt450.c; sourceTree = "<group>"; };
+		A33CB71F441101C401DB30E1 /* ecowitt_lds01.c */ = {isa = PBXFileReference; includeInIndex = 1; name = ecowitt_lds01.c; path = rtl433/ecowitt_lds01.c; sourceTree = "<group>"; };
+		A3BEFDA89631ECBC18DF8B36 /* elsner_solexa.c */ = {isa = PBXFileReference; includeInIndex = 1; name = elsner_solexa.c; path = rtl433/elsner_solexa.c; sourceTree = "<group>"; };
+		A42FC4FA0C6FA05F0110CCE7 /* eberle_instat868r1.c */ = {isa = PBXFileReference; includeInIndex = 1; name = eberle_instat868r1.c; path = rtl433/eberle_instat868r1.c; sourceTree = "<group>"; };
+		A471F88DA5AA93B9F75A6571 /* govee.c */ = {isa = PBXFileReference; includeInIndex = 1; name = govee.c; path = rtl433/govee.c; sourceTree = "<group>"; };
+		A49FF6349D62719AF2CE6A90 /* fineoffset_ws80.c */ = {isa = PBXFileReference; includeInIndex = 1; name = fineoffset_ws80.c; path = rtl433/fineoffset_ws80.c; sourceTree = "<group>"; };
+		A51F111A4701104985AD3441 /* hcs200.c */ = {isa = PBXFileReference; includeInIndex = 1; name = hcs200.c; path = rtl433/hcs200.c; sourceTree = "<group>"; };
+		A621ACBB7C573C54C184EF9D /* quhwa.c */ = {isa = PBXFileReference; includeInIndex = 1; name = quhwa.c; path = rtl433/quhwa.c; sourceTree = "<group>"; };
+		A6B3D7F3AAF5B47D4BD272B3 /* calibeur.c */ = {isa = PBXFileReference; includeInIndex = 1; name = calibeur.c; path = rtl433/calibeur.c; sourceTree = "<group>"; };
+		A7475B117ACFF1F2AF94885B /* cavius.c */ = {isa = PBXFileReference; includeInIndex = 1; name = cavius.c; path = rtl433/cavius.c; sourceTree = "<group>"; };
+		A99482FDF1D6A9C1FD989960 /* steelmate.c */ = {isa = PBXFileReference; includeInIndex = 1; name = steelmate.c; path = rtl433/steelmate.c; sourceTree = "<group>"; };
+		A9DE8923BBEE45CB42245041 /* ambientweather_tx8300.c */ = {isa = PBXFileReference; includeInIndex = 1; name = ambientweather_tx8300.c; path = rtl433/ambientweather_tx8300.c; sourceTree = "<group>"; };
+		AA565F6EDC96986B2B35D4ED /* typhur_sync_gold.c */ = {isa = PBXFileReference; includeInIndex = 1; name = typhur_sync_gold.c; path = rtl433/typhur_sync_gold.c; sourceTree = "<group>"; };
+		ABB529043E8557505806238B /* risco_agility.c */ = {isa = PBXFileReference; includeInIndex = 1; name = risco_agility.c; path = rtl433/risco_agility.c; sourceTree = "<group>"; };
+		ABD6480888FAFCE2EDE6161B /* vaillant_vrt340f.c */ = {isa = PBXFileReference; includeInIndex = 1; name = vaillant_vrt340f.c; path = rtl433/vaillant_vrt340f.c; sourceTree = "<group>"; };
+		ABF3FF48F8D6299AE9EB8567 /* decoder_util.c */ = {isa = PBXFileReference; includeInIndex = 1; name = decoder_util.c; path = rtl433/decoder_util.c; sourceTree = "<group>"; };
+		AC0F7658DA4CF0CE47C24BF5 /* tpms_abarth124.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_abarth124.c; path = rtl433/tpms_abarth124.c; sourceTree = "<group>"; };
+		AC830B63EBC74E4500FB9765 /* lacrosse_tx22uit.c */ = {isa = PBXFileReference; includeInIndex = 1; name = lacrosse_tx22uit.c; path = rtl433/lacrosse_tx22uit.c; sourceTree = "<group>"; };
+		AD715FF697C595A067DE696A /* esun_en2053.c */ = {isa = PBXFileReference; includeInIndex = 1; name = esun_en2053.c; path = rtl433/esun_en2053.c; sourceTree = "<group>"; };
+		AFA1980A29CA2AA81CBB6B4C /* fineoffset_wh1050.c */ = {isa = PBXFileReference; includeInIndex = 1; name = fineoffset_wh1050.c; path = rtl433/fineoffset_wh1050.c; sourceTree = "<group>"; };
+		B19C7F735AF642CC4A2EB2A2 /* missil_ml0757.c */ = {isa = PBXFileReference; includeInIndex = 1; name = missil_ml0757.c; path = rtl433/missil_ml0757.c; sourceTree = "<group>"; };
+		B271DD8C4DDC1583A276B0DF /* bit_util.c */ = {isa = PBXFileReference; includeInIndex = 1; name = bit_util.c; path = rtl433/bit_util.c; sourceTree = "<group>"; };
+		B2ED5B45580089B365BB0D92 /* ert_idm.c */ = {isa = PBXFileReference; includeInIndex = 1; name = ert_idm.c; path = rtl433/ert_idm.c; sourceTree = "<group>"; };
+		B46021BA851850EA2EBFE0C1 /* maverick_xr30.c */ = {isa = PBXFileReference; includeInIndex = 1; name = maverick_xr30.c; path = rtl433/maverick_xr30.c; sourceTree = "<group>"; };
+		B466627D092F5A736C799A25 /* rainpoint.c */ = {isa = PBXFileReference; includeInIndex = 1; name = rainpoint.c; path = rtl433/rainpoint.c; sourceTree = "<group>"; };
+		B6A5CFCD023BDADC519E17D3 /* fineoffset_wh45.c */ = {isa = PBXFileReference; includeInIndex = 1; name = fineoffset_wh45.c; path = rtl433/fineoffset_wh45.c; sourceTree = "<group>"; };
+		B7166E21CD58A000BA9D7A92 /* siemens_5wy72xx.c */ = {isa = PBXFileReference; includeInIndex = 1; name = siemens_5wy72xx.c; path = rtl433/siemens_5wy72xx.c; sourceTree = "<group>"; };
+		B95AEDD0B939DA4FE11CE868 /* revolt_zx7717.c */ = {isa = PBXFileReference; includeInIndex = 1; name = revolt_zx7717.c; path = rtl433/revolt_zx7717.c; sourceTree = "<group>"; };
+		B978A5EC8334400F4CC6ED08 /* srsmith_pool_srs_2c_tx.c */ = {isa = PBXFileReference; includeInIndex = 1; name = srsmith_pool_srs_2c_tx.c; path = rtl433/srsmith_pool_srs_2c_tx.c; sourceTree = "<group>"; };
+		B9DE702C6822695BC4DDA86C /* waveman.c */ = {isa = PBXFileReference; includeInIndex = 1; name = waveman.c; path = rtl433/waveman.c; sourceTree = "<group>"; };
 		BABFDF768400063F2FAE286D /* Stage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Stage.swift; sourceTree = "<group>"; };
+		BB06D9E16DCFB1E872F69E91 /* tpms_airpuxem.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_airpuxem.c; path = rtl433/tpms_airpuxem.c; sourceTree = "<group>"; };
+		BB450F5FD2DCD71B1B1134CB /* compat_time.c */ = {isa = PBXFileReference; includeInIndex = 1; name = compat_time.c; path = rtl433/compat_time.c; sourceTree = "<group>"; };
+		BB6E4E0918A0B4161617F540 /* tpms_hyundai_vdo.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_hyundai_vdo.c; path = rtl433/tpms_hyundai_vdo.c; sourceTree = "<group>"; };
+		BC8E49701EE4CF71B9E4465F /* audiovox_pro_oe3b.c */ = {isa = PBXFileReference; includeInIndex = 1; name = audiovox_pro_oe3b.c; path = rtl433/audiovox_pro_oe3b.c; sourceTree = "<group>"; };
+		BFCBBBE6B8DB56211A4A267F /* oregon_scientific_wmr500.c */ = {isa = PBXFileReference; includeInIndex = 1; name = oregon_scientific_wmr500.c; path = rtl433/oregon_scientific_wmr500.c; sourceTree = "<group>"; };
+		BFD169E3AB240B8FA23EFAF2 /* tpms_tyreguard400.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_tyreguard400.c; path = rtl433/tpms_tyreguard400.c; sourceTree = "<group>"; };
+		C0218681250B3E4D5AB26FE4 /* tfa_twin_plus_30.3049.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tfa_twin_plus_30.3049.c; path = rtl433/tfa_twin_plus_30.3049.c; sourceTree = "<group>"; };
+		C20FB3C77501AB8DBDC1F6EF /* en2058.c */ = {isa = PBXFileReference; includeInIndex = 1; name = en2058.c; path = rtl433/en2058.c; sourceTree = "<group>"; };
+		C2F8DB4E90BE7470A9C951F8 /* wec2103.c */ = {isa = PBXFileReference; includeInIndex = 1; name = wec2103.c; path = rtl433/wec2103.c; sourceTree = "<group>"; };
+		C31B81F9F59F26A40878AD01 /* companion_wtr001.c */ = {isa = PBXFileReference; includeInIndex = 1; name = companion_wtr001.c; path = rtl433/companion_wtr001.c; sourceTree = "<group>"; };
+		C53CF95CBEC448803343AC2B /* radiohead_ask.c */ = {isa = PBXFileReference; includeInIndex = 1; name = radiohead_ask.c; path = rtl433/radiohead_ask.c; sourceTree = "<group>"; };
+		C7C2409D3ADED6FDE1334A50 /* gt_wt_02.c */ = {isa = PBXFileReference; includeInIndex = 1; name = gt_wt_02.c; path = rtl433/gt_wt_02.c; sourceTree = "<group>"; };
+		C8777B9398C628E5D0BB97D2 /* thermor.c */ = {isa = PBXFileReference; includeInIndex = 1; name = thermor.c; path = rtl433/thermor.c; sourceTree = "<group>"; };
+		C8B22A82F53D6F12A4483632 /* gridstream.c */ = {isa = PBXFileReference; includeInIndex = 1; name = gridstream.c; path = rtl433/gridstream.c; sourceTree = "<group>"; };
+		C8F3F25640FD43D03DAE5622 /* mic6sc2_car_remote.c */ = {isa = PBXFileReference; includeInIndex = 1; name = mic6sc2_car_remote.c; path = rtl433/mic6sc2_car_remote.c; sourceTree = "<group>"; };
+		C964E44EB260B51872988CF3 /* somfy_rts.c */ = {isa = PBXFileReference; includeInIndex = 1; name = somfy_rts.c; path = rtl433/somfy_rts.c; sourceTree = "<group>"; };
+		CAC8E082607DEA74D2FD5A44 /* blyss.c */ = {isa = PBXFileReference; includeInIndex = 1; name = blyss.c; path = rtl433/blyss.c; sourceTree = "<group>"; };
+		CCA027757983427720F06B34 /* atech_ws308.c */ = {isa = PBXFileReference; includeInIndex = 1; name = atech_ws308.c; path = rtl433/atech_ws308.c; sourceTree = "<group>"; };
+		CCBA989ABFD96CFBC94D582B /* gt_wt_03.c */ = {isa = PBXFileReference; includeInIndex = 1; name = gt_wt_03.c; path = rtl433/gt_wt_03.c; sourceTree = "<group>"; };
+		CCFD09FC7288B3994B263F9B /* hcs362.c */ = {isa = PBXFileReference; includeInIndex = 1; name = hcs362.c; path = rtl433/hcs362.c; sourceTree = "<group>"; };
+		CDE236B0881B3A580F0E0415 /* thermopro_tx7b.c */ = {isa = PBXFileReference; includeInIndex = 1; name = thermopro_tx7b.c; path = rtl433/thermopro_tx7b.c; sourceTree = "<group>"; };
 		CDF7CF71C917DD0989F3C81E /* Upgrade.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Upgrade.swift; sourceTree = "<group>"; };
 		CE3A9E0CA263970ACE01BB45 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CEAEFC650045E6B064182B9D /* malibu_surfband.c */ = {isa = PBXFileReference; includeInIndex = 1; name = malibu_surfband.c; path = rtl433/malibu_surfband.c; sourceTree = "<group>"; };
+		CF59B7A432AB86EF827899A0 /* maverick_et73.c */ = {isa = PBXFileReference; includeInIndex = 1; name = maverick_et73.c; path = rtl433/maverick_et73.c; sourceTree = "<group>"; };
+		D18DB8286CE911A887E901EE /* atlantic_hp270.c */ = {isa = PBXFileReference; includeInIndex = 1; name = atlantic_hp270.c; path = rtl433/atlantic_hp270.c; sourceTree = "<group>"; };
+		D2865D3295B42582B1EC3000 /* lacrosse_tx141x.c */ = {isa = PBXFileReference; includeInIndex = 1; name = lacrosse_tx141x.c; path = rtl433/lacrosse_tx141x.c; sourceTree = "<group>"; };
+		D2C63DF18AABE93FF38B9C2F /* opus_xt300.c */ = {isa = PBXFileReference; includeInIndex = 1; name = opus_xt300.c; path = rtl433/opus_xt300.c; sourceTree = "<group>"; };
+		D327EFAAA53E9A1F8AED1A75 /* burnhardbbq.c */ = {isa = PBXFileReference; includeInIndex = 1; name = burnhardbbq.c; path = rtl433/burnhardbbq.c; sourceTree = "<group>"; };
+		D37C4F1A22B9310C53622008 /* fineoffset_wh52.c */ = {isa = PBXFileReference; includeInIndex = 1; name = fineoffset_wh52.c; path = rtl433/fineoffset_wh52.c; sourceTree = "<group>"; };
+		D3D8496CB0C6FD8011DE5DDD /* rfm69_lowpowerlab_moteino.c */ = {isa = PBXFileReference; includeInIndex = 1; name = rfm69_lowpowerlab_moteino.c; path = rtl433/rfm69_lowpowerlab_moteino.c; sourceTree = "<group>"; };
+		D48360A1B4136F74ACBC5022 /* tpms_gear_hive.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_gear_hive.c; path = rtl433/tpms_gear_hive.c; sourceTree = "<group>"; };
+		D4C4AD29860688013DA320F7 /* fineoffset_wn35.c */ = {isa = PBXFileReference; includeInIndex = 1; name = fineoffset_wn35.c; path = rtl433/fineoffset_wn35.c; sourceTree = "<group>"; };
+		D51022AA4E7DC86B6BE7E1CD /* wssensor.c */ = {isa = PBXFileReference; includeInIndex = 1; name = wssensor.c; path = rtl433/wssensor.c; sourceTree = "<group>"; };
+		D575C5640ED090EB32436E8D /* tpms_kia.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_kia.c; path = rtl433/tpms_kia.c; sourceTree = "<group>"; };
+		D76CBD645D157FEBC6EC4A33 /* inkbird_ith20r.c */ = {isa = PBXFileReference; includeInIndex = 1; name = inkbird_ith20r.c; path = rtl433/inkbird_ith20r.c; sourceTree = "<group>"; };
+		D88C6118D7D4AD335A42E133 /* directv.c */ = {isa = PBXFileReference; includeInIndex = 1; name = directv.c; path = rtl433/directv.c; sourceTree = "<group>"; };
+		D8916239754A86702784E618 /* davis_vp1.c */ = {isa = PBXFileReference; includeInIndex = 1; name = davis_vp1.c; path = rtl433/davis_vp1.c; sourceTree = "<group>"; };
+		D8957939219CED3C27D85849 /* tpms_porsche.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_porsche.c; path = rtl433/tpms_porsche.c; sourceTree = "<group>"; };
+		D9CE0CDD029356BE518DEAB4 /* ismartalarm.c */ = {isa = PBXFileReference; includeInIndex = 1; name = ismartalarm.c; path = rtl433/ismartalarm.c; sourceTree = "<group>"; };
+		DA607D1D9A4A5F84796FAFFA /* honeywell_wdb.c */ = {isa = PBXFileReference; includeInIndex = 1; name = honeywell_wdb.c; path = rtl433/honeywell_wdb.c; sourceTree = "<group>"; };
+		DBF018F0041BDB4160B993BD /* wallarge_cltx001.c */ = {isa = PBXFileReference; includeInIndex = 1; name = wallarge_cltx001.c; path = rtl433/wallarge_cltx001.c; sourceTree = "<group>"; };
+		DD05E6B84016D68300ED8DD6 /* vevor_7in1.c */ = {isa = PBXFileReference; includeInIndex = 1; name = vevor_7in1.c; path = rtl433/vevor_7in1.c; sourceTree = "<group>"; };
 		DD3B5FFC4D4321C876F4C27B /* MobileRFTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MobileRFTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DD7BD97CEA5B7D58F3364C05 /* ecodhome.c */ = {isa = PBXFileReference; includeInIndex = 1; name = ecodhome.c; path = rtl433/ecodhome.c; sourceTree = "<group>"; };
+		DDFADF1D4241DC3A972CAAF7 /* wt0124.c */ = {isa = PBXFileReference; includeInIndex = 1; name = wt0124.c; path = rtl433/wt0124.c; sourceTree = "<group>"; };
+		E0A09405340BE246F40B58AA /* watts_vision.c */ = {isa = PBXFileReference; includeInIndex = 1; name = watts_vision.c; path = rtl433/watts_vision.c; sourceTree = "<group>"; };
+		E0F50E3DEC9E44890B5F1B24 /* m_bus.c */ = {isa = PBXFileReference; includeInIndex = 1; name = m_bus.c; path = rtl433/m_bus.c; sourceTree = "<group>"; };
+		E108EE086FE0089647223536 /* lacrosse_tx34.c */ = {isa = PBXFileReference; includeInIndex = 1; name = lacrosse_tx34.c; path = rtl433/lacrosse_tx34.c; sourceTree = "<group>"; };
+		E33D2D705754C176E70A6608 /* renault_keyfob.c */ = {isa = PBXFileReference; includeInIndex = 1; name = renault_keyfob.c; path = rtl433/renault_keyfob.c; sourceTree = "<group>"; };
+		E3EFBC6AD677CC991B4BB50B /* kerui.c */ = {isa = PBXFileReference; includeInIndex = 1; name = kerui.c; path = rtl433/kerui.c; sourceTree = "<group>"; };
+		E4A13DAD5198EAA4E772628F /* infactory.c */ = {isa = PBXFileReference; includeInIndex = 1; name = infactory.c; path = rtl433/infactory.c; sourceTree = "<group>"; };
+		E53CB6D2082F3EB9B296CBDE /* hideki.c */ = {isa = PBXFileReference; includeInIndex = 1; name = hideki.c; path = rtl433/hideki.c; sourceTree = "<group>"; };
+		E541CC56453A024B0F826644 /* bresser_5in1.c */ = {isa = PBXFileReference; includeInIndex = 1; name = bresser_5in1.c; path = rtl433/bresser_5in1.c; sourceTree = "<group>"; };
+		E571BFF7CD81F4546AEDEDDF /* geo_minim.c */ = {isa = PBXFileReference; includeInIndex = 1; name = geo_minim.c; path = rtl433/geo_minim.c; sourceTree = "<group>"; };
+		E630457028524F1DE626083E /* nexus.c */ = {isa = PBXFileReference; includeInIndex = 1; name = nexus.c; path = rtl433/nexus.c; sourceTree = "<group>"; };
+		E63720BF51012EF30EE1021F /* ecoeye.c */ = {isa = PBXFileReference; includeInIndex = 1; name = ecoeye.c; path = rtl433/ecoeye.c; sourceTree = "<group>"; };
+		E71DE70F4E378B4D76A10A2B /* olympia_9571.c */ = {isa = PBXFileReference; includeInIndex = 1; name = olympia_9571.c; path = rtl433/olympia_9571.c; sourceTree = "<group>"; };
+		E7237E1D1EA91A505474C5A1 /* tpms_honda.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_honda.c; path = rtl433/tpms_honda.c; sourceTree = "<group>"; };
+		E7C865D562D2C1B8C8B58694 /* elster_power_meter.c */ = {isa = PBXFileReference; includeInIndex = 1; name = elster_power_meter.c; path = rtl433/elster_power_meter.c; sourceTree = "<group>"; };
+		E7CA255D7C906048DC6C4CEB /* ibis_beacon.c */ = {isa = PBXFileReference; includeInIndex = 1; name = ibis_beacon.c; path = rtl433/ibis_beacon.c; sourceTree = "<group>"; };
+		E863413F18A7DB735C455F07 /* vauno_en8822c.c */ = {isa = PBXFileReference; includeInIndex = 1; name = vauno_en8822c.c; path = rtl433/vauno_en8822c.c; sourceTree = "<group>"; };
+		E953C0B860DBC896FCDBCACD /* oil_smart.c */ = {isa = PBXFileReference; includeInIndex = 1; name = oil_smart.c; path = rtl433/oil_smart.c; sourceTree = "<group>"; };
+		E9AF4CCE5BFE7D09D0A88223 /* grill_thermometer.c */ = {isa = PBXFileReference; includeInIndex = 1; name = grill_thermometer.c; path = rtl433/grill_thermometer.c; sourceTree = "<group>"; };
+		E9EB05E4F9848541CBF74FE4 /* ert_scm.c */ = {isa = PBXFileReference; includeInIndex = 1; name = ert_scm.c; path = rtl433/ert_scm.c; sourceTree = "<group>"; };
+		EB4BF8EB2A5242DBA9C08397 /* lacrosse_th3.c */ = {isa = PBXFileReference; includeInIndex = 1; name = lacrosse_th3.c; path = rtl433/lacrosse_th3.c; sourceTree = "<group>"; };
+		EB75BF3A20833A2B976E2B6E /* honeywell_cm921.c */ = {isa = PBXFileReference; includeInIndex = 1; name = honeywell_cm921.c; path = rtl433/honeywell_cm921.c; sourceTree = "<group>"; };
+		EF0AC9937993A9D3FB399F56 /* geevon.c */ = {isa = PBXFileReference; includeInIndex = 1; name = geevon.c; path = rtl433/geevon.c; sourceTree = "<group>"; };
+		EFCF1E9B6ABC1BBF6B63755B /* scmplus.c */ = {isa = PBXFileReference; includeInIndex = 1; name = scmplus.c; path = rtl433/scmplus.c; sourceTree = "<group>"; };
+		EFD62AEDC0983094D9E3A6F6 /* tpms_imars_t240.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_imars_t240.c; path = rtl433/tpms_imars_t240.c; sourceTree = "<group>"; };
+		F08802F6ADADE5BDD9BBD135 /* sainlogic_sa8.c */ = {isa = PBXFileReference; includeInIndex = 1; name = sainlogic_sa8.c; path = rtl433/sainlogic_sa8.c; sourceTree = "<group>"; };
+		F228EAE0CE3A6AB64C5A0EBB /* apator_metra_erm30.c */ = {isa = PBXFileReference; includeInIndex = 1; name = apator_metra_erm30.c; path = rtl433/apator_metra_erm30.c; sourceTree = "<group>"; };
+		F2DE8F554A06435C5C175146 /* baldr_hcs706.c */ = {isa = PBXFileReference; includeInIndex = 1; name = baldr_hcs706.c; path = rtl433/baldr_hcs706.c; sourceTree = "<group>"; };
+		F337D81B2136F363D3BC4498 /* tpms_ave.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_ave.c; path = rtl433/tpms_ave.c; sourceTree = "<group>"; };
+		F3C64B97EC925544D430EB38 /* thermopro_tp211b.c */ = {isa = PBXFileReference; includeInIndex = 1; name = thermopro_tp211b.c; path = rtl433/thermopro_tp211b.c; sourceTree = "<group>"; };
+		F45A5E9E28AA9C405F8FC7B6 /* omni.c */ = {isa = PBXFileReference; includeInIndex = 1; name = omni.c; path = rtl433/omni.c; sourceTree = "<group>"; };
+		F659E43E0407034E8EF644AC /* tpms_schrader_motorcycle.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tpms_schrader_motorcycle.c; path = rtl433/tpms_schrader_motorcycle.c; sourceTree = "<group>"; };
+		F7294872BC95C9C1463B4C52 /* thermor_a6n_132tx.c */ = {isa = PBXFileReference; includeInIndex = 1; name = thermor_a6n_132tx.c; path = rtl433/thermor_a6n_132tx.c; sourceTree = "<group>"; };
+		F74ABD590360F99530191E34 /* jasco.c */ = {isa = PBXFileReference; includeInIndex = 1; name = jasco.c; path = rtl433/jasco.c; sourceTree = "<group>"; };
+		F8E1D6098A84F7066CAAE513 /* baldr_hcs528arf.c */ = {isa = PBXFileReference; includeInIndex = 1; name = baldr_hcs528arf.c; path = rtl433/baldr_hcs528arf.c; sourceTree = "<group>"; };
+		F92C39F59C10CFC8BEE25793 /* ws2032.c */ = {isa = PBXFileReference; includeInIndex = 1; name = ws2032.c; path = rtl433/ws2032.c; sourceTree = "<group>"; };
+		F985554FEAB97CAF2E6ECC3C /* code_alarm_car_remote.c */ = {isa = PBXFileReference; includeInIndex = 1; name = code_alarm_car_remote.c; path = rtl433/code_alarm_car_remote.c; sourceTree = "<group>"; };
+		F9E9ABED7181E89F7A886561 /* power_smart.c */ = {isa = PBXFileReference; includeInIndex = 1; name = power_smart.c; path = rtl433/power_smart.c; sourceTree = "<group>"; };
+		FAA7B537390DE333FCB54420 /* ec3k.c */ = {isa = PBXFileReference; includeInIndex = 1; name = ec3k.c; path = rtl433/ec3k.c; sourceTree = "<group>"; };
+		FB576A7E30F5C5CF8EEC5184 /* lacrossews.c */ = {isa = PBXFileReference; includeInIndex = 1; name = lacrossews.c; path = rtl433/lacrossews.c; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -111,6 +748,333 @@
 			path = UITests;
 			sourceTree = "<group>";
 		};
+		328B317CD835420A46EA78FE /* Decoder */ = {
+			isa = PBXGroup;
+			children = (
+				8B9A1CB8166DB6FD6ADF11F5 /* decoder_bridge.c */,
+				7C42E2516A3A7C89EE6A6D36 /* abmt.c */,
+				660D309800097BB0EC74F267 /* abuf.c */,
+				8BFD8CC678B9199D60830DF7 /* acurite.c */,
+				843220555B99089D0EB2183F /* acurite_01185m.c */,
+				292C95EB7945DE504A6A8326 /* alecto.c */,
+				3AF6EE727AC5563372E89F6E /* alps_fwb1u545.c */,
+				760CDC05C657F5C62CB8F6BD /* ambient_weather.c */,
+				A9DE8923BBEE45CB42245041 /* ambientweather_tx8300.c */,
+				18BA699A55FA743CAB1EBBEB /* ambientweather_wh31e.c */,
+				3B185364EC7A76EC600FF02C /* apator_metra_eitn30.c */,
+				F228EAE0CE3A6AB64C5A0EBB /* apator_metra_erm30.c */,
+				76D15D6F86FEE768A1F35BE3 /* archos_tbh.c */,
+				9EA5A8BA86C3D62144A3DEC1 /* arexx_ml.c */,
+				7169785E502102DC65459AA0 /* astrostart_2000.c */,
+				CCA027757983427720F06B34 /* atech_ws308.c */,
+				D18DB8286CE911A887E901EE /* atlantic_hp270.c */,
+				BC8E49701EE4CF71B9E4465F /* audiovox_pro_oe3b.c */,
+				8EB195751EF0B8A7CA4D7436 /* auriol_aft77b2.c */,
+				3A8F90EF47D18DE6E1FBF1CF /* auriol_afw2a1.c */,
+				6073CF609A19594F622106BE /* auriol_ahfl.c */,
+				2A1369E9A6D480E537DBCBD3 /* auriol_hg02832.c */,
+				81BF6FC016E38A6146903E70 /* auriol_hg04641a.c */,
+				6CEB6F155114388A69A0EBEF /* badger_orion_endpoint.c */,
+				9A321DBA3CE99816AFD6199B /* badger_water.c */,
+				F8E1D6098A84F7066CAAE513 /* baldr_hcs528arf.c */,
+				F2DE8F554A06435C5C175146 /* baldr_hcs706.c */,
+				7882D036FBD0B2A5416D0E4A /* baldr_therm.c */,
+				78DDC9EF63608FF1CB9AC872 /* baylan_um1.c */,
+				B271DD8C4DDC1583A276B0DF /* bit_util.c */,
+				070C3E88843271F0AB4B2983 /* bitbuffer.c */,
+				CAC8E082607DEA74D2FD5A44 /* blyss.c */,
+				64EDD8D6AAFCC351BC894B0D /* bm5.c */,
+				798B65E98FD9DFF1D25F16B9 /* bresser_3ch.c */,
+				E541CC56453A024B0F826644 /* bresser_5in1.c */,
+				317148A33ED8FB8A863F595F /* bresser_6in1.c */,
+				3BD7F6AEFDAA84042E788B1F /* bresser_7in1.c */,
+				5512A9FDEE6FAF6894CEED19 /* bresser_garden.c */,
+				5BF7CDF1F3B9E6AE241D4DDD /* bresser_leakage.c */,
+				3C0B2D2282067392EE196B85 /* bresser_lightning.c */,
+				476BC4E1B4BDB9E8AFAB1586 /* bresser_st1005h.c */,
+				D327EFAAA53E9A1F8AED1A75 /* burnhardbbq.c */,
+				A6B3D7F3AAF5B47D4BD272B3 /* calibeur.c */,
+				3E8A697C9BF438543F8AC1CD /* cardin.c */,
+				A7475B117ACFF1F2AF94885B /* cavius.c */,
+				52A5DBFD1DFF0D771F3FE585 /* celsia_czc1.c */,
+				107D9CBEA9364994DCED8F65 /* chamberlain_cwpirc.c */,
+				8C78234C3A9D40550BA5F470 /* chrysler_car_remote.c */,
+				30B3DCA416755EE49C94D79F /* cmr113.c */,
+				F985554FEAB97CAF2E6ECC3C /* code_alarm_car_remote.c */,
+				C31B81F9F59F26A40878AD01 /* companion_wtr001.c */,
+				BB450F5FD2DCD71B1B1134CB /* compat_time.c */,
+				7EF4A6D9392C04D486525E74 /* compustar_1wg3r.c */,
+				62C6904B4767C6F23A380E05 /* continental_car_remote.c */,
+				3A99786BA099618DFDE2921C /* cotech_36_7959.c */,
+				8C0FBBF8C0AFE1014FDE94FF /* ctt_life_power_hybrid.c */,
+				51057E236DF5B452CB90D652 /* current_cost.c */,
+				54B8B99166E97DFB378AAD98 /* danfoss.c */,
+				3BC7075D2A9AF200608E1BBA /* data.c */,
+				004FAA691330C856FCAF9A84 /* davis_vantage.c */,
+				D8916239754A86702784E618 /* davis_vp1.c */,
+				ABF3FF48F8D6299AE9EB8567 /* decoder_util.c */,
+				033AA10B6CA3D9886228DFE4 /* deltadore_x3d.c */,
+				1373E27F75EE93DF11E9AA6B /* digitech_xc0324.c */,
+				D88C6118D7D4AD335A42E133 /* directv.c */,
+				0CB23742C962430D14298103 /* dsc.c */,
+				A42FC4FA0C6FA05F0110CCE7 /* eberle_instat868r1.c */,
+				FAA7B537390DE333FCB54420 /* ec3k.c */,
+				DD7BD97CEA5B7D58F3364C05 /* ecodhome.c */,
+				E63720BF51012EF30EE1021F /* ecoeye.c */,
+				69B7C61A0329715A2E1FD263 /* ecowitt.c */,
+				A33CB71F441101C401DB30E1 /* ecowitt_lds01.c */,
+				6B433FE536407C0406A8D642 /* efergy_e2_classic.c */,
+				2DB76EDD86F466DAA7DDC2AF /* efergy_optical.c */,
+				14C2A65EA180AEA74091C8B0 /* efth800.c */,
+				64BDDF67FC07BB88CBDC80CF /* elero.c */,
+				A3BEFDA89631ECBC18DF8B36 /* elsner_solexa.c */,
+				E7C865D562D2C1B8C8B58694 /* elster_power_meter.c */,
+				1D3F5CE3085F1F4ADDB5D945 /* emax.c */,
+				8C8B6519E5E35F6D3C7A5286 /* emontx.c */,
+				91D23A166A1F96BE9031C604 /* emos_e6016.c */,
+				7B967590158AEE1E0112A77C /* emos_e6016_rain.c */,
+				C20FB3C77501AB8DBDC1F6EF /* en2058.c */,
+				B2ED5B45580089B365BB0D92 /* ert_idm.c */,
+				E9EB05E4F9848541CBF74FE4 /* ert_scm.c */,
+				7B28030A538004853CD5F714 /* esic_emt7110.c */,
+				9DF616AAB41247BD0BE01E35 /* esperanza_ews.c */,
+				AD715FF697C595A067DE696A /* esun_en2053.c */,
+				38B0059654369B9FA67FA639 /* fineoffset.c */,
+				AFA1980A29CA2AA81CBB6B4C /* fineoffset_wh1050.c */,
+				1C27D45178A3AC84731C3A18 /* fineoffset_wh1080.c */,
+				2109ACBD33EB847DF85DD025 /* fineoffset_wh31l.c */,
+				1EF5307DD4178FAB10A69611 /* fineoffset_wh43.c */,
+				B6A5CFCD023BDADC519E17D3 /* fineoffset_wh45.c */,
+				93CDD7C5D7A1B180160FF93F /* fineoffset_wh46.c */,
+				D37C4F1A22B9310C53622008 /* fineoffset_wh52.c */,
+				30D4822B2B6A2E3F10392D37 /* fineoffset_wh55.c */,
+				2063FA4EDE133D1801137986 /* fineoffset_wn34.c */,
+				D4C4AD29860688013DA320F7 /* fineoffset_wn35.c */,
+				A49FF6349D62719AF2CE6A90 /* fineoffset_ws80.c */,
+				7DE0869E51E775E84070C8B7 /* fineoffset_ws85.c */,
+				298BF61FA74080E13DB6A7CB /* fineoffset_ws90.c */,
+				9B2499C9D21974E51C6E4CB1 /* firstalert_onelink.c */,
+				8C010F08F59C7E3BE679629D /* florabest.c */,
+				535A2CCE55469A1B6614939D /* flowis.c */,
+				150B6067CC0457D17ACB8EAA /* forever_young_rth11.c */,
+				3C3014B7BA42A615B26F057F /* fsl_scoreboard.c */,
+				435AA249070E94E03A8D72A2 /* ft004b.c */,
+				1EE1AD0DC900AC54644FD47B /* funkbus.c */,
+				2EEFD7939989525D9C616981 /* gangqi.c */,
+				4CCFFCA11C2934D99182A5FE /* gasmate_ba1008.c */,
+				3EE31D943D8BF7B44EEF62B3 /* ge_coloreffects.c */,
+				EF0AC9937993A9D3FB399F56 /* geevon.c */,
+				4A646183F19ACA9CCDCB30B2 /* geevon_tx19.c */,
+				145E2396BFCD281629B6323F /* generic_motion.c */,
+				47E90D61A7B50BA6F2C8FDD1 /* generic_remote.c */,
+				8AC6CCB73A68A85D8BE80F1A /* generic_temperature_sensor.c */,
+				E571BFF7CD81F4546AEDEDDF /* geo_minim.c */,
+				43095516080FE31CB445F9A8 /* gm_car_remote.c */,
+				A471F88DA5AA93B9F75A6571 /* govee.c */,
+				64B2FE8F9738F6D485E31044 /* govee_h5059.c */,
+				25963ED3D8854E17783E241E /* govee_h5112.c */,
+				8E597C98075F06EF468E6A55 /* govee_h5310.c */,
+				C8B22A82F53D6F12A4483632 /* gridstream.c */,
+				E9AF4CCE5BFE7D09D0A88223 /* grill_thermometer.c */,
+				9BDBC52631BC673A772DCEA9 /* gt_tmbbq05.c */,
+				C7C2409D3ADED6FDE1334A50 /* gt_wt_02.c */,
+				CCBA989ABFD96CFBC94D582B /* gt_wt_03.c */,
+				A51F111A4701104985AD3441 /* hcs200.c */,
+				124C45AC0B5C5D3F92D6101A /* hcs361.c */,
+				CCFD09FC7288B3994B263F9B /* hcs362.c */,
+				2149789AE99E7E294650C5C5 /* heatmiser_prtw.c */,
+				E53CB6D2082F3EB9B296CBDE /* hideki.c */,
+				3EF4A9CAE8491EED5DAE9174 /* holman_ws5029.c */,
+				25D8C856BFBE48CB63B30240 /* homelead_hg9901.c */,
+				4B8CD5FC9C3B8E5BB157FD51 /* honeywell.c */,
+				EB75BF3A20833A2B976E2B6E /* honeywell_cm921.c */,
+				DA607D1D9A4A5F84796FAFFA /* honeywell_wdb.c */,
+				9DA347CAAE245797078EEBCB /* hormann.c */,
+				5053874A576861ECEB37F698 /* ht680.c */,
+				E7CA255D7C906048DC6C4CEB /* ibis_beacon.c */,
+				E4A13DAD5198EAA4E772628F /* infactory.c */,
+				D76CBD645D157FEBC6EC4A33 /* inkbird_ith20r.c */,
+				77763DA8248C3602E867CABC /* insteon.c */,
+				94210668F8231150EF5BF1A1 /* interlogix.c */,
+				D9CE0CDD029356BE518DEAB4 /* ismartalarm.c */,
+				F74ABD590360F99530191E34 /* jasco.c */,
+				A1ACCFCD219ED79FABD7A1C1 /* kedsum.c */,
+				E3EFBC6AD677CC991B4BB50B /* kerui.c */,
+				81261FA39C08937363D82091 /* kingheight_5107.c */,
+				0C0C19F26CC5DA9767D04695 /* lacrosse.c */,
+				729E13A00DF11934836AA27C /* lacrosse_breezepro.c */,
+				24DEAAB4526E611E4A6D332E /* lacrosse_r1.c */,
+				EB4BF8EB2A5242DBA9C08397 /* lacrosse_th3.c */,
+				D2865D3295B42582B1EC3000 /* lacrosse_tx141x.c */,
+				AC830B63EBC74E4500FB9765 /* lacrosse_tx22uit.c */,
+				9BCF3A1F34D6190FC0B269FE /* lacrosse_tx31u.c */,
+				E108EE086FE0089647223536 /* lacrosse_tx34.c */,
+				5C075F321216720FEF527AC1 /* lacrosse_tx35.c */,
+				58F5CD7DF030E950389B68EB /* lacrosse_wr1.c */,
+				137FCEC09DDB4413CE531A73 /* lacrosse_ws6868.c */,
+				21A8DDBF9EE46CC349DB9E12 /* lacrosse_ws7000.c */,
+				FB576A7E30F5C5CF8EEC5184 /* lacrossews.c */,
+				22E30D29C882EA28AD1A0C1C /* logger.c */,
+				E0F50E3DEC9E44890B5F1B24 /* m_bus.c */,
+				CEAEFC650045E6B064182B9D /* malibu_surfband.c */,
+				4EABC3BBD5A6D4341FFBF9C7 /* marantec.c */,
+				4F5FD794D6B0BDE71D548B60 /* marlec_solar.c */,
+				172D8AFB7A3D6CF2434BACB4 /* martec_mplcd.c */,
+				CF59B7A432AB86EF827899A0 /* maverick_et73.c */,
+				3D6F0DD3BAA1BED96DC0384C /* maverick_et73x.c */,
+				B46021BA851850EA2EBFE0C1 /* maverick_xr30.c */,
+				58752A09EDD4BCBD21E1C540 /* maverick_xr50.c */,
+				90CA8682FAFE39F9EE6662E8 /* mcpower_kinetic.c */,
+				C8F3F25640FD43D03DAE5622 /* mic6sc2_car_remote.c */,
+				B19C7F735AF642CC4A2EB2A2 /* missil_ml0757.c */,
+				753F9AC9EF0F0D43BBCED7F2 /* mueller_hotrod.c */,
+				36D0E1F38A243D71CCDA7C0F /* neptune_r900.c */,
+				54ED760939D2913974CE64D7 /* netatmo_thw.c */,
+				5D94C240EA400BC2A96E1411 /* newkaku.c */,
+				9B94476E1E32835A844AEBF0 /* nexa.c */,
+				E630457028524F1DE626083E /* nexus.c */,
+				060CB631B4E662892EE26E95 /* norgo.c */,
+				E953C0B860DBC896FCDBCACD /* oil_smart.c */,
+				262546B23BBDEBF92E054177 /* oil_standard.c */,
+				02A30E87D2D5A4BF82D884DD /* oil_watchman.c */,
+				483623BB977FA8FD5B3EFB9C /* oil_watchman_advanced.c */,
+				E71DE70F4E378B4D76A10A2B /* olympia_9571.c */,
+				F45A5E9E28AA9C405F8FC7B6 /* omni.c */,
+				4ED7639B33141B1F35228699 /* opel_mokka.c */,
+				D2C63DF18AABE93FF38B9C2F /* opus_xt300.c */,
+				2B0853BD174C7C8402FA4EE6 /* oregon_scientific.c */,
+				68928D02DF324198DA673906 /* oregon_scientific_sl109h.c */,
+				6389E4C78E5D496F0E860369 /* oregon_scientific_v1.c */,
+				BFCBBBE6B8DB56211A4A267F /* oregon_scientific_wmr500.c */,
+				94EC0D9AD8608497502FA6F5 /* oria_wa150km.c */,
+				8DE9F3A77DA7DD11DBCCE8CC /* paradox_magellan.c */,
+				5278602B8ACDB7BBDF77102B /* philips_aj3650.c */,
+				5E50CEB8AF3A1711C2EBBAB0 /* philips_aj7010.c */,
+				F9E9ABED7181E89F7A886561 /* power_smart.c */,
+				55D0E231482FA5FBBCB1598B /* proflame2.c */,
+				3532ABF6533529E03737464E /* prologue.c */,
+				8E8696CFEE130FF60C6B46DC /* proove.c */,
+				532DCFA2B3E58EFCE0639162 /* pulse_slicer.c */,
+				A621ACBB7C573C54C184EF9D /* quhwa.c */,
+				C53CF95CBEC448803343AC2B /* radiohead_ask.c */,
+				B466627D092F5A736C799A25 /* rainpoint.c */,
+				538A308BD2CD4A96BBFF8366 /* rainpoint_hcs012arf.c */,
+				486A9959602A416086832C99 /* regency_fan.c */,
+				E33D2D705754C176E70A6608 /* renault_keyfob.c */,
+				11869D142285B721DFFB16A6 /* revolt_nc5462.c */,
+				B95AEDD0B939DA4FE11CE868 /* revolt_zx7717.c */,
+				D3D8496CB0C6FD8011DE5DDD /* rfm69_lowpowerlab_moteino.c */,
+				98AE1F85AE02241E239925F3 /* rfxmeter.c */,
+				ABB529043E8557505806238B /* risco_agility.c */,
+				A2B1B3D42F45B2F564C7F823 /* rojaflex.c */,
+				4A8F63B658E7175C229C7E24 /* rosstech_dcu706.c */,
+				9E2888DA858CC479727C9D34 /* rubicson.c */,
+				2EC8342682EE2CD31CD48C9A /* rubicson_48659.c */,
+				6724D644B20E18FB1DC7A8FD /* rubicson_pool_48942.c */,
+				87A6ED46C33D4A69E62E4A49 /* s3318p.c */,
+				F08802F6ADADE5BDD9BBD135 /* sainlogic_sa8.c */,
+				4998C6CD23474FB1B755AE37 /* schou_72543_rain.c */,
+				42917F61C9E18220A19219E1 /* schraeder.c */,
+				EFCF1E9B6ABC1BBF6B63755B /* scmplus.c */,
+				8154F90D9FD087D880332144 /* sharp_spc775.c */,
+				9FE9643B9956F0EB5E90DBED /* shenzhen_wale_wl_th6r.c */,
+				B7166E21CD58A000BA9D7A92 /* siemens_5wy72xx.c */,
+				4C62B1C9FDD88978AF1EC7B4 /* silver_spring_mesh.c */,
+				95115C9D4A5B414404C83FE7 /* silvercrest.c */,
+				513A8704EFEA1AB80FE7225D /* simplisafe.c */,
+				495BFC1B01A2CD94E2AED2A6 /* simplisafe_gen3.c */,
+				5EC728E0DAD8DE6CE34F364C /* solight_te44.c */,
+				2403B41FF794F62FC67A7DA2 /* somfy_iohc.c */,
+				C964E44EB260B51872988CF3 /* somfy_rts.c */,
+				71C154543B5FA9920E36DCE0 /* springfield.c */,
+				B978A5EC8334400F4CC6ED08 /* srsmith_pool_srs_2c_tx.c */,
+				A99482FDF1D6A9C1FD989960 /* steelmate.c */,
+				248C160E50B54229DC7CB671 /* telco_remote.c */,
+				13F98F816CBE99443827F744 /* telldus_ft0385r.c */,
+				1327D5C22D38CFF43B550B3E /* tfa_14_1504_v2.c */,
+				401C9ADC60FA578C510E8F1A /* tfa_30_3196.c */,
+				73B076ED2BF56A2204E7F693 /* tfa_30_3221.c */,
+				1559BC5CF1645C3AAA36F160 /* tfa_30_3307.c */,
+				2DD2FCE61B04EA9EEBF90665 /* tfa_30_390x.c */,
+				4AA90B2DC15022EC7571530C /* tfa_drop_30.3233.c */,
+				91621EC840145848895AF674 /* tfa_marbella.c */,
+				0A481610D249F2DFF456193B /* tfa_pool_thermometer.c */,
+				C0218681250B3E4D5AB26FE4 /* tfa_twin_plus_30.3049.c */,
+				8024A57CB8123EB17506D377 /* thermopro_tp11.c */,
+				4C9EB5A4B63EE611862EDFCE /* thermopro_tp12.c */,
+				F3C64B97EC925544D430EB38 /* thermopro_tp211b.c */,
+				881302682DDB0CC91D890A0F /* thermopro_tp28b.c */,
+				72DF6715DF0E8434E9FF1D08 /* thermopro_tp82xb.c */,
+				61ECEC0DF3212F82E0315387 /* thermopro_tp86xb.c */,
+				CDE236B0881B3A580F0E0415 /* thermopro_tx7b.c */,
+				C8777B9398C628E5D0BB97D2 /* thermor.c */,
+				F7294872BC95C9C1463B4C52 /* thermor_a6n_132tx.c */,
+				AC0F7658DA4CF0CE47C24BF5 /* tpms_abarth124.c */,
+				BB06D9E16DCFB1E872F69E91 /* tpms_airpuxem.c */,
+				F337D81B2136F363D3BC4498 /* tpms_ave.c */,
+				3773F3080784356AD0DE40EE /* tpms_bmw.c */,
+				1D6B4C8725D7001723A0FB65 /* tpms_bmw_g3.c */,
+				6CF0542F2FC24B2F8CBCB296 /* tpms_careud.c */,
+				0C46F4F9D0BBD24FC64F283A /* tpms_citroen.c */,
+				44E0C91A3B2FFD2C9D90E9F4 /* tpms_eezrv.c */,
+				3C9B1F73288FCFD3316C1D61 /* tpms_elantra2012.c */,
+				2FF8F301AFF1B5EB1BC886F3 /* tpms_ford.c */,
+				D48360A1B4136F74ACBC5022 /* tpms_gear_hive.c */,
+				8D7D4648ECDA7AC47C79D8A4 /* tpms_gm.c */,
+				E7237E1D1EA91A505474C5A1 /* tpms_honda.c */,
+				BB6E4E0918A0B4161617F540 /* tpms_hyundai_vdo.c */,
+				EFD62AEDC0983094D9E3A6F6 /* tpms_imars_t240.c */,
+				473D102CCED1629214D97C32 /* tpms_jansite_solar.c */,
+				66327EC379604C4C0B3CC00E /* tpms_jansite_ty468.c */,
+				3A6D236F8179DD0E3D746862 /* tpms_jansite_ty588.c */,
+				D575C5640ED090EB32436E8D /* tpms_kia.c */,
+				02DF0BD3C8A2CEB2AD963B51 /* tpms_mercedes_benz.c */,
+				2E3D5F9EB1050C4A31320C86 /* tpms_nissan.c */,
+				178DB81CE0603CAD3B3491EC /* tpms_pmv107j.c */,
+				D8957939219CED3C27D85849 /* tpms_porsche.c */,
+				972B9EBACB3F190E2915B010 /* tpms_renault.c */,
+				42F9E772E17B2EE2A714D33B /* tpms_renault_0435r.c */,
+				967F000A59D75695E1B910CD /* tpms_schrader_fsk.c */,
+				F659E43E0407034E8EF644AC /* tpms_schrader_motorcycle.c */,
+				357A15D3033F05AB803B4635 /* tpms_sefis_m3.c */,
+				3C05FB45E802AFE3C223C03F /* tpms_smartire.c */,
+				8DEA6FEF841FD344603D2384 /* tpms_toyota.c */,
+				8265F64D5DD5B7E5879F001E /* tpms_truck.c */,
+				30104F6536B5262E3DB8C0FB /* tpms_trw.c */,
+				BFD169E3AB240B8FA23EFAF2 /* tpms_tyreguard400.c */,
+				239DB803E0AC00CDAC6D10CD /* tpms_valvecap_solar.c */,
+				25245A5085680CC3824E01A9 /* tpms_zeepin.c */,
+				2561955A43012E908281BFDA /* tr_502msv.c */,
+				29776835CA58473B408A89A1 /* ts_ft002.c */,
+				3A74A0C5BB2A8B3A4EF19A83 /* ttx201.c */,
+				AA565F6EDC96986B2B35D4ED /* typhur_sync_gold.c */,
+				07310D52A23913F9350A071A /* universalfanctrl.c */,
+				ABD6480888FAFCE2EDE6161B /* vaillant_vrt340f.c */,
+				E863413F18A7DB735C455F07 /* vauno_en8822c.c */,
+				DD05E6B84016D68300ED8DD6 /* vevor_7in1.c */,
+				0D9087CE2E684B1D5AF38BF0 /* vion_c6500.c */,
+				893E6FAC2B04F7B11FCD44FE /* visonic_powercode.c */,
+				DBF018F0041BDB4160B993BD /* wallarge_cltx001.c */,
+				18D1763F101139454C66C122 /* watchman_plus.c */,
+				9DC8196D2C55E1C612E18128 /* watts_thermostat.c */,
+				E0A09405340BE246F40B58AA /* watts_vision.c */,
+				26AFC47189D3B8014C86D7DA /* watts_wfht_rf.c */,
+				B9DE702C6822695BC4DDA86C /* waveman.c */,
+				C2F8DB4E90BE7470A9C951F8 /* wec2103.c */,
+				69375785F4C0177CC7B3A23B /* wg_pb12v1.c */,
+				F92C39F59C10CFC8BEE25793 /* ws2032.c */,
+				D51022AA4E7DC86B6BE7E1CD /* wssensor.c */,
+				DDFADF1D4241DC3A972CAAF7 /* wt0124.c */,
+				A31DA7636D884180BE549004 /* wt450.c */,
+				6A517914EFE6B945819A0A69 /* x10_rf.c */,
+				85FFC4212C6C527DC76B3DAC /* x10_sec.c */,
+				4F90A29C7E4ECFE3AE237253 /* yale_hsa.c */,
+				3303879AA2423BF5988191AE /* decoder_bridge.h */,
+			);
+			name = Decoder;
+			path = Decoder;
+			sourceTree = "<group>";
+		};
 		3CB6DADDE3145E329305F6B3 /* MobileRF */ = {
 			isa = PBXGroup;
 			children = (
@@ -145,6 +1109,7 @@
 				E38DC5A3CDBF9931CAF0FE7C /* Shared */,
 				FB07F929A64F77518A67C58F /* Tests */,
 				2314B93A5F8A8F3CC29968DD /* UITests */,
+				328B317CD835420A46EA78FE /* Decoder */,
 			);
 			sourceTree = "<group>";
 		};
@@ -320,6 +1285,324 @@
 				FBFF6CE578AE52C10FFD4C09 /* Radio.swift in Sources */,
 				A7083C25F170A67326B780A6 /* Stage.swift in Sources */,
 				FBE1D707122AC0BC92C4494C /* Upgrade.swift in Sources */,
+				36DA849AF4BE518439604AB4 /* decoder_bridge.c in Sources */,
+				2C78A7EE09F7B13C42510873 /* abmt.c in Sources */,
+				52BD5204900BCC780F5CD191 /* abuf.c in Sources */,
+				37A73FA00CD65D442295F009 /* acurite.c in Sources */,
+				CBE57E53C355369475570FDC /* acurite_01185m.c in Sources */,
+				5CE51281B6D1818EF20B982F /* alecto.c in Sources */,
+				1F80645110DE8DE4BFB063AF /* alps_fwb1u545.c in Sources */,
+				161A5CC867AC3DBCC5DA1A27 /* ambient_weather.c in Sources */,
+				C8F2AF62B63D8F9BD9C34B0E /* ambientweather_tx8300.c in Sources */,
+				B6DD6599EC8356F6F2277794 /* ambientweather_wh31e.c in Sources */,
+				CF676DAF62D4894E45BC23A0 /* apator_metra_eitn30.c in Sources */,
+				478844A8F0901A998A7434DA /* apator_metra_erm30.c in Sources */,
+				9EDF90119D9BB054B130490D /* archos_tbh.c in Sources */,
+				12EE40694E2FBBAD3B74E414 /* arexx_ml.c in Sources */,
+				F386FA5840650993D9EBF36E /* astrostart_2000.c in Sources */,
+				3836162B5F06969E42A94CC0 /* atech_ws308.c in Sources */,
+				3707D23ACF495905D62AC402 /* atlantic_hp270.c in Sources */,
+				002CFE25E996395826F7D5A8 /* audiovox_pro_oe3b.c in Sources */,
+				3EA85C55986FBDFEF58C64C6 /* auriol_aft77b2.c in Sources */,
+				F49F191F207B060936D4D9FD /* auriol_afw2a1.c in Sources */,
+				17620482CB232C00F9A4AF57 /* auriol_ahfl.c in Sources */,
+				A7C4260587953FADA92835F1 /* auriol_hg02832.c in Sources */,
+				84A6C5E0E585EED6EBC2EBAA /* auriol_hg04641a.c in Sources */,
+				3EB0CA1B0331BD2102E4D709 /* badger_orion_endpoint.c in Sources */,
+				BA190C773BBD23A393652E90 /* badger_water.c in Sources */,
+				CE1E28889B3DE4801B573BB4 /* baldr_hcs528arf.c in Sources */,
+				CF14D0BECAFB770D9196C9D6 /* baldr_hcs706.c in Sources */,
+				3E98A68C5BA44F5BBA5290B3 /* baldr_therm.c in Sources */,
+				C69D1526A56C5DC15A387948 /* baylan_um1.c in Sources */,
+				E890FC26D7440845B537735A /* bit_util.c in Sources */,
+				73A93D8858768820BCF85E46 /* bitbuffer.c in Sources */,
+				32096391ED136AA75BF4DDEC /* blyss.c in Sources */,
+				FE96BA8D1B237704502D2870 /* bm5.c in Sources */,
+				C865E9CF58418EDEBC3AAB95 /* bresser_3ch.c in Sources */,
+				BAD703B58C05B348EEA9D2B3 /* bresser_5in1.c in Sources */,
+				9268AE49A9C6FCA8C78F802A /* bresser_6in1.c in Sources */,
+				B45E7218A567D4C5106D0E58 /* bresser_7in1.c in Sources */,
+				D6E55F4F597410998FA1BF10 /* bresser_garden.c in Sources */,
+				DBF93B006722138EC2958C4B /* bresser_leakage.c in Sources */,
+				20AE69B4020DCC691907D333 /* bresser_lightning.c in Sources */,
+				36F78470F74C8ABECA5C0488 /* bresser_st1005h.c in Sources */,
+				C9EEF85C10D6298D8A9005BC /* burnhardbbq.c in Sources */,
+				DAF235B95EBA9E6557786106 /* calibeur.c in Sources */,
+				CF311B2553BA3188DDBFDEA4 /* cardin.c in Sources */,
+				17977ED1322B1DA0A7F16C63 /* cavius.c in Sources */,
+				F0E9331FED1148D2B5FB8F52 /* celsia_czc1.c in Sources */,
+				46C11ADA089973CD14C9AD3C /* chamberlain_cwpirc.c in Sources */,
+				19B156792C065646EEF33104 /* chrysler_car_remote.c in Sources */,
+				96001E7F88289F555870DA6C /* cmr113.c in Sources */,
+				07813C6A6DF92D8179ED2BEC /* code_alarm_car_remote.c in Sources */,
+				99957A69F11EDFCDAA0C12F7 /* companion_wtr001.c in Sources */,
+				BA17FA62A33BB68B0B8D9BFD /* compat_time.c in Sources */,
+				C2E0D27227C4871008D7A092 /* compustar_1wg3r.c in Sources */,
+				E62091FE88B44A722E8A2ABD /* continental_car_remote.c in Sources */,
+				6C7E4BA87E0682A04DB81836 /* cotech_36_7959.c in Sources */,
+				07FB575E381ED3AC9D97AC3A /* ctt_life_power_hybrid.c in Sources */,
+				1ED83D1206B9332A34C924AB /* current_cost.c in Sources */,
+				A2610C300205713547BDB912 /* danfoss.c in Sources */,
+				35D5E1B82FAA286BA84B3ACD /* data.c in Sources */,
+				BC470BFDB9CB72041A1B03A8 /* davis_vantage.c in Sources */,
+				B1D2A4156E9BFEB58287D97D /* davis_vp1.c in Sources */,
+				CD25E7E94C95C644970DDB92 /* decoder_util.c in Sources */,
+				7B15AE10AA53E22B5CF55694 /* deltadore_x3d.c in Sources */,
+				10B343DEDAF542891EBC7F76 /* digitech_xc0324.c in Sources */,
+				F8D6639CCA708FC67E23A88A /* directv.c in Sources */,
+				1FC8F2F6530808E625FE222B /* dsc.c in Sources */,
+				9CE747F7EA7F564E46648184 /* eberle_instat868r1.c in Sources */,
+				338DE4D2D552BBB8346A6F6E /* ec3k.c in Sources */,
+				B120B5D89DD7C790934E013F /* ecodhome.c in Sources */,
+				3C8137DCC972516F3F3AE27F /* ecoeye.c in Sources */,
+				727D15539614C7B1C6CD19D0 /* ecowitt.c in Sources */,
+				F3EF2D92145429B438997BDC /* ecowitt_lds01.c in Sources */,
+				76687EB5C7AD2EB71B25D8C4 /* efergy_e2_classic.c in Sources */,
+				742C237836D7F3DD1AE4B507 /* efergy_optical.c in Sources */,
+				3CC6E50785816D210F55519D /* efth800.c in Sources */,
+				D38FAF46AF2FF8D5401AF65D /* elero.c in Sources */,
+				7BF4CDE2AB0958F18B9ED258 /* elsner_solexa.c in Sources */,
+				72FE10876914E8B9CC89F360 /* elster_power_meter.c in Sources */,
+				C83B43E87592E159CB1626FF /* emax.c in Sources */,
+				55523C2E763C30C32168F9B5 /* emontx.c in Sources */,
+				71DD15EAACB3EA824C859FFC /* emos_e6016.c in Sources */,
+				80BDB06CE97DE64E382161E0 /* emos_e6016_rain.c in Sources */,
+				68E2A35967C1F828AEC218D6 /* en2058.c in Sources */,
+				642AF6F23A1ACC0595981C9D /* ert_idm.c in Sources */,
+				C5BE4BFCEBCC8D94147E6EBE /* ert_scm.c in Sources */,
+				AEC6F5E6DFA8A0C25CFA2E81 /* esic_emt7110.c in Sources */,
+				F1DE57D3B9567A92B8B7DB94 /* esperanza_ews.c in Sources */,
+				7A136E0518BA12C59B03D917 /* esun_en2053.c in Sources */,
+				0E095E80E8B69349CAC01B38 /* fineoffset.c in Sources */,
+				5495EB9094576F0DDB88386C /* fineoffset_wh1050.c in Sources */,
+				BC15107C8DF6A54F55656A3F /* fineoffset_wh1080.c in Sources */,
+				334638DFF0315DE3E9AF39F1 /* fineoffset_wh31l.c in Sources */,
+				7684E3140D5D0C11D142B1BB /* fineoffset_wh43.c in Sources */,
+				AB35EEF2371591C8AFDA65CF /* fineoffset_wh45.c in Sources */,
+				1F4F67F0583B6CF193992FEE /* fineoffset_wh46.c in Sources */,
+				FB055C9771C160B804945E9E /* fineoffset_wh52.c in Sources */,
+				77ABE77300D1FD8F38428DAF /* fineoffset_wh55.c in Sources */,
+				D3222425335902C13EB89B74 /* fineoffset_wn34.c in Sources */,
+				8662082809EC827475E2C47D /* fineoffset_wn35.c in Sources */,
+				E4D7DA0B596864326825FBE9 /* fineoffset_ws80.c in Sources */,
+				60C46F9C6713C0B4E0355EE8 /* fineoffset_ws85.c in Sources */,
+				5866B78AA1C21C05664C73E4 /* fineoffset_ws90.c in Sources */,
+				E7ACE5580A849E927B3B91F1 /* firstalert_onelink.c in Sources */,
+				B44CEE0FE627839AD8CDB710 /* florabest.c in Sources */,
+				0FBB26718F5495867B14C2BA /* flowis.c in Sources */,
+				C9D7A5802814410016A6DE02 /* forever_young_rth11.c in Sources */,
+				4DBFA04674F6EE5447072ED2 /* fsl_scoreboard.c in Sources */,
+				5F522EF66AC6780E7E48B0DF /* ft004b.c in Sources */,
+				B0DBD866A2E920A4824324A5 /* funkbus.c in Sources */,
+				2FA16CF8D02A57837E40CEB6 /* gangqi.c in Sources */,
+				24C18739B6DECE33BF8D0BFE /* gasmate_ba1008.c in Sources */,
+				AC2AC2257C8F5960DBC959CD /* ge_coloreffects.c in Sources */,
+				A71026D75270C65AFCA07853 /* geevon.c in Sources */,
+				C22CAD20FD55710504DDC122 /* geevon_tx19.c in Sources */,
+				341659D989BD56089F7615EB /* generic_motion.c in Sources */,
+				2B697B35E13053126AB686FA /* generic_remote.c in Sources */,
+				551C95047F903DBAACB4DC7D /* generic_temperature_sensor.c in Sources */,
+				23BAFEA98A4712C371113478 /* geo_minim.c in Sources */,
+				45F7EDCA498C4F0B98B198A0 /* gm_car_remote.c in Sources */,
+				FF149DD50BB48D8271035FA1 /* govee.c in Sources */,
+				0F9701568FDC74B6A89D7744 /* govee_h5059.c in Sources */,
+				C3021A65C2821212E526EAF6 /* govee_h5112.c in Sources */,
+				15C3C5DA1D787D65CB353D7C /* govee_h5310.c in Sources */,
+				CADDA980393A52132FC6999C /* gridstream.c in Sources */,
+				F0054F0CBED1748771640950 /* grill_thermometer.c in Sources */,
+				15C339759CA7A294C2C28773 /* gt_tmbbq05.c in Sources */,
+				EDE15D4DC02953E01029BF6E /* gt_wt_02.c in Sources */,
+				83D27F64304D103724105363 /* gt_wt_03.c in Sources */,
+				973E4A2AB375708D059A00F6 /* hcs200.c in Sources */,
+				4C2D8615507162FEED134E4F /* hcs361.c in Sources */,
+				016C0A22ADFD89D706EAA117 /* hcs362.c in Sources */,
+				E4454B008179AFD22660D50B /* heatmiser_prtw.c in Sources */,
+				FE37EBE6EC01F275A5913CB6 /* hideki.c in Sources */,
+				994B89B87DDACC741F0919CB /* holman_ws5029.c in Sources */,
+				B6F373F9DE649F0D70F96AAB /* homelead_hg9901.c in Sources */,
+				6618B6C14A58EB50422C7F06 /* honeywell.c in Sources */,
+				294E05135A024CB9E077E638 /* honeywell_cm921.c in Sources */,
+				4BA7B2F7023DD57071974F48 /* honeywell_wdb.c in Sources */,
+				4937D93DC02C5F88E3D59A23 /* hormann.c in Sources */,
+				4C1C6EE8D63C4250D3487653 /* ht680.c in Sources */,
+				AB9BC0A6D5909D5D6B3BFBE2 /* ibis_beacon.c in Sources */,
+				D2EA67852007FE2BEB0A3322 /* infactory.c in Sources */,
+				24C0203F3CCAB5C24368CE6D /* inkbird_ith20r.c in Sources */,
+				F704E103065CAAA8951AE2E0 /* insteon.c in Sources */,
+				6BA27637C64DFE6199EB5271 /* interlogix.c in Sources */,
+				EF3313E4E2212AAB13DF5557 /* ismartalarm.c in Sources */,
+				BE29B327FD5757E557AC1380 /* jasco.c in Sources */,
+				C6FD51724A343716895C676B /* kedsum.c in Sources */,
+				ECE8FD31420DC022359BB5AF /* kerui.c in Sources */,
+				08D0937F6236EEFE9FAA5103 /* kingheight_5107.c in Sources */,
+				D1990C5DA9994889111134E2 /* lacrosse.c in Sources */,
+				531FB96735B28D1BEF1EA591 /* lacrosse_breezepro.c in Sources */,
+				5D79B82B8331339BCF060046 /* lacrosse_r1.c in Sources */,
+				ED3D058E74DF289536FB3591 /* lacrosse_th3.c in Sources */,
+				B4651F2D9C3E08BE4FA20BF8 /* lacrosse_tx141x.c in Sources */,
+				712D1AEA35A123F3823B6169 /* lacrosse_tx22uit.c in Sources */,
+				B6D372937A679A7CA122D5CF /* lacrosse_tx31u.c in Sources */,
+				252664C11FD09F1532E259AA /* lacrosse_tx34.c in Sources */,
+				34310E5A00978D98CF11A280 /* lacrosse_tx35.c in Sources */,
+				5762E9753913ADFBF7DBFE8A /* lacrosse_wr1.c in Sources */,
+				3D65E37D5D8F4365EDB32DD0 /* lacrosse_ws6868.c in Sources */,
+				051B353280832003F1C0F524 /* lacrosse_ws7000.c in Sources */,
+				FE1174750BED3FB4078AC367 /* lacrossews.c in Sources */,
+				01B06298CE7CBCCBEBCE1D4A /* logger.c in Sources */,
+				BA7A5F1D1129E4A8AEAF8A83 /* m_bus.c in Sources */,
+				8EE462BC3E9B2A932989AC67 /* malibu_surfband.c in Sources */,
+				DEC4CACAC801F1DE27F2AF0E /* marantec.c in Sources */,
+				0FCAB370946A117CCB43E1DE /* marlec_solar.c in Sources */,
+				2E1A593CB2F95AC35DB2678E /* martec_mplcd.c in Sources */,
+				2DC7C065103A16F6FD4FF64C /* maverick_et73.c in Sources */,
+				955D5A19F9AAFD148271CD5F /* maverick_et73x.c in Sources */,
+				CC7112FE5DC2388CEBAF3CD1 /* maverick_xr30.c in Sources */,
+				C99879F08A8927A077099C78 /* maverick_xr50.c in Sources */,
+				0B9F22B4312DA8DE3CB01510 /* mcpower_kinetic.c in Sources */,
+				04099273DDCB4F83316B26A4 /* mic6sc2_car_remote.c in Sources */,
+				6727CEF91167BC5AD5449234 /* missil_ml0757.c in Sources */,
+				6515515AE13EA5A631738ECC /* mueller_hotrod.c in Sources */,
+				2E838CDE3DB8062F4860FFCB /* neptune_r900.c in Sources */,
+				3415D87DB60056936783D522 /* netatmo_thw.c in Sources */,
+				69B0410DDB80DA2E9F312487 /* newkaku.c in Sources */,
+				65CA7E77AAF68B53BA4B6F06 /* nexa.c in Sources */,
+				E2BAFB3423C49968660483FC /* nexus.c in Sources */,
+				B1A772D4BCF1FF07758C52CE /* norgo.c in Sources */,
+				379C94A15F8BCEF16C131AB5 /* oil_smart.c in Sources */,
+				AF7ED7700821D0EB8F9803CE /* oil_standard.c in Sources */,
+				3A6AB45476B2C36F628FBB3D /* oil_watchman.c in Sources */,
+				8C9FEB7EADCED3F012E24A9B /* oil_watchman_advanced.c in Sources */,
+				98BC2719E82C33449838C674 /* olympia_9571.c in Sources */,
+				858D15B4281A5B997F502996 /* omni.c in Sources */,
+				4486DC6B700E31D76B4602BF /* opel_mokka.c in Sources */,
+				392F26F15CDD0F5C6925E19C /* opus_xt300.c in Sources */,
+				8EC916F3F45D8132C5E34C6E /* oregon_scientific.c in Sources */,
+				1ABA6A35ACA45C0BA84A2864 /* oregon_scientific_sl109h.c in Sources */,
+				654151EB4D321CA65F343642 /* oregon_scientific_v1.c in Sources */,
+				73EF16B8EBC4DCBFB40C80A1 /* oregon_scientific_wmr500.c in Sources */,
+				0449CEBDA9D040D70EB5096E /* oria_wa150km.c in Sources */,
+				6709FBB82244E36961A275EC /* paradox_magellan.c in Sources */,
+				3107401D2F4E8BAB652E11C5 /* philips_aj3650.c in Sources */,
+				9821A05E76628D410CF1BC41 /* philips_aj7010.c in Sources */,
+				973BA4A08980784699451E3D /* power_smart.c in Sources */,
+				BC7A9CE5A4407D5F31907A9E /* proflame2.c in Sources */,
+				A06288DB386B742F3EFBA9FA /* prologue.c in Sources */,
+				B7627C0B901AA7B77EA97F42 /* proove.c in Sources */,
+				562A299D8A8B40E7CBAF39A6 /* pulse_slicer.c in Sources */,
+				1C0345AA7112534E1B81A692 /* quhwa.c in Sources */,
+				8ED6FB14A25BE62A8D37D7DC /* radiohead_ask.c in Sources */,
+				1A862E1123CE5D1D1ACE7819 /* rainpoint.c in Sources */,
+				6B000E48D11F106C9380C095 /* rainpoint_hcs012arf.c in Sources */,
+				0709787FB62A11B435B6BFAA /* regency_fan.c in Sources */,
+				2D3ACA9E322C1E3263FB5446 /* renault_keyfob.c in Sources */,
+				176C1A9A8E2F34BC40E464A2 /* revolt_nc5462.c in Sources */,
+				4C5D3933AD5B001D9D55195D /* revolt_zx7717.c in Sources */,
+				C0AE37A905ACE532D751E66E /* rfm69_lowpowerlab_moteino.c in Sources */,
+				462D5B78221C9E32938E5897 /* rfxmeter.c in Sources */,
+				8399B77836816BCFC19D4571 /* risco_agility.c in Sources */,
+				2A5EDE08AE9647F494100BCC /* rojaflex.c in Sources */,
+				FA17FF046309DCD0A2AF37A1 /* rosstech_dcu706.c in Sources */,
+				8878A4A3561A91CC32410834 /* rubicson.c in Sources */,
+				5221F4B9F7028A5075E393CC /* rubicson_48659.c in Sources */,
+				86F8494B1FD9B530DD2AB28A /* rubicson_pool_48942.c in Sources */,
+				4439B1A40549C5D0B8BB8762 /* s3318p.c in Sources */,
+				5CE8E161E8E066C7D6A59304 /* sainlogic_sa8.c in Sources */,
+				8DAEBF987C55DCFF08270EC0 /* schou_72543_rain.c in Sources */,
+				3C057F2BCA27D379896CF97C /* schraeder.c in Sources */,
+				6C9F3017EF950A339FA0291A /* scmplus.c in Sources */,
+				2E317246BD180CD1C25FB5FC /* sharp_spc775.c in Sources */,
+				CF30B9392E7C1B4F1CE8195A /* shenzhen_wale_wl_th6r.c in Sources */,
+				A4105E980B512C2B9422544D /* siemens_5wy72xx.c in Sources */,
+				1E4D4F6D7DB57F55F6A1AA6A /* silver_spring_mesh.c in Sources */,
+				0AFB7CFD8BF68333CFC68FBF /* silvercrest.c in Sources */,
+				1F14142E66E269D0271D3EAB /* simplisafe.c in Sources */,
+				D28DB081C5640AF134DABF47 /* simplisafe_gen3.c in Sources */,
+				1FFF216CCF369E5F7EE0FF6C /* solight_te44.c in Sources */,
+				FE2A97C6605A2838E143A72E /* somfy_iohc.c in Sources */,
+				9E404F283454CE8C5856979D /* somfy_rts.c in Sources */,
+				15659DF0F57C63228C0420A4 /* springfield.c in Sources */,
+				2F1F31F63AA898163E05C959 /* srsmith_pool_srs_2c_tx.c in Sources */,
+				13CA64618399797D23A29D51 /* steelmate.c in Sources */,
+				33E0C8753890AA275F42F63F /* telco_remote.c in Sources */,
+				2EDF109CCD23089F1DAA1DFD /* telldus_ft0385r.c in Sources */,
+				E608FBD35A539CE1AE2A94EA /* tfa_14_1504_v2.c in Sources */,
+				BF16C92878B39E4E2285F80C /* tfa_30_3196.c in Sources */,
+				5751FC8CED7A29EE0EBA9FF0 /* tfa_30_3221.c in Sources */,
+				9CE8770768EA96D0AE383E51 /* tfa_30_3307.c in Sources */,
+				4DC778D62BB6C1A91ED0F125 /* tfa_30_390x.c in Sources */,
+				CA90912B9DF43FF31EECBC06 /* tfa_drop_30.3233.c in Sources */,
+				95703E76FE35A2EAB92B0D95 /* tfa_marbella.c in Sources */,
+				0ECD3F260DCD1D07679ED166 /* tfa_pool_thermometer.c in Sources */,
+				4FDAC0F82C160C9B947F219F /* tfa_twin_plus_30.3049.c in Sources */,
+				4650A185ED516CCC2C405692 /* thermopro_tp11.c in Sources */,
+				76179EF56FCF8191F8B1C770 /* thermopro_tp12.c in Sources */,
+				15A03362FEB688A6409B0869 /* thermopro_tp211b.c in Sources */,
+				77ECD48A8021F5B7FA7B2F3D /* thermopro_tp28b.c in Sources */,
+				85BE6816609F4EDB60CD80D0 /* thermopro_tp82xb.c in Sources */,
+				F69F7843D872E37551DE3C6F /* thermopro_tp86xb.c in Sources */,
+				2B784ACFA93CBE139541E4F4 /* thermopro_tx7b.c in Sources */,
+				85FD49921D166A7496C93630 /* thermor.c in Sources */,
+				941B1E66A10276143D2B6932 /* thermor_a6n_132tx.c in Sources */,
+				CE3D928F3266C6711386798D /* tpms_abarth124.c in Sources */,
+				A509F1A91B10B26159C598C9 /* tpms_airpuxem.c in Sources */,
+				51746AC8B1624ADA4AC08080 /* tpms_ave.c in Sources */,
+				57629576CE68472FD9079C64 /* tpms_bmw.c in Sources */,
+				419CBA90DC7401CD7337CB25 /* tpms_bmw_g3.c in Sources */,
+				E94B89771C1E3E9002B4EFD2 /* tpms_careud.c in Sources */,
+				2C71BF45588EFCAB9D6D5F64 /* tpms_citroen.c in Sources */,
+				835493CD623D6B356866FEBA /* tpms_eezrv.c in Sources */,
+				8D9AB5F21358932D970F8F6C /* tpms_elantra2012.c in Sources */,
+				A0E3ABBB40684105BC0C12AB /* tpms_ford.c in Sources */,
+				3699268C93B347A918BEC63A /* tpms_gear_hive.c in Sources */,
+				F41D05E9E1DED78208334857 /* tpms_gm.c in Sources */,
+				58212F53DD15CC4081F33E87 /* tpms_honda.c in Sources */,
+				6E93EF931409A9134C7145C3 /* tpms_hyundai_vdo.c in Sources */,
+				0215CC1CB3B1FCAAEA6F3443 /* tpms_imars_t240.c in Sources */,
+				0E7BEEB6EBF09BB7C9977AD8 /* tpms_jansite_solar.c in Sources */,
+				8AD8CD9351293512F319D225 /* tpms_jansite_ty468.c in Sources */,
+				58B61268800169B470C7BFD0 /* tpms_jansite_ty588.c in Sources */,
+				A29D58F2B5666B5BEA6EE358 /* tpms_kia.c in Sources */,
+				93AADBB8BA65ADA5E0CB7D82 /* tpms_mercedes_benz.c in Sources */,
+				8EC64FBFCB6069A2C7DD2D8B /* tpms_nissan.c in Sources */,
+				8FDCBB61DEDB82F90D2247A2 /* tpms_pmv107j.c in Sources */,
+				541F24673162C013FF8DC196 /* tpms_porsche.c in Sources */,
+				0AA56BAFAAC39E5B080856B9 /* tpms_renault.c in Sources */,
+				CF86A02BFF3FAE8BF2D6B0DB /* tpms_renault_0435r.c in Sources */,
+				D6D33C2D179DC59BAA8F2A36 /* tpms_schrader_fsk.c in Sources */,
+				660722CC058B46D06285EC30 /* tpms_schrader_motorcycle.c in Sources */,
+				42B8086BBA0B05B03822CE70 /* tpms_sefis_m3.c in Sources */,
+				A7394C3E72DEAD0EC372B2A1 /* tpms_smartire.c in Sources */,
+				E737B1930AA943715618E1AA /* tpms_toyota.c in Sources */,
+				5C30C2D7BBC24C5C51850234 /* tpms_truck.c in Sources */,
+				DC1437595E4463A2FB8D6952 /* tpms_trw.c in Sources */,
+				44956876BD7A78B22F0EC260 /* tpms_tyreguard400.c in Sources */,
+				68ED8A8B7CC0B46EDF9D3402 /* tpms_valvecap_solar.c in Sources */,
+				F5C5E780BCDA976D41F332C6 /* tpms_zeepin.c in Sources */,
+				302976115CBC751F91ED8366 /* tr_502msv.c in Sources */,
+				8ED47508C96E08A50CA79B8A /* ts_ft002.c in Sources */,
+				703AE949126C64ED1119B61C /* ttx201.c in Sources */,
+				600320727F022DE50A80F771 /* typhur_sync_gold.c in Sources */,
+				D71271087E0922D536E5109B /* universalfanctrl.c in Sources */,
+				A8028733ED83F688339A8D0E /* vaillant_vrt340f.c in Sources */,
+				0023D40B17582405E708B71F /* vauno_en8822c.c in Sources */,
+				896A72CF4ED7AB7B3DB1771E /* vevor_7in1.c in Sources */,
+				6A1B8198C826D8E265C87ADB /* vion_c6500.c in Sources */,
+				58602E4A58FA770BEF18F685 /* visonic_powercode.c in Sources */,
+				9D4EED34FFA3E75A71599710 /* wallarge_cltx001.c in Sources */,
+				8D7AFF0350D72F52322B27A1 /* watchman_plus.c in Sources */,
+				6B2A5D35DB111F930F438E2E /* watts_thermostat.c in Sources */,
+				1E7330157160C678AF843DE3 /* watts_vision.c in Sources */,
+				28F55FF27CCF208392F734D3 /* watts_wfht_rf.c in Sources */,
+				DB51B445970B3009A347D6E4 /* waveman.c in Sources */,
+				170554A27C283710DC0964AE /* wec2103.c in Sources */,
+				9706A68ED70EE3812FE17267 /* wg_pb12v1.c in Sources */,
+				8B036E675B7CC34552E4A1BF /* ws2032.c in Sources */,
+				9861AB3BEC0097F6F188F36F /* wssensor.c in Sources */,
+				45D01990ABC30C53B482007A /* wt0124.c in Sources */,
+				4A2CA6E632D02160F5C573C0 /* wt450.c in Sources */,
+				4C54C92752C143D83AB47B92 /* x10_rf.c in Sources */,
+				199E3E84499422F9F53B54CC /* x10_sec.c in Sources */,
+				7669BB39A65315A543327A6B /* yale_hsa.c in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -521,19 +1804,25 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_OBJC_WEAK = NO;
-				CURRENT_PROJECT_VERSION = 3;
+				CURRENT_PROJECT_VERSION = 4;
 				GENERATE_INFOPLIST_FILE = YES;
+				OTHER_CFLAGS = "$(inherited) -Wno-documentation-deprecated-sync";
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/Decoder/rtl433/include",
+				);
+				INFOPLIST_FILE = MobileRF/Info.plist;
 				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
 				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "搜索并连接 MobileRF，收发射频数据和升级固件。";
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "音乐灯效使用麦克风检测节拍，不保存音频。";
-				INFOPLIST_FILE = MobileRF/Info.plist;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortraitUpsideDown";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 0.4.4;
+				MARKETING_VERSION = 0.5.0;
 				PRODUCT_BUNDLE_IDENTIFIER = org.mobilerf.ios;
 				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = Decoder/decoder_bridge.h;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VALIDATE_PRODUCT = YES;
@@ -545,19 +1834,25 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_OBJC_WEAK = NO;
-				CURRENT_PROJECT_VERSION = 3;
+				CURRENT_PROJECT_VERSION = 4;
 				GENERATE_INFOPLIST_FILE = YES;
+				OTHER_CFLAGS = "$(inherited) -Wno-documentation-deprecated-sync";
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/Decoder/rtl433/include",
+				);
+				INFOPLIST_FILE = MobileRF/Info.plist;
 				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
 				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "搜索并连接 MobileRF，收发射频数据和升级固件。";
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "音乐灯效使用麦克风检测节拍，不保存音频。";
-				INFOPLIST_FILE = MobileRF/Info.plist;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortraitUpsideDown";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 0.4.4;
+				MARKETING_VERSION = 0.5.0;
 				PRODUCT_BUNDLE_IDENTIFIER = org.mobilerf.ios;
 				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = Decoder/decoder_bridge.h;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};

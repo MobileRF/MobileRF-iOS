@@ -236,11 +236,12 @@ func access(_ result: Result<URL, Error>, _ action: (URL) throws -> Void) throws
   try action(url)
 }
 struct Tune: View {
+  var receive = false
   @Binding var value: String
   var body: some View {
     HStack {
       Menu("频率") {
-        ForEach(["433.92", "433.42", "434.04", "390", "418", "450"], id: \.self) { f in
+        ForEach((receive ? ["315", "345", "868.3", "915"] : []) + ["433.92", "433.42", "434.04", "390", "418", "450"], id: \.self) { f in
           Button(f) { value = f }
         }
       }
@@ -308,13 +309,29 @@ struct Scope: View {
     }.frame(maxWidth: .infinity)
   }
 }
+struct Readings: View {
+  let trace: Trace
+  var body: some View {
+    Section("rtl_433 · 最近识别结果") {
+      if trace.readings.isEmpty {
+        Text("暂未识别到设备，请检查频率和解调方式。").foregroundStyle(.secondary)
+      }
+      ForEach(trace.readings, id: \.self) { text in
+        Text(text).font(.subheadline).textSelection(.enabled)
+      }
+    }
+  }
+}
 struct Receiver: View {
   @Bindable var r: Radio
   var body: some View {
     Form {
       Scope(trace: r.trace).listRowInsets(EdgeInsets()).listRowBackground(Color.clear)
+      if r.trace.edges > 0 { Readings(trace: r.trace) }
       Section(r.book.show.name) {
-        Tune(value: $r.frequency)
+        Tune(receive: true, value: $r.frequency)
+        Text("接收 300–348、387–464、779–928 MHz。扩展频段需固件 0.5.0，433 MHz 天线在其他频段可能收不到信号。")
+          .font(.caption).foregroundStyle(.secondary)
         Picker("解调", selection: $r.profile) {
           ForEach(profiles.indices, id: \.self) { Text(profiles[$0]) }
         }

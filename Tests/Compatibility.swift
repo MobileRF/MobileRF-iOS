@@ -94,6 +94,27 @@ final class Compatibility: XCTestCase {
     }
     XCTAssertEqual(tested, 56)
   }
+  func testSensorRecording() throws {
+    for k in [300000,348000,387000,464000,779000,928000] {
+      XCTAssertEqual(try dial(String(Double(k)/1000), receive: true), k)
+    }
+    for k in [299999,348001,386999,464001,778999,928001] { XCTAssertFalse(receiveBand(k)) }
+    XCTAssertThrowsError(try dial("915"))
+    let base = try Show.parse(String(contentsOf: asset("dongguan", "json"), encoding: .utf8))
+    let c = try Capture(base, 915000, 2, -95)
+    defer { try? FileManager.default.removeItem(at: c.url) }
+    // ThermoPro TX-7B, PCM, 108 us per bit, excluding the trailing low.
+    let packet = try XCTUnwrap(Data(base64Encoded: "UAAAsGyAbABsgGwAbIBsAGyAbABsgGwAbIBsAGyAbABsgGwAbIBsAGyAbABsgGwAbIBsAGyAbABsgGwAbIBsAGyAbADYgGwAbIDYAGyA2ABsgGwAbIBsAGyAbABsgNgAbIBsANiAbABEgWwAbIBsAGyA2ABEgWwAbIB8BWyAbABsgNgAbIDYANiA9AJsgGwAsIFsAGyAbABsgGwAbIDYAGyAbABsgGwAbIBsANiAbABsgGwAbIBsAGyAbABsgBwCsIFsAGyA2ABsgGwA2IBsAGyA2ABsgGwA2IBsAGyA2ABsgGwA2IBsAGyA2ABsgGwA2IBsAGyA2ABsgA=="))
+    _ = try c.push(Bytes(packet), clockTime)
+    let live = try XCTUnwrap(c.idle(clockTime + 0.3))
+    XCTAssertTrue(live.readings.first?.contains("ThermoPro-TX7B") == true)
+    try c.file.close()
+    let r = try Recording.load(c.url, base)
+    XCTAssertEqual(r.khz, 915000)
+    XCTAssertEqual(r.trace.readings, live.readings)
+    XCTAssertEqual(try Recording.load(c.url, base, base).trace.readings, live.readings)
+  }
+
   func testArchive() throws {
     let base = try Show.parse(String(contentsOf: asset("dongguan", "json"), encoding: .utf8))
     let h = try base.encode([0xff00, 0, 0, 0])
@@ -134,7 +155,7 @@ final class Compatibility: XCTestCase {
   }
   func testOTA() throws {
     let image = try Firmware(asset("mobilerf", "bin"))
-    XCTAssertEqual(versionCode(image.version), 403)
+    XCTAssertEqual(versionCode(image.version), 500)
     var u = Upgrade(image: image)
     XCTAssertEqual(try u.next(182).count, 37)
     try u.ack([75, 79, 0] + le(65536))

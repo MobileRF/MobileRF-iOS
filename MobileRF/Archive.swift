@@ -4,6 +4,7 @@ struct Mark {
   let us: Int, hex: String
 }
 struct Trace {
+  var readings = [String]()
   var wave = [Int](), edges = 0, gaps = 0, frames = 0, hex = "", signal = -127, loss = 0
   var hint: String {
     let widths = wave.map { abs($0) }.filter { (20...2500).contains($0) }.sorted()
@@ -59,7 +60,42 @@ final class Pulses {
   let spec: Show
   var trace = Trace()
   private var last = -1, time = 0, start = 0, high = 0, half = -1, stream = Bytes()
-  init(_ spec: Show) { self.spec = spec }
+  private var state = [Int32](repeating: 0, count: Int(MRF_WORDS))
+  private let fsk: Bool
+  init(_ spec: Show, _ profile: String = "") {
+    self.spec = spec
+    fsk = profile.uppercased().contains("FSK")
+  }
+
+  func sensors(_ packet: Bytes? = nil) {
+    if packet == nil && state[0] == 0 { return }
+    let result: UnsafeMutablePointer<CChar>?
+    if let packet {
+      result = mrf_feed(&state, packet, Int32(packet.count), fsk ? 1 : 0)
+    } else {
+      result = mrf_feed(&state, nil, 0, fsk ? 1 : 0)
+    }
+    guard let result else { return }
+    defer { free(result) }
+    for line in String(cString: result).split(separator: "\n") {
+      guard let o = try? object(String(line)), let model = o["model"] as? String else { continue }
+      let fields = o.keys.sorted().filter { $0 != "model" }.map { key -> String in
+        let v = String(describing: o[key]!)
+        switch key {
+        case "temperature_C": return "温度 \(v) °C"
+        case "humidity": return "湿度 \(v)%"
+        case "channel": return "频道 \(v)"
+        case "battery_ok": return v == "1" ? "电池正常" : "低电量"
+        default: return "\(key) \(v)"
+        }
+      }
+      let text = model + "\n" + fields.joined(separator: "  ·  ")
+      trace.readings.removeAll { $0 == text }
+      trace.readings.insert(text, at: 0)
+      if trace.readings.count > 20 { trace.readings.removeLast() }
+    }
+  }
+
   func reset() {
     stream.removeAll(keepingCapacity: true)
     high = 0
@@ -147,11 +183,13 @@ final class Pulses {
     let seq = p.number(1, 2)
     if last >= 0 && seq != (last + 1) & 65535 {
       reset()
+      sensors()
       last = -1
       trace.gaps += 1
     }
     let words = stride(from: 4, to: p.count, by: 2).map { p.number($0, 2) }
     if last < 0 { time = max(time, at - words.reduce(0) { $0 + ($1 & 32767) }) }
+    sensors(p)
     last = seq
     trace.signal = Int(Int8(bitPattern: p[3]))
     var marks = [Mark]()
@@ -186,7 +224,7 @@ final class Capture {
   let origin = ProcessInfo.processInfo.systemUptime
   var last = -150
   init(_ spec: Show, _ khz: Int, _ profile: Int, _ gate: Int) throws {
-    reader = Pulses(spec)
+    reader = Pulses(spec, profiles[profile])
     url = documents.appendingPathComponent(
       "MobileRF-" + Date.now.formatted(.iso8601).replacingOccurrences(of: ":", with: "-") + "-"
         + UUID().uuidString.prefix(4) + ".jsonl")
@@ -198,7 +236,15 @@ final class Capture {
     file = try FileHandle(forWritingTo: url)
     try file.seekToEnd()
   }
+  private var receivedAt: Double?
+  func idle(_ now: Double) -> Trace? {
+    guard let at = receivedAt, now - at >= 0.25 else { return nil }
+    receivedAt = nil
+    reader.sensors()
+    return reader.trace
+  }
   func push(_ data: Bytes, _ now: Double) throws -> Trace? {
+    receivedAt = now
     let at = Int((now - origin) * 1000)
     let p = try expand(data)
     var row = "{\"t_ms\":\(at),\"p\":\"\(Data(p).base64EncodedString())\"}\n"
@@ -251,10 +297,10 @@ struct Recording {
           if override == nil, let doc = o["protocol"] {
             r.spec = try Show.parse(json(doc, pretty: true))
           }
-          reader = Pulses(r.spec)
           r.khz = o["khz"] as? Int ?? r.spec.khz
-          try check((387000...464000).contains(r.khz))
+          try check(receiveBand(r.khz))
           r.profile = o["profile"] as? String ?? ""
+          reader = Pulses(r.spec, r.profile)
         }
         if let loss = o["lost_edges"] as? Int { reader.trace.loss = loss }
         if let b = o["p"] as? String, let at = o["t_ms"] as? Int {
@@ -294,6 +340,7 @@ struct Recording {
       try check(buffer.count <= 4_194_304, "档案行过长")
       if chunk.isEmpty { break }
     }
+    reader.sensors()
     r.trace = reader.trace
     try check(!r.marks.isEmpty || !r.windows.isEmpty, "没有可读取的帧或脉冲")
     return r

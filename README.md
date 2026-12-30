@@ -2,7 +2,15 @@
 
 [项目主页](https://github.com/MobileRF/MobileRF) · [硬件](https://github.com/MobileRF/MobileRF-Hardware) · [固件源码](https://github.com/MobileRF/MobileRF-Firmware) · [Android](https://github.com/MobileRF/MobileRF-Android) · [iOS](https://github.com/MobileRF/MobileRF-iOS)
 
-SwiftUI 原生应用，支持 iOS / iPadOS 17 及以上。使用 CoreBluetooth 与 MobileRF BLE v3 固件通信。工程没有第三方依赖。打开 [MobileRF.xcodeproj](MobileRF.xcodeproj)，选择 MobileRF scheme。真机运行时在 Signing & Capabilities 选择开发团队。工程预设 Bundle ID 为 `org.mobilerf.ios`，没有写入个人签名信息。
+SwiftUI 原生应用，支持 iOS / iPadOS 17 及以上。使用 CoreBluetooth 与 MobileRF BLE v3 固件通信。工程已内置 rtl_433 解码源码。打开 [MobileRF.xcodeproj](MobileRF.xcodeproj)，选择 MobileRF scheme。真机运行时在 Signing & Capabilities 选择开发团队。工程预设 Bundle ID 为 `org.mobilerf.ios`，没有写入个人签名信息。
+
+## 通用设备识别
+
+接收页选择中心频率和一种解调配置，开始录制后自动尝试匹配 [rtl_433 脉冲解码器](Decoder/README.md)。结果显示最近 20 条不同读数。型号是协议匹配结果，可能对应多个品牌，部分协议缺少校验。请根据设备和重复读数确认。通用结果不会生成可发射的灯控帧。
+
+打开含原始脉冲的旧档案，或选择其他灯控模板重新解码，都会按录制时的 OOK 或 FSK 配置重新识别。仅有灯控帧的文件无法还原脉冲。原始档案保持不变。
+
+固件 0.5.0 起接收支持 300–348、387–464、779–928 MHz，步进 1 kHz。旧固件可通过 App 内置镜像手动升级。433 MHz 天线及匹配网络在其他频段可能明显失敏，甚至无法接收。发射和灯控模板仍为 387–464 MHz。
 
 ## 构建与测试
 
@@ -35,4 +43,4 @@ xcodebuild build -project MobileRF.xcodeproj -scheme MobileRF -configuration Rel
 
 代码依照 [GPL-2.0-or-later](LICENSE) 发布。灯控功能源自 [PlutoDroid](https://github.com/RightFS/PlutoDroid)。
 
-随 App 提供的 mobilerf.bin 来自 [MobileRF-Firmware v0.4.3](https://github.com/MobileRF/MobileRF-Firmware/tree/v0.4.3)。开发自己的分支时，请使用自己的签名密钥和更新地址。
+随 App 提供的 mobilerf.bin 来自 MobileRF-Firmware 0.5.0（af31689）。开发自己的分支时，请使用自己的签名密钥和更新地址。

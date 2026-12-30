@@ -22,11 +22,18 @@ struct Clip {
     return frames[lo].hex
   }
 }
-func dial(_ value: String) throws -> Int {
-  guard let d = Double(value.replacingOccurrences(of: ",", with: ".")), (387...464).contains(d),
+func receiveBand(_ khz: Int) -> Bool {
+  (300000...348000).contains(khz) || (387000...464000).contains(khz)
+    || (779000...928000).contains(khz)
+}
+func dial(_ value: String, receive: Bool = false) throws -> Int {
+  guard let d = Double(value.replacingOccurrences(of: ",", with: ".")), (300...928).contains(d),
     abs(d * 1000 - (d * 1000).rounded()) < 0.000001
-  else { throw Failure("请输入 387–464 MHz，步进 0.001 MHz") }
-  return Int((d * 1000).rounded())
+  else { throw Failure("请输入有效频率，步进 0.001 MHz") }
+  let khz = Int((d * 1000).rounded())
+  try check(receive ? receiveBand(khz) : (387000...464000).contains(khz),
+            receive ? "接收范围 300–348、387–464、779–928 MHz" : "发射范围 387–464 MHz")
+  return khz
 }
 @Observable final class Music {
   private var engine: AVAudioEngine?
@@ -373,6 +380,7 @@ struct Board: Identifiable {
       capture = nil
       worker.async {
         do {
+          c.reader.sensors()
           try c.file.close()
           DispatchQueue.main.async {
             if self.capture == nil { self.trace = c.reader.trace }
@@ -397,7 +405,9 @@ struct Board: Identifiable {
   func receive() {
     guard ready && !busy && !pending else { return }
     do {
-      let f = try dial(frequency)
+      let f = try dial(frequency, receive: true)
+      try check((387000...464000).contains(f) || versionCode(version) >= 500,
+                "请先升级至随 App 提供的固件 0.5.0 或更新版本")
       capture = try Capture(book.show, f, profile, gate)
       trace = Trace()
       begin([82] + le(f) + [UInt8(profile), UInt8(truncatingIfNeeded: gate)])
@@ -490,7 +500,7 @@ struct Board: Identifiable {
       let n = loss
       store(capture) {
         try capture.lost(n)
-        return nil
+        return capture.idle(now)
       }
     }
     guard mode != 0 else { return }

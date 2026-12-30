@@ -72,6 +72,7 @@ struct Player: View {
           Text("\(rec.spec.name) · \(rec.khz) kHz · \(rec.profile) · \(rec.marks.count) 帧")
           if let url { ShareLink(item: url) { Text("分享 JSONL") } }
         }
+        if rec.trace.edges > 0 { Readings(trace: rec.trace) }
         if !rec.marks.isEmpty {
           preview(rec)
           Output(r: r, spec: rec.spec, frequency: $tune, clip: clip).disabled(loading)

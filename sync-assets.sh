@@ -10,3 +10,11 @@ for file in dongguan.json redgreen.jsonl mobilerf.bin; do
     cp "$src/$file" Shared/
     cmp "$src/$file" "Shared/$file"
 done
+
+# Both independent app checkouts build offline from identical sources.
+decoder=$(dirname "$src")/../../../Decoder
+if [ -f "$decoder/decoder_bridge.c" ]; then
+    mkdir -p Decoder
+    rsync -a --exclude=/build/ "$decoder/" Decoder/
+    diff -qr -x build "$decoder" Decoder
+fi
