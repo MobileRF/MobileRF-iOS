@@ -32,7 +32,7 @@
 
 ## 开发验证
 
-在完整 MobileRF 工作区根目录运行 `python3 tools/check_wave.py` 比对 286 帧现场样本与旧版 RMT 符号。在 android 构建 assembleDebug 和 assembleDebugAndroidTest，将两个 APK 安装到测试模拟器后执行 `adb shell am instrument -w org.mobilerf.test/org.mobilerf.Check`。组合测试覆盖 7 种颜色表示、4 种编码和两种位序。实物响应仅在原 PWM81 场次观察过。
+在[固件仓库](https://github.com/MobileRF/MobileRF-Firmware)根目录运行 `python3 tests/check_wave.py` 比对 286 帧现场样本与旧版 RMT 符号。在 android 构建 assembleDebug 和 assembleDebugAndroidTest，将两个 APK 安装到测试模拟器后执行 `adb shell am instrument -w org.mobilerf.test/org.mobilerf.Check`。组合测试覆盖 7 种颜色表示、4 种编码和两种位序。实物响应仅在原 PWM81 场次观察过。
 
 BLE v3 仍使用同一服务和加密绑定。V 消息头为 31 字节，小端。依次为操作码、频率 kHz u32、功率索引 u8、调制档 u8、线码 u8、位数 u16、零一结束共六个 u16、周期 ns u32、帧间隔 μs u32、重复次数 u8，后接空口位序数据。U 后接同样长度的数据。手机侧组帧校验，固件检查时长、帧长、频率和功率档。切后台、断连、心跳超时、按下 BOOT 均会停止发射。
 
