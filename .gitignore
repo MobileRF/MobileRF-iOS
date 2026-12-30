@@ -1,0 +1,19 @@
+.DS_Store
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+
+# Local signing material
+*.key
+*.p12
+*.p8
+*.jks
+*.keystore
+*.mobileprovision
+
+# Local workflow and credentials
+/AGENTS.md
+.env
+.env.*
+*.pem

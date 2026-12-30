@@ -1,0 +1,608 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2258A5F02B29ED491F42C9F1 /* Desk.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63BF85D95FABB7DCB4D73B0B /* Desk.swift */; };
+		3B5D5AA00DBBB5F35BE2BF66 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 684434AF0C0A423B72C77DD0 /* Foundation.framework */; };
+		5CEE6F7F38064412A9405279 /* Compatibility.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A824AE70997CED4AFE1DCE9 /* Compatibility.swift */; };
+		6AEC885455D4CDF30DA36821 /* mobilerf.bin in Resources */ = {isa = PBXBuildFile; fileRef = 462F34215657DFF50F9B241F /* mobilerf.bin */; };
+		6CDDC58EE802345A66BFAB91 /* Offline.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B61E858CC327AA4510574F1 /* Offline.swift */; };
+		740945A09EAFA2362AD9252C /* Protocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AFF884F89F3012982CF0581 /* Protocol.swift */; };
+		7AE8BEF691E784B0891EB637 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 684434AF0C0A423B72C77DD0 /* Foundation.framework */; };
+		8F881424AF5AF0C18626CA74 /* redgreen.jsonl in Resources */ = {isa = PBXBuildFile; fileRef = 0AB5B56DFAFF3FA3C0BE7A25 /* redgreen.jsonl */; };
+		A7083C25F170A67326B780A6 /* Stage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BABFDF768400063F2FAE286D /* Stage.swift */; };
+		B4B410C986E6D92A3614203A /* Archive.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48C74459E40C913557258D22 /* Archive.swift */; };
+		C9126EC082BFDEAD36AEBF9C /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3605647992505A3ED4B6F668 /* LibraryView.swift */; };
+		CA2A7A1EA3CD1EDFF434F7AD /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = 469D32ABBA68C43447CB1106 /* Player.swift */; };
+		DD118DA640BB87C472C5D4EC /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 684434AF0C0A423B72C77DD0 /* Foundation.framework */; };
+		ECE92C103AB7DD6EC9FD5087 /* dongguan.json in Resources */ = {isa = PBXBuildFile; fileRef = 4A2B41B885711D30C14B38B5 /* dongguan.json */; };
+		EFC03C30A9BF1756CC43C9BC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CE3A9E0CA263970ACE01BB45 /* Assets.xcassets */; };
+		FBE1D707122AC0BC92C4494C /* Upgrade.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDF7CF71C917DD0989F3C81E /* Upgrade.swift */; };
+		FBFF6CE578AE52C10FFD4C09 /* Radio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29FC899E8BACD4651735A227 /* Radio.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		22592B7C70B2C5AC387AA074 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98A18AE6484D40727AF5408E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2BF26D58C87C0A17519B34DB;
+			remoteInfo = MobileRF;
+		};
+		3D0563E5A94400DE16529A77 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98A18AE6484D40727AF5408E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2BF26D58C87C0A17519B34DB;
+			remoteInfo = MobileRF;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0AB5B56DFAFF3FA3C0BE7A25 /* redgreen.jsonl */ = {isa = PBXFileReference; includeInIndex = 1; path = redgreen.jsonl; sourceTree = "<group>"; };
+		29FC899E8BACD4651735A227 /* Radio.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Radio.swift; sourceTree = "<group>"; };
+		2A824AE70997CED4AFE1DCE9 /* Compatibility.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Compatibility.swift; sourceTree = "<group>"; };
+		3605647992505A3ED4B6F668 /* LibraryView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		462F34215657DFF50F9B241F /* mobilerf.bin */ = {isa = PBXFileReference; includeInIndex = 1; path = mobilerf.bin; sourceTree = "<group>"; };
+		469D32ABBA68C43447CB1106 /* Player.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Player.swift; sourceTree = "<group>"; };
+		48C74459E40C913557258D22 /* Archive.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Archive.swift; sourceTree = "<group>"; };
+		4A2B41B885711D30C14B38B5 /* dongguan.json */ = {isa = PBXFileReference; includeInIndex = 1; path = dongguan.json; sourceTree = "<group>"; };
+		5C7D7AF0E5F2B6B85548A7DE /* MobileRFUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MobileRFUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		63BF85D95FABB7DCB4D73B0B /* Desk.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Desk.swift; sourceTree = "<group>"; };
+		684434AF0C0A423B72C77DD0 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		6B61E858CC327AA4510574F1 /* Offline.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Offline.swift; sourceTree = "<group>"; };
+		7AFF884F89F3012982CF0581 /* Protocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Protocol.swift; sourceTree = "<group>"; };
+		A18D3CB62C7AD01B8509C40C /* MobileRF.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MobileRF.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BABFDF768400063F2FAE286D /* Stage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Stage.swift; sourceTree = "<group>"; };
+		CDF7CF71C917DD0989F3C81E /* Upgrade.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Upgrade.swift; sourceTree = "<group>"; };
+		CE3A9E0CA263970ACE01BB45 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DD3B5FFC4D4321C876F4C27B /* MobileRFTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MobileRFTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		269505A3ED091C3475DC44B3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DD118DA640BB87C472C5D4EC /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		31547A3BA2E429C633E92E70 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7AE8BEF691E784B0891EB637 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC52DE282DFA8617D95DD88C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B5D5AA00DBBB5F35BE2BF66 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0BDE91C83FD85A3F52D4778D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A18D3CB62C7AD01B8509C40C /* MobileRF.app */,
+				DD3B5FFC4D4321C876F4C27B /* MobileRFTests.xctest */,
+				5C7D7AF0E5F2B6B85548A7DE /* MobileRFUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2314B93A5F8A8F3CC29968DD /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				6B61E858CC327AA4510574F1 /* Offline.swift */,
+			);
+			name = UITests;
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		3CB6DADDE3145E329305F6B3 /* MobileRF */ = {
+			isa = PBXGroup;
+			children = (
+				48C74459E40C913557258D22 /* Archive.swift */,
+				63BF85D95FABB7DCB4D73B0B /* Desk.swift */,
+				3605647992505A3ED4B6F668 /* LibraryView.swift */,
+				469D32ABBA68C43447CB1106 /* Player.swift */,
+				7AFF884F89F3012982CF0581 /* Protocol.swift */,
+				29FC899E8BACD4651735A227 /* Radio.swift */,
+				BABFDF768400063F2FAE286D /* Stage.swift */,
+				CDF7CF71C917DD0989F3C81E /* Upgrade.swift */,
+				CE3A9E0CA263970ACE01BB45 /* Assets.xcassets */,
+			);
+			name = MobileRF;
+			path = MobileRF;
+			sourceTree = "<group>";
+		};
+		96C2DC13EABEF033BC9DC7B2 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				DCAD35B5FC20E4830D97DC4A /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		B3B75ACD5C1BEE57E3AC2CB1 = {
+			isa = PBXGroup;
+			children = (
+				0BDE91C83FD85A3F52D4778D /* Products */,
+				96C2DC13EABEF033BC9DC7B2 /* Frameworks */,
+				3CB6DADDE3145E329305F6B3 /* MobileRF */,
+				E38DC5A3CDBF9931CAF0FE7C /* Shared */,
+				FB07F929A64F77518A67C58F /* Tests */,
+				2314B93A5F8A8F3CC29968DD /* UITests */,
+			);
+			sourceTree = "<group>";
+		};
+		DCAD35B5FC20E4830D97DC4A /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				684434AF0C0A423B72C77DD0 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		E38DC5A3CDBF9931CAF0FE7C /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				4A2B41B885711D30C14B38B5 /* dongguan.json */,
+				0AB5B56DFAFF3FA3C0BE7A25 /* redgreen.jsonl */,
+				462F34215657DFF50F9B241F /* mobilerf.bin */,
+			);
+			name = Shared;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		FB07F929A64F77518A67C58F /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				2A824AE70997CED4AFE1DCE9 /* Compatibility.swift */,
+			);
+			name = Tests;
+			path = Tests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2BF26D58C87C0A17519B34DB /* MobileRF */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F4C3D4C9BDFC7CBF9B5C1F8F /* Build configuration list for PBXNativeTarget "MobileRF" */;
+			buildPhases = (
+				F7513CF0E5C652B9DE17C267 /* Sources */,
+				DC52DE282DFA8617D95DD88C /* Frameworks */,
+				B4BEA0A9639B09F094E9EED2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MobileRF;
+			productName = MobileRF;
+			productReference = A18D3CB62C7AD01B8509C40C /* MobileRF.app */;
+			productType = "com.apple.product-type.application";
+		};
+		64634CB61218C5DA4E781085 /* MobileRFUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 85773C7EE443CA91C4BBDB7D /* Build configuration list for PBXNativeTarget "MobileRFUITests" */;
+			buildPhases = (
+				B4A09A1A4D4382ECC9689FD6 /* Sources */,
+				31547A3BA2E429C633E92E70 /* Frameworks */,
+				D89E8CB2BBB1D9410AB83351 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BFEC43E1C95F2D557FD54CFA /* PBXTargetDependency */,
+			);
+			name = MobileRFUITests;
+			productName = MobileRFUITests;
+			productReference = 5C7D7AF0E5F2B6B85548A7DE /* MobileRFUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		66CF5195D0C59DF1C2275F03 /* MobileRFTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 52D99B58B94A8F676519629D /* Build configuration list for PBXNativeTarget "MobileRFTests" */;
+			buildPhases = (
+				8928EEE21B6C863C1297269D /* Sources */,
+				269505A3ED091C3475DC44B3 /* Frameworks */,
+				305E59B3F1B8680FAD108A63 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5F4979A7CF7563B77A127027 /* PBXTargetDependency */,
+			);
+			name = MobileRFTests;
+			productName = MobileRFTests;
+			productReference = DD3B5FFC4D4321C876F4C27B /* MobileRFTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98A18AE6484D40727AF5408E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 72940BAC26EDC7A08E1E322D /* Build configuration list for PBXProject "MobileRF" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B3B75ACD5C1BEE57E3AC2CB1;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 0BDE91C83FD85A3F52D4778D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2BF26D58C87C0A17519B34DB /* MobileRF */,
+				66CF5195D0C59DF1C2275F03 /* MobileRFTests */,
+				64634CB61218C5DA4E781085 /* MobileRFUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		305E59B3F1B8680FAD108A63 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B4BEA0A9639B09F094E9EED2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EFC03C30A9BF1756CC43C9BC /* Assets.xcassets in Resources */,
+				ECE92C103AB7DD6EC9FD5087 /* dongguan.json in Resources */,
+				8F881424AF5AF0C18626CA74 /* redgreen.jsonl in Resources */,
+				6AEC885455D4CDF30DA36821 /* mobilerf.bin in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D89E8CB2BBB1D9410AB83351 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8928EEE21B6C863C1297269D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5CEE6F7F38064412A9405279 /* Compatibility.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B4A09A1A4D4382ECC9689FD6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6CDDC58EE802345A66BFAB91 /* Offline.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7513CF0E5C652B9DE17C267 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B4B410C986E6D92A3614203A /* Archive.swift in Sources */,
+				2258A5F02B29ED491F42C9F1 /* Desk.swift in Sources */,
+				C9126EC082BFDEAD36AEBF9C /* LibraryView.swift in Sources */,
+				CA2A7A1EA3CD1EDFF434F7AD /* Player.swift in Sources */,
+				740945A09EAFA2362AD9252C /* Protocol.swift in Sources */,
+				FBFF6CE578AE52C10FFD4C09 /* Radio.swift in Sources */,
+				A7083C25F170A67326B780A6 /* Stage.swift in Sources */,
+				FBE1D707122AC0BC92C4494C /* Upgrade.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5F4979A7CF7563B77A127027 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MobileRF;
+			target = 2BF26D58C87C0A17519B34DB /* MobileRF */;
+			targetProxy = 22592B7C70B2C5AC387AA074 /* PBXContainerItemProxy */;
+		};
+		BFEC43E1C95F2D557FD54CFA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MobileRF;
+			target = 2BF26D58C87C0A17519B34DB /* MobileRF */;
+			targetProxy = 3D0563E5A94400DE16529A77 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		27BED2EFC1F905A34E7FDAF3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.mobilerf.ios.UITests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MobileRF;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		350F00B4CED0869C7E108B83 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		3FA018E155C24346C37597AE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.mobilerf.ios.Tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MobileRF.app/MobileRF";
+			};
+			name = Debug;
+		};
+		63A7B97C21A5BCBB895931CF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.mobilerf.ios.UITests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MobileRF;
+			};
+			name = Debug;
+		};
+		9DDC36A498F7FAEC35CD2141 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.mobilerf.ios.Tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MobileRF.app/MobileRF";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AC1155631ED5E0B44DD54CE3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AF38D5289AC9962B4AD8F513 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CURRENT_PROJECT_VERSION = 3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "搜索并连接 MobileRF，收发射频数据和升级固件。";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "音乐灯效使用麦克风检测节拍，不保存音频。";
+				INFOPLIST_FILE = MobileRF/Info.plist;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.4.4;
+				PRODUCT_BUNDLE_IDENTIFIER = org.mobilerf.ios;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F1E8F42779825F5BD3AE1E3A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CURRENT_PROJECT_VERSION = 3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "搜索并连接 MobileRF，收发射频数据和升级固件。";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "音乐灯效使用麦克风检测节拍，不保存音频。";
+				INFOPLIST_FILE = MobileRF/Info.plist;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.4.4;
+				PRODUCT_BUNDLE_IDENTIFIER = org.mobilerf.ios;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		52D99B58B94A8F676519629D /* Build configuration list for PBXNativeTarget "MobileRFTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9DDC36A498F7FAEC35CD2141 /* Release */,
+				3FA018E155C24346C37597AE /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		72940BAC26EDC7A08E1E322D /* Build configuration list for PBXProject "MobileRF" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC1155631ED5E0B44DD54CE3 /* Debug */,
+				350F00B4CED0869C7E108B83 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		85773C7EE443CA91C4BBDB7D /* Build configuration list for PBXNativeTarget "MobileRFUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				27BED2EFC1F905A34E7FDAF3 /* Release */,
+				63A7B97C21A5BCBB895931CF /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F4C3D4C9BDFC7CBF9B5C1F8F /* Build configuration list for PBXNativeTarget "MobileRF" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF38D5289AC9962B4AD8F513 /* Release */,
+				F1E8F42779825F5BD3AE1E3A /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98A18AE6484D40727AF5408E /* Project object */;
+}

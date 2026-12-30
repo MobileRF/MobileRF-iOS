@@ -1,0 +1,219 @@
+import XCTest
+
+@testable import MobileRF
+
+final class Compatibility: XCTestCase {
+  func testFieldRecording() throws {
+    let base = try Show.parse(String(contentsOf: asset("dongguan", "json"), encoding: .utf8))
+    let sample = try Recording.load(asset("redgreen", "jsonl"), base)
+    XCTAssertEqual(sample.marks.count, 286)
+    for m in sample.marks {
+      XCTAssertEqual(try base.encode(base.decode(m.hex)), m.hex)
+      let data = try base.start(base.khz, 0, m.hex)
+      XCTAssertEqual(data.count, 41)
+      XCTAssertEqual(data.number(8, 2), 80)
+      XCTAssertEqual(data.number(22), 421175)
+      XCTAssertEqual(Bytes(data.dropFirst(31)).hex, m.hex)
+    }
+    for i in powers.indices {
+      XCTAssertEqual(try base.start(base.khz, i, sample.marks[0].hex)[5], UInt8(i))
+    }
+    XCTAssertEqual(try dial("433.920"), 433920)
+    XCTAssertThrowsError(try dial("433.9201"))
+    XCTAssertThrowsError(try base.decode("550F00F00F00F0000000"))
+    XCTAssertEqual(try expand([68, 1, 0, 160, 131, 0, 100, 1]), [80, 1, 0, 160, 3, 128, 100, 1])
+    XCTAssertThrowsError(try expand([68, 1, 0, 160, 0]))
+    XCTAssertEqual(try checksum("CRC8", Bytes("123456789".utf8)[...]), 244)
+    XCTAssertEqual(try checksum("CRC16", Bytes("123456789".utf8)[...]), 0x29b1)
+  }
+  func testCombinations() throws {
+    let raw = try String(contentsOf: asset("dongguan", "json"), encoding: .utf8)
+    var tested = 0
+    for (index, format) in formats.enumerated() {
+      for (code, kind) in codecs.enumerated() {
+        for order in ["MSB", "LSB"] {
+          let groups = [1, 3, 6, 8, 16, 2, 5][index]
+          var doc = try object(raw)
+          doc["lighting"] =
+            [
+              "groups": groups, "colorFormat": format,
+              "palette": ["000000", "ff0000", "00ff00", "0000ff"],
+            ] as JSON
+          doc["radio"] =
+            [
+              "frequency": 433_920_000, "modulation": ["OOK", "ASK", "2-FSK", "GFSK"][code],
+              "frameIntervalUs": 195000,
+            ] as JSON
+          var enc = doc["encoding"] as! JSON
+          enc["type"] = kind
+          enc["bitOrder"] = order
+          if code > 0 { enc["periodNs"] = 0 }
+          if code == 1 {
+            enc["zero"] = [100, 120]
+            enc["one"] = [100, 300]
+          }
+          if code >= 2 {
+            enc["zero"] = [120, 120]
+            enc["one"] = [120, 120]
+          }
+          doc["encoding"] = enc
+          var fields = doc["frame"] as! [JSON]
+          fields[2]["algorithm"] = ["CRC16", "SUM8", "CRC8", "XOR8"][code]
+          doc["frame"] = fields
+          let s = try Show.parse(json(doc))
+          let colors = (0..<groups).map { [0xff0000, 0xff00, 0xff, 0][$0 % 4] }
+          let h = try s.encode(colors)
+          XCTAssertEqual(try s.decode(h), colors)
+          XCTAssertThrowsError(try s.decode("00" + h.dropFirst(2)))
+          var edges = [Int]()
+          func edge(_ n: Int) {
+            if let last = edges.last, (last > 0) == (n > 0) {
+              edges[edges.count - 1] += n
+            } else {
+              edges.append(n)
+            }
+          }
+          for bit in try binary(s.air(h).hex).prefix(s.size) {
+            let p = s.pairs[Int(bit)]
+            edge(code < 2 || bit == 1 ? p[0] : -p[0])
+            edge(code == 2 && bit == 0 || code == 3 && bit == 1 ? p[1] : -p[1])
+          }
+          edge(286)
+          edge(-890)
+          let decoder = Pulses(s)
+          var time = 0
+          var found = ""
+          for e in edges {
+            if let m = decoder.edge(e, time) { found = m.hex }
+            time += abs(e)
+          }
+          XCTAssertEqual(found, h, "\(format) \(kind) \(order)")
+          tested += 1
+        }
+      }
+    }
+    XCTAssertEqual(tested, 56)
+  }
+  func testArchive() throws {
+    let base = try Show.parse(String(contentsOf: asset("dongguan", "json"), encoding: .utf8))
+    let h = try base.encode([0xff00, 0, 0, 0])
+    var data: Bytes = [80, 0, 0, 160]
+    for bit in try binary(h) {
+      let pair = base.pairs[Int(bit)]
+      data += le(32768 + pair[0], 2) + le(pair[1], 2)
+    }
+    data += le(32768 + 286, 2) + le(890, 2)
+    let c = try Capture(base, 433920, 0, -92)
+    let path = c.url
+    defer { try? FileManager.default.removeItem(at: path) }
+    _ = try c.push(data, clockTime)
+    try c.lost(8)
+    try c.file.close()
+    let r = try Recording.load(path, base)
+    XCTAssertEqual(r.marks.first?.hex, h)
+    XCTAssertEqual(r.trace.loss, 8)
+    XCTAssertEqual(try Recording.load(path, base, base).marks.first?.hex, h)
+  }
+  func testStageAndStorage() throws {
+    let s = try Show.parse(String(contentsOf: asset("dongguan", "json"), encoding: .utf8))
+    var event = Event(s)
+    event.stage.tracks = [
+      Track(enabled: true, effect: .hold, paint: 0xff0000),
+      Track(enabled: true, effect: .pulse, paint: 0xff00, bpm: 60),
+      Track(enabled: true, effect: .music, paint: 0xff),
+      Track(
+        enabled: true, effect: .score, bpm: 120,
+        score: [Cue(color: 0, beats: 1), Cue(color: 0xffffff, beats: 1)]),
+    ]
+    let restored = try JSONDecoder().decode(Event.self, from: JSONEncoder().encode(event))
+    XCTAssertEqual(restored.stage.colors(0, 0), [0xff0000, 0xff00, 0, 0])
+    XCTAssertEqual(restored.stage.colors(0.5, 1), [0xff0000, 0, 0xff, 0xffffff])
+    XCTAssertThrowsError(try Firmware(data: Data(repeating: 0, count: 8192)))
+    XCTAssertThrowsError(
+      try Show.parse(s.raw.replacingOccurrences(of: "\"groups\": 4", with: "\"groups\": 50")))
+  }
+  func testOTA() throws {
+    let image = try Firmware(asset("mobilerf", "bin"))
+    XCTAssertEqual(versionCode(image.version), 403)
+    var u = Upgrade(image: image)
+    XCTAssertEqual(try u.next(182).count, 37)
+    try u.ack([75, 79, 0] + le(65536))
+    while u.offset < image.bytes.count {
+      let packet = try u.next(182)
+      XCTAssertEqual(packet.number(1), u.offset)
+      XCTAssertLessThanOrEqual(packet.count, 182)
+      XCTAssertEqual(u.offset / 65536, (u.until - 1) / 65536)
+      try u.ack([75, 87, 0] + le(u.until))
+    }
+    XCTAssertEqual(try u.next(182), [70])
+    try u.ack([75, 70, 0] + le(image.bytes.count))
+    XCTAssertTrue(u.done)
+  }
+}
+
+extension Compatibility {
+  func testFirmwareFeed() throws {
+    let image = try Firmware(asset("mobilerf", "bin"))
+    let fields: JSON = [
+      "model": "mobilerf-esp32c3", "version": image.version,
+      "size": image.bytes.count, "gzipSize": 340072, "sha256": image.digest.hex.lowercased(),
+    ]
+    func parse(_ changes: JSON = [:]) throws -> FirmwareRelease {
+      try FirmwareRelease.parse(
+        JSONSerialization.data(withJSONObject: fields.merging(changes) { _, v in v }))
+    }
+    let item = try parse()
+    XCTAssertTrue(item.newer(than: "0.4.2"))
+    XCTAssertFalse(item.newer(than: image.version))
+    XCTAssertFalse(item.newer(than: "0.10.0"))
+    XCTAssertFalse(item.newer(than: ""))
+    XCTAssertEqual(try item.verify(image).digest, image.digest)
+    XCTAssertThrowsError(try parse(["model": "other"]))
+    XCTAssertThrowsError(try parse(["version": "../test"]))
+    XCTAssertThrowsError(try parse(["size": 0x200000]))
+    XCTAssertThrowsError(try parse(["sha256": String(repeating: "0", count: 64)]).verify(image))
+    XCTAssertThrowsError(try FirmwareRelease.parse(Data(repeating: 0, count: 8193)))
+  }
+
+  @MainActor func testConnectedFirmwareCheck() async throws {
+    try XCTSkipUnless(ProcessInfo.processInfo.environment["MOBILERF_ONLINE"] == "1")
+    let radio = Radio()
+    let before = radio.automaticCheck
+    defer {
+      radio.disconnect()
+      radio.automaticCheck = before
+    }
+    radio.automaticCheck = true
+    radio.ready = true
+    radio.reportVersion("0.4.1")
+    XCTAssertTrue(radio.checking)
+    for _ in 0..<200 where radio.checking { try await Task.sleep(for: .milliseconds(100)) }
+    let published = try XCTUnwrap(radio.release).version
+    XCTAssertNil(radio.upgrade)
+    radio.reportVersion("0.4.1")
+    XCTAssertFalse(radio.checking)
+    radio.disconnect()
+    XCTAssertNil(radio.release)
+    radio.automaticCheck = false
+    radio.ready = true
+    radio.reportVersion(published)
+    XCTAssertFalse(radio.checking)
+    radio.checkFirmware()
+    XCTAssertTrue(radio.checking)
+    for _ in 0..<200 where radio.checking { try await Task.sleep(for: .milliseconds(100)) }
+    XCTAssertNil(radio.release)
+    XCTAssertTrue(radio.checkResult.contains("已是最新"))
+    radio.checkFirmware()
+    radio.disconnect()
+    XCTAssertFalse(radio.checking)
+    XCTAssertEqual(radio.checkResult, "")
+  }
+
+  func testLiveFirmwareFeed() async throws {
+    try XCTSkipUnless(ProcessInfo.processInfo.environment["MOBILERF_ONLINE"] == "1")
+    let item = try await FirmwareRelease.latest()
+    let image = try await item.download()
+    XCTAssertEqual(image.version, item.version)
+    print("OTA live", image.version, image.bytes.count, image.digest.hex)
+  }
+}
