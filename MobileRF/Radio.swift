@@ -178,6 +178,10 @@ struct Board: Identifiable {
   var loss = 0
   var profile = 0
   var guided = true
+  var searching = false
+  var searchError = ""
+  var lightState = "unsure"
+  var scanSupported: Bool { versionCode(version) >= 600 }
   var guideReady = false
   var waitLights = false
   var guide: CaptureGuide?
@@ -383,6 +387,7 @@ struct Board: Identifiable {
     }
   }
   private func finish(_ reason: String) {
+    searching = false
     if let c = capture {
       capture = nil
       let session = guide
@@ -412,29 +417,54 @@ struct Board: Identifiable {
     status = "等待设备响应"
     write(data)
   }
-  func markLightOff() {
+  func observe(_ event: String, _ value: String = "") {
     guard let capture, let guide, mode == 1, !ending else { return }
-    guide.marks += 1
+    switch event {
+    case "color": guide.color = value
+    case "nearby": guide.nearby = value
+    case "light_off": guide.marks += 1; guide.color = ""
+    default: return
+    }
     let now = clockTime
     store(capture) {
-      try capture.markLightOff(now)
+      try capture.observe(now, event, value)
       return nil
     }
   }
-  func receive(attempt: Int? = nil) {
+  func search() {
+    guard ready && !busy && !pending && scanSupported else { return }
+    guideReady = true
+    guide = nil
+    searchError = ""
+    searching = true
+    begin([65])
+  }
+  private func locked(_ b: Bytes) {
+    guard searching && !ending else { return }
+    do {
+      let lock = try SignalLock(b)
+      let c = try Capture(book.show, lock.khz, lock.profile, lock.gate, lock: lock, lightState: lightState)
+      capture = c
+      guide = CaptureGuide(c.url)
+      trace = Trace()
+      searching = false
+      mode = 1
+      status = "正在录制"
+    } catch {
+      searchError = "无法开始录制，请检查存储空间"
+      stop()
+    }
+  }
+  func receive() {
     guard ready && !busy && !pending else { return }
     do {
-      let preset = attempt.map { GuideTune.plan(book.show)[$0] }
-      let f = try preset?.khz ?? dial(frequency, receive: true)
-      let rxProfile = preset?.profile ?? profile
-      let threshold = preset == nil ? gate : -92
+      let f = try dial(frequency, receive: true)
       try check((387000...464000).contains(f) || versionCode(version) >= 500,
                 "请先升级至随 App 提供的固件 0.5.0 或更新版本")
-      let c = try Capture(book.show, f, rxProfile, threshold)
-      capture = c
-      guide = attempt.map { CaptureGuide($0, c.url) }
+      capture = try Capture(book.show, f, profile, gate)
+      guide = nil
       trace = Trace()
-      begin([82] + le(f) + [UInt8(rxProfile), UInt8(truncatingIfNeeded: threshold)])
+      begin([82] + le(f) + [UInt8(profile), UInt8(truncatingIfNeeded: gate)])
     } catch { status = error.localizedDescription }
   }
   func colors() -> [Int] {
@@ -480,6 +510,7 @@ struct Board: Identifiable {
     guard p === peer, let data = c.value, error == nil else { return }
     let b = Bytes(data)
     let now = clockTime
+    if b.first == 76 { locked(b); return }
     if b.first == 75, upgrade != nil {
       do {
         try upgrade?.ack(b)
@@ -531,11 +562,15 @@ struct Board: Identifiable {
     guard mode != 0 else { return }
     if b[1] == 0 {
       if mode == -1 && !ending && b[3] == 0 && now - requested < 1.2 { return }
-      finish(b[3] == 0 ? "已连接 · 待机" : "设备错误 \(b[3]) · 已停止")
+      if searching && !ending {
+        searchError = b[3] == 8 ? "没有收到足够强且能读出数据的信号" : "搜索已中止"
+      }
+      finish(b[3] == 8 ? "未读到数据" : b[3] == 0 ? "已连接 · 待机" : "设备错误 \(b[3]) · 已停止")
     } else if !ending {
+      if searching && b[1] == 1 { searchError = "未收到频点信息，请重新搜索"; stop(); return }
       if b[1] == 2 && mode != 2 { started = now }
       mode = Int(b[1])
-      status = mode == 1 ? "接收中" : "发射中"
+      status = mode == 3 ? "正在扫频" : mode == 4 ? "正在尝试解调" : mode == 1 ? "接收中" : "发射中"
     }
   }
   // Start the replay clock only after the board reports TX mode.

@@ -115,17 +115,34 @@ final class Compatibility: XCTestCase {
     XCTAssertEqual(try Recording.load(c.url, base, base).trace.readings, live.readings)
   }
 
+  func testContinuousUnknownStream() throws {
+    let base = try Show.parse(String(contentsOf: asset("dongguan", "json"), encoding: .utf8))
+    let lock = try SignalLock([76,0,159,6,0,1,164,208])
+    let c = try Capture(base, lock.khz, lock.profile, lock.gate, lock: lock, lightState: "on")
+    defer { try? FileManager.default.removeItem(at: c.url) }
+    // 25 fps, 20 s, 80 bits per frame with changing data and no gap.
+    for seq in 0..<2000 {
+      var block: Bytes = [80] + le(seq, 2) + [208]
+      for j in 0..<20 {
+        let k = 7 + 20 * seq + j
+        let hi = ((k / 80) >> (k % 16)) & 1 == 1 ? 310 : 190
+        block += le(32768 + hi, 2) + le(500 - hi, 2)
+      }
+      _ = try c.push(block, c.origin + Double(seq) / 100)
+    }
+    try c.file.close()
+    let sample = try Recording.load(c.url, base)
+    XCTAssertEqual(sample.trace.edges, 80000)
+    XCTAssertEqual(sample.trace.frames, 0)
+    XCTAssertEqual(sample.trace.gaps, 0)
+  }
+
   func testGuide() throws {
     let show = try Show.parse(String(contentsOf: asset("dongguan", "json"), encoding: .utf8))
-    let plan = GuideTune.plan(show)
-    XCTAssertEqual(plan.first, GuideTune(show.khz, show.profile))
-    XCTAssertEqual(plan.count, 6)
-    var trace = Trace()
-    trace.edges = 5000
-    trace.frames = 2
-    XCTAssertFalse(trace.hasLights)
-    trace.frames += 1
-    XCTAssertTrue(trace.hasLights)
+    let lock = try SignalLock([76,0,159,6,0,0,164,208])
+    XCTAssertEqual(lock.khz, 433920)
+    XCTAssertThrowsError(try SignalLock([76,0,159,6,0,9,164,208]))
+    XCTAssertThrowsError(try SignalLock([76]))
     // Three identical valid frames suffice, even at a steady colour.
     let hex = try show.encode([0xff0000,0xff0000,0xff0000,0xff0000])
     var packet: Bytes = [80,0,0,180]
@@ -136,11 +153,22 @@ final class Compatibility: XCTestCase {
       }
       packet += le(32768 + 286, 2) + le(890, 2)
     }
-    let reader = Pulses(show)
-    _ = try reader.block(packet, 110000)
-    XCTAssertTrue(reader.trace.hasLights)
-    XCTAssertEqual(reader.trace.hex, hex)
-    let session = CaptureGuide(0, documents)
+    let c = try Capture(show, lock.khz, lock.profile, lock.gate, lock: lock, lightState: "on")
+    defer { try? FileManager.default.removeItem(at: c.url) }
+    _ = try c.push(packet, clockTime)
+    try c.observe(clockTime, "color", "红")
+    try c.observe(clockTime, "nearby", "相同")
+    try c.file.close()
+    let text = try String(contentsOf: c.url, encoding: .utf8)
+    XCTAssertFalse(text.contains("protocol"))
+    XCTAssertFalse(text.contains("MobileRF-frame"))
+    let sample = try Recording.load(c.url, show)
+    XCTAssertTrue(sample.rawOnly)
+    XCTAssertEqual(sample.trace.edges, 486)
+    XCTAssertEqual(sample.trace.frames, 0)
+    XCTAssertEqual(sample.observations.count, 2)
+    XCTAssertEqual(try Recording.load(c.url, show, show).marks.count, 3)
+    let session = CaptureGuide(documents)
     XCTAssertFalse(session.expired(50))
     XCTAssertFalse(session.expired(69.99))
     XCTAssertTrue(session.expired(70))
@@ -160,7 +188,7 @@ final class Compatibility: XCTestCase {
     let path = c.url
     defer { try? FileManager.default.removeItem(at: path) }
     _ = try c.push(data, clockTime)
-    try c.markLightOff(c.origin + 1.5)
+    try c.observe(c.origin + 1.5, "light_off")
     try c.lost(8)
     try c.file.close()
     let rows = try String(contentsOf: path, encoding: .utf8).split(separator: "\n")
@@ -192,7 +220,7 @@ final class Compatibility: XCTestCase {
   }
   func testOTA() throws {
     let image = try Firmware(asset("mobilerf", "bin"))
-    XCTAssertEqual(versionCode(image.version), 500)
+    XCTAssertEqual(versionCode(image.version), 600)
     var u = Upgrade(image: image)
     XCTAssertEqual(try u.next(182).count, 37)
     try u.ack([75, 79, 0] + le(65536))

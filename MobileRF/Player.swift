@@ -69,15 +69,18 @@ struct Player: View {
             playing = nil
             error = ""
           }.disabled(r.busy || loading)
-          Text("\(rec.spec.name) · \(rec.khz) kHz · \(rec.profile) · \(rec.marks.count) 帧")
+          Text("\(rec.rawOnly ? "未知协议" : rec.spec.name) · \(rec.khz) kHz · \(rec.profile) · \(rec.marks.count) 帧")
           if let url { ShareLink(item: url) { Text("分享 JSONL") } }
         }
         if !rec.lightOff.isEmpty {
           let times = rec.lightOff.prefix(12).map { "\(Double($0)/1000) 秒" }
           Text("手动标记熄灯 · " + times.joined(separator: "、") + (rec.lightOff.count > 12 ? "…" : ""))
         }
-        if rec.trace.edges > 0 { Readings(trace: rec.trace) }
-        else if rec.marks.isEmpty { Text("这段录制没有收到信号。") }
+        if !rec.observations.isEmpty {
+          Text("现场标记\n" + rec.observations.prefix(20).joined(separator: "\n"))
+        }
+        if rec.trace.edges > 0 && !rec.rawOnly { Readings(trace: rec.trace) }
+        else if rec.marks.isEmpty && rec.trace.edges == 0 { Text("这段录制没有收到信号。") }
         if !rec.marks.isEmpty {
           preview(rec)
           Output(r: r, spec: rec.spec, frequency: $tune, clip: clip).disabled(loading)

@@ -62,12 +62,15 @@ final class Pulses {
   private var last = -1, time = 0, start = 0, high = 0, half = -1, stream = Bytes()
   private var state = [Int32](repeating: 0, count: Int(MRF_WORDS))
   private let fsk: Bool
-  init(_ spec: Show, _ profile: String = "") {
+  private let rawOnly: Bool
+  init(_ spec: Show, _ profile: String = "", rawOnly: Bool = false) {
+    self.rawOnly = rawOnly
     self.spec = spec
     fsk = profile.uppercased().contains("FSK")
   }
 
   func sensors(_ packet: Bytes? = nil) {
+    if rawOnly { return }
     if packet == nil && state[0] == 0 { return }
     let result: UnsafeMutablePointer<CChar>?
     if let packet {
@@ -199,7 +202,7 @@ final class Pulses {
       let v = w >= 32768 ? d : -d
       trace.edges += 1
       trace.wave.append(v)
-      if let m = edge(v, time) { marks.append(m) }
+      if !rawOnly, let m = edge(v, time) { marks.append(m) }
       time += d
     }
     if trace.wave.count > 120 { trace.wave.removeFirst(trace.wave.count - 120) }
@@ -223,15 +226,20 @@ final class Capture {
   let url: URL, file: FileHandle, reader: Pulses
   let origin = ProcessInfo.processInfo.systemUptime
   var last = -150
-  init(_ spec: Show, _ khz: Int, _ profile: Int, _ gate: Int) throws {
-    reader = Pulses(spec, profiles[profile])
+  init(_ spec: Show, _ khz: Int, _ profile: Int, _ gate: Int, lock: SignalLock? = nil, lightState: String = "unsure") throws {
+    reader = Pulses(spec, profiles[profile], rawOnly: lock != nil)
     url = documents.appendingPathComponent(
       "MobileRF-" + Date.now.formatted(.iso8601).replacingOccurrences(of: ":", with: "-") + "-"
         + UUID().uuidString.prefix(4) + ".jsonl")
-    let header: JSON = [
-      "model": "MobileRF-v2", "protocol": try object(spec.raw), "khz": khz,
+    var header: JSON = [
+      "model": "MobileRF-v2", "khz": khz,
       "profile": profiles[profile], "gate_dbm": gate, "lost_edges": 0,
     ]
+    if let lock {
+      header["capture"] = "unknown_lightstick"
+      header["light_state"] = lightState
+      header["scan_dbm"] = lock.dbm
+    } else { header["protocol"] = try object(spec.raw) }
     try (json(header) + "\n").write(to: url, atomically: true, encoding: .utf8)
     file = try FileHandle(forWritingTo: url)
     try file.seekToEnd()
@@ -258,8 +266,8 @@ final class Capture {
     return reader.trace
   }
   var writeFailed = false
-  func markLightOff(_ now: Double) throws {
-    let row: JSON = ["model": "MobileRF-observation", "event": "light_off", "t_ms": Int((now - origin)*1000)]
+  func observe(_ now: Double, _ event: String, _ value: String = "") throws {
+    let row: JSON = ["model": "MobileRF-observation", "event": event, "value": value, "t_ms": Int((now - origin)*1000)]
     try file.write(contentsOf: Data((try json(row) + "\n").utf8))
   }
   func lost(_ n: Int) throws {
@@ -271,6 +279,8 @@ final class Capture {
 }
 struct Recording {
   var lightOff = [Int]()
+  var observations = [String]()
+  var rawOnly = false
   var spec: Show, khz: Int, profile = "", marks = [Mark](), windows = [(Int, Trace)](),
     trace = Trace()
   static func load(_ url: URL, _ legacy: Show, _ override: Show? = nil) throws -> Recording {
@@ -306,11 +316,18 @@ struct Recording {
           r.khz = o["khz"] as? Int ?? r.spec.khz
           try check(receiveBand(r.khz))
           r.profile = o["profile"] as? String ?? ""
-          reader = Pulses(r.spec, r.profile)
+          r.rawOnly = override == nil && o["capture"] as? String == "unknown_lightstick"
+          reader = Pulses(r.spec, r.profile, rawOnly: r.rawOnly)
         }
         if model == "MobileRF-observation", o["event"] as? String == "light_off",
            let ms = o["t_ms"] as? Int, (0...604800000).contains(ms), r.lightOff.count < 1000 {
           r.lightOff.append(ms)
+        }
+        if model == "MobileRF-observation", let ms = o["t_ms"] as? Int,
+           (0...604800000).contains(ms), r.observations.count < 1000, let value = o["value"] as? String {
+          let time = "\(Double(ms)/1000) 秒 · "
+          if o["event"] as? String == "color" && colorChoices.contains(value) { r.observations.append(time + value) }
+          if o["event"] as? String == "nearby" && neighborChoices.contains(value) { r.observations.append(time + "周围" + value) }
         }
         if let loss = o["lost_edges"] as? Int { reader.trace.loss = loss }
         if let b = o["p"] as? String, let at = o["t_ms"] as? Int {
@@ -331,7 +348,7 @@ struct Recording {
             }
           }
         }
-        guard override == nil, ["MobileRF-frame", "Lightstick-PWM81"].contains(model) else {
+        guard !r.rawOnly, override == nil, ["MobileRF-frame", "Lightstick-PWM81"].contains(model) else {
           continue
         }
         let h = (o["hex"] as? String ?? "").uppercased()
