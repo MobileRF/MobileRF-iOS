@@ -1,6 +1,22 @@
 import XCTest
 
 final class Offline: XCTestCase {
+  func testGuide() {
+    let app = XCUIApplication()
+    app.launch()
+    let wait = app.buttons["还没亮"]
+    XCTAssertTrue(wait.waitForExistence(timeout: 6))
+    wait.tap()
+    app.buttons["现在亮了"].tap()
+    XCTAssertTrue(app.buttons["选择接收器"].waitForExistence(timeout: 3))
+    app.buttons["返回上一步"].tap()
+    app.buttons["不确定，先试试"].tap()
+    app.buttons["手动接收"].tap()
+    XCTAssertTrue(app.textFields.firstMatch.waitForExistence(timeout: 3))
+    app.buttons["荧光棒向导"].tap()
+    XCTAssertTrue(app.buttons["选择接收器"].exists)
+  }
+
   func testPreview() throws {
     let app = XCUIApplication()
     app.launch()

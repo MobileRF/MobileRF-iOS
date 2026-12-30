@@ -115,6 +115,38 @@ final class Compatibility: XCTestCase {
     XCTAssertEqual(try Recording.load(c.url, base, base).trace.readings, live.readings)
   }
 
+  func testGuide() throws {
+    let show = try Show.parse(String(contentsOf: asset("dongguan", "json"), encoding: .utf8))
+    let plan = GuideTune.plan(show)
+    XCTAssertEqual(plan.first, GuideTune(show.khz, show.profile))
+    XCTAssertEqual(plan.count, 6)
+    var trace = Trace()
+    trace.edges = 5000
+    trace.frames = 2
+    XCTAssertFalse(trace.hasLights)
+    trace.frames += 1
+    XCTAssertTrue(trace.hasLights)
+    // Three identical valid frames suffice, even at a steady colour.
+    let hex = try show.encode([0xff0000,0xff0000,0xff0000,0xff0000])
+    var packet: Bytes = [80,0,0,180]
+    for _ in 0..<3 {
+      for bit in try binary(hex) {
+        let pair = show.pairs[Int(bit)]
+        packet += le(32768 + pair[0], 2) + le(pair[1], 2)
+      }
+      packet += le(32768 + 286, 2) + le(890, 2)
+    }
+    let reader = Pulses(show)
+    _ = try reader.block(packet, 110000)
+    XCTAssertTrue(reader.trace.hasLights)
+    XCTAssertEqual(reader.trace.hex, hex)
+    let session = CaptureGuide(0, documents)
+    XCTAssertFalse(session.expired(50))
+    XCTAssertFalse(session.expired(69.99))
+    XCTAssertTrue(session.expired(70))
+    XCTAssertEqual(session.seconds, 0)
+  }
+
   func testArchive() throws {
     let base = try Show.parse(String(contentsOf: asset("dongguan", "json"), encoding: .utf8))
     let h = try base.encode([0xff00, 0, 0, 0])
@@ -128,11 +160,16 @@ final class Compatibility: XCTestCase {
     let path = c.url
     defer { try? FileManager.default.removeItem(at: path) }
     _ = try c.push(data, clockTime)
+    try c.markLightOff(c.origin + 1.5)
     try c.lost(8)
     try c.file.close()
+    let rows = try String(contentsOf: path, encoding: .utf8).split(separator: "\n")
+    let mark = try object(String(try XCTUnwrap(rows.first { $0.contains("light_off") })))
+    XCTAssertEqual(mark["t_ms"] as? Int, 1500)
     let r = try Recording.load(path, base)
     XCTAssertEqual(r.marks.first?.hex, h)
     XCTAssertEqual(r.trace.loss, 8)
+    XCTAssertEqual(r.lightOff, [1500])
     XCTAssertEqual(try Recording.load(path, base, base).marks.first?.hex, h)
   }
   func testStageAndStorage() throws {

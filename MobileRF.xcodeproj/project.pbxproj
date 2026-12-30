@@ -162,6 +162,7 @@
 		6B000E48D11F106C9380C095 /* rainpoint_hcs012arf.c in Sources */ = {isa = PBXBuildFile; fileRef = 538A308BD2CD4A96BBFF8366 /* rainpoint_hcs012arf.c */; };
 		6B2A5D35DB111F930F438E2E /* watts_thermostat.c in Sources */ = {isa = PBXBuildFile; fileRef = 9DC8196D2C55E1C612E18128 /* watts_thermostat.c */; };
 		6BA27637C64DFE6199EB5271 /* interlogix.c in Sources */ = {isa = PBXBuildFile; fileRef = 94210668F8231150EF5BF1A1 /* interlogix.c */; };
+		6C42F8806C7153CC5644D5D5 /* Guide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56B54971B9635F691719191C /* Guide.swift */; };
 		6C7E4BA87E0682A04DB81836 /* cotech_36_7959.c in Sources */ = {isa = PBXBuildFile; fileRef = 3A99786BA099618DFDE2921C /* cotech_36_7959.c */; };
 		6C9F3017EF950A339FA0291A /* scmplus.c in Sources */ = {isa = PBXBuildFile; fileRef = EFCF1E9B6ABC1BBF6B63755B /* scmplus.c */; };
 		6CDDC58EE802345A66BFAB91 /* Offline.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B61E858CC327AA4510574F1 /* Offline.swift */; };
@@ -490,6 +491,7 @@
 		54ED760939D2913974CE64D7 /* netatmo_thw.c */ = {isa = PBXFileReference; includeInIndex = 1; name = netatmo_thw.c; path = rtl433/netatmo_thw.c; sourceTree = "<group>"; };
 		5512A9FDEE6FAF6894CEED19 /* bresser_garden.c */ = {isa = PBXFileReference; includeInIndex = 1; name = bresser_garden.c; path = rtl433/bresser_garden.c; sourceTree = "<group>"; };
 		55D0E231482FA5FBBCB1598B /* proflame2.c */ = {isa = PBXFileReference; includeInIndex = 1; name = proflame2.c; path = rtl433/proflame2.c; sourceTree = "<group>"; };
+		56B54971B9635F691719191C /* Guide.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Guide.swift; sourceTree = "<group>"; };
 		58752A09EDD4BCBD21E1C540 /* maverick_xr50.c */ = {isa = PBXFileReference; includeInIndex = 1; name = maverick_xr50.c; path = rtl433/maverick_xr50.c; sourceTree = "<group>"; };
 		58F5CD7DF030E950389B68EB /* lacrosse_wr1.c */ = {isa = PBXFileReference; includeInIndex = 1; name = lacrosse_wr1.c; path = rtl433/lacrosse_wr1.c; sourceTree = "<group>"; };
 		5BF7CDF1F3B9E6AE241D4DDD /* bresser_leakage.c */ = {isa = PBXFileReference; includeInIndex = 1; name = bresser_leakage.c; path = rtl433/bresser_leakage.c; sourceTree = "<group>"; };
@@ -1087,6 +1089,7 @@
 				BABFDF768400063F2FAE286D /* Stage.swift */,
 				CDF7CF71C917DD0989F3C81E /* Upgrade.swift */,
 				CE3A9E0CA263970ACE01BB45 /* Assets.xcassets */,
+				56B54971B9635F691719191C /* Guide.swift */,
 			);
 			name = MobileRF;
 			path = MobileRF;
@@ -1603,6 +1606,7 @@
 				4C54C92752C143D83AB47B92 /* x10_rf.c in Sources */,
 				199E3E84499422F9F53B54CC /* x10_sec.c in Sources */,
 				7669BB39A65315A543327A6B /* yale_hsa.c in Sources */,
+				6C42F8806C7153CC5644D5D5 /* Guide.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1804,9 +1808,8 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_OBJC_WEAK = NO;
-				CURRENT_PROJECT_VERSION = 4;
+				CURRENT_PROJECT_VERSION = 5;
 				GENERATE_INFOPLIST_FILE = YES;
-				OTHER_CFLAGS = "$(inherited) -Wno-documentation-deprecated-sync";
 				HEADER_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(SRCROOT)/Decoder/rtl433/include",
@@ -1819,7 +1822,11 @@
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortraitUpsideDown";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 0.5.0;
+				MARKETING_VERSION = 0.5.1;
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-Wno-documentation-deprecated-sync",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = org.mobilerf.ios;
 				SDKROOT = iphoneos;
 				SWIFT_OBJC_BRIDGING_HEADER = Decoder/decoder_bridge.h;
@@ -1834,9 +1841,8 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_OBJC_WEAK = NO;
-				CURRENT_PROJECT_VERSION = 4;
+				CURRENT_PROJECT_VERSION = 5;
 				GENERATE_INFOPLIST_FILE = YES;
-				OTHER_CFLAGS = "$(inherited) -Wno-documentation-deprecated-sync";
 				HEADER_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(SRCROOT)/Decoder/rtl433/include",
@@ -1849,7 +1855,11 @@
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortraitUpsideDown";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 0.5.0;
+				MARKETING_VERSION = 0.5.1;
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-Wno-documentation-deprecated-sync",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = org.mobilerf.ios;
 				SDKROOT = iphoneos;
 				SWIFT_OBJC_BRIDGING_HEADER = Decoder/decoder_bridge.h;

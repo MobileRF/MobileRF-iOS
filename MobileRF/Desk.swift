@@ -52,7 +52,7 @@ struct Root: View {
         VStack(alignment: .leading, spacing: 4) {
           Label("MobileRF", systemImage: "waveform").font(.title2.bold())
           Text(r.status).font(.caption).foregroundStyle(r.busy ? mint : .secondary)
-          if r.mode == 1 { Text("RSSI  \(r.dbm) dBm").font(.caption.monospacedDigit()) }
+          if r.mode == 1 && !r.guided { Text("RSSI  \(r.dbm) dBm").font(.caption.monospacedDigit()) }
         }
         Spacer()
         if r.mode != 0 {
@@ -73,7 +73,7 @@ struct Root: View {
           .font(.subheadline).padding(.bottom, 6)
       }
       TabView(selection: Binding(get: { tab }, set: { if !r.busy { tab = $0 } })) {
-        Receiver(r: r).tabItem { Label("接收", systemImage: "waveform.path.ecg") }.tag(0)
+        Receiver(r: r, connect: { devices = true }).tabItem { Label("接收", systemImage: "waveform.path.ecg") }.tag(0)
         Lights(r: r, book: r.book).id(r.book.event.raw).tabItem {
           Label("灯控", systemImage: "lightbulb.led.fill")
         }.tag(1)
@@ -187,6 +187,7 @@ struct Devices: View {
       r.stopScan()
       resetDownload()
     }
+    .onChange(of: r.ready) { _, ready in if ready && r.guided && r.guideReady { dismiss() } }
     .onChange(of: r.selected?.id) { _, _ in resetDownload() }
     .interactiveDismissDisabled(r.busy)
     .fileImporter(isPresented: $importing, allowedContentTypes: [.data]) { result in
@@ -324,7 +325,20 @@ struct Readings: View {
 }
 struct Receiver: View {
   @Bindable var r: Radio
+  let connect: () -> Void
   var body: some View {
+    VStack(spacing: 0) {
+      if !r.busy {
+        Picker("接收方式", selection: $r.guided) {
+          Text("荧光棒向导").tag(true)
+          Text("手动接收").tag(false)
+        }.pickerStyle(.segmented).padding(.horizontal)
+      }
+      if r.guided { GuidedReceiver(r: r, connect: connect) }
+      else { manual }
+    }
+  }
+  private var manual: some View {
     Form {
       Scope(trace: r.trace).listRowInsets(EdgeInsets()).listRowBackground(Color.clear)
       if r.trace.edges > 0 { Readings(trace: r.trace) }

@@ -257,6 +257,11 @@ final class Capture {
     last = at
     return reader.trace
   }
+  var writeFailed = false
+  func markLightOff(_ now: Double) throws {
+    let row: JSON = ["model": "MobileRF-observation", "event": "light_off", "t_ms": Int((now - origin)*1000)]
+    try file.write(contentsOf: Data((try json(row) + "\n").utf8))
+  }
   func lost(_ n: Int) throws {
     if n > reader.trace.loss {
       reader.trace.loss = n
@@ -265,6 +270,7 @@ final class Capture {
   }
 }
 struct Recording {
+  var lightOff = [Int]()
   var spec: Show, khz: Int, profile = "", marks = [Mark](), windows = [(Int, Trace)](),
     trace = Trace()
   static func load(_ url: URL, _ legacy: Show, _ override: Show? = nil) throws -> Recording {
@@ -301,6 +307,10 @@ struct Recording {
           try check(receiveBand(r.khz))
           r.profile = o["profile"] as? String ?? ""
           reader = Pulses(r.spec, r.profile)
+        }
+        if model == "MobileRF-observation", o["event"] as? String == "light_off",
+           let ms = o["t_ms"] as? Int, (0...604800000).contains(ms), r.lightOff.count < 1000 {
+          r.lightOff.append(ms)
         }
         if let loss = o["lost_edges"] as? Int { reader.trace.loss = loss }
         if let b = o["p"] as? String, let at = o["t_ms"] as? Int {
@@ -342,7 +352,7 @@ struct Recording {
     }
     reader.sensors()
     r.trace = reader.trace
-    try check(!r.marks.isEmpty || !r.windows.isEmpty, "没有可读取的帧或脉冲")
+    try check(header || !r.marks.isEmpty || !r.windows.isEmpty, "没有可读取的帧或脉冲")
     return r
   }
 }

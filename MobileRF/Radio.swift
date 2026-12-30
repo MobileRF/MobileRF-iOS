@@ -177,6 +177,10 @@ struct Board: Identifiable {
   var dbm = -127
   var loss = 0
   var profile = 0
+  var guided = true
+  var guideReady = false
+  var waitLights = false
+  var guide: CaptureGuide?
   var gate = -92
   var frequency = ""
   var power = 0
@@ -211,6 +215,9 @@ struct Board: Identifiable {
     RunLoop.main.add(timer, forMode: .common)
   }
   func sync() {
+    guide = nil
+    guideReady = false
+    waitLights = false
     frequency = String(Double(book.show.khz) / 1000)
     profile = book.show.profile
     trace = Trace()
@@ -378,15 +385,18 @@ struct Board: Identifiable {
   private func finish(_ reason: String) {
     if let c = capture {
       capture = nil
+      let session = guide
       worker.async {
         do {
           c.reader.sensors()
           try c.file.close()
           DispatchQueue.main.async {
             if self.capture == nil { self.trace = c.reader.trace }
+            if c.writeFailed { session?.failed = true }
+            else { session?.result = c.reader.trace }
             self.revision += 1
           }
-        } catch { DispatchQueue.main.async { self.status = error.localizedDescription } }
+        } catch { DispatchQueue.main.async { session?.failed = true; self.status = error.localizedDescription } }
       }
     }
     mode = 0
@@ -402,15 +412,29 @@ struct Board: Identifiable {
     status = "等待设备响应"
     write(data)
   }
-  func receive() {
+  func markLightOff() {
+    guard let capture, let guide, mode == 1, !ending else { return }
+    guide.marks += 1
+    let now = clockTime
+    store(capture) {
+      try capture.markLightOff(now)
+      return nil
+    }
+  }
+  func receive(attempt: Int? = nil) {
     guard ready && !busy && !pending else { return }
     do {
-      let f = try dial(frequency, receive: true)
+      let preset = attempt.map { GuideTune.plan(book.show)[$0] }
+      let f = try preset?.khz ?? dial(frequency, receive: true)
+      let rxProfile = preset?.profile ?? profile
+      let threshold = preset == nil ? gate : -92
       try check((387000...464000).contains(f) || versionCode(version) >= 500,
                 "请先升级至随 App 提供的固件 0.5.0 或更新版本")
-      capture = try Capture(book.show, f, profile, gate)
+      let c = try Capture(book.show, f, rxProfile, threshold)
+      capture = c
+      guide = attempt.map { CaptureGuide($0, c.url) }
       trace = Trace()
-      begin([82] + le(f) + [UInt8(profile), UInt8(truncatingIfNeeded: gate)])
+      begin([82] + le(f) + [UInt8(rxProfile), UInt8(truncatingIfNeeded: threshold)])
     } catch { status = error.localizedDescription }
   }
   func colors() -> [Int] {
@@ -442,6 +466,7 @@ struct Board: Identifiable {
     backlog += 1
     worker.async {
       let result = Result { try action() }
+      if case .failure = result { c.writeFailed = true }
       DispatchQueue.main.async {
         self.backlog -= 1
         guard c === self.capture else { return }
@@ -536,6 +561,7 @@ struct Board: Identifiable {
       peer.readRSSI()
       lastSignal = now
     }
+    if mode == 1 && !ending && capture != nil && guide?.expired(now) == true { stop() }
     guard !ending && !pending && mode == 2 && !command, let spec = sending else { return }
     do {
       let next: String
