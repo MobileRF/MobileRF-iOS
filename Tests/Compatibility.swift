@@ -117,11 +117,12 @@ final class Compatibility: XCTestCase {
 
   func testContinuousUnknownStream() throws {
     let base = try Show.parse(String(contentsOf: asset("dongguan", "json"), encoding: .utf8))
-    let lock = try SignalLock([76,0,159,6,0,1,164,208])
+    let lock = try SignalLock([76,0,159,6,0,1,218,236,18])
     let c = try Capture(base, lock.khz, lock.profile, lock.gate, lock: lock, lightState: "on")
     defer { try? FileManager.default.removeItem(at: c.url) }
     // 25 fps, 20 s, 80 bits per frame with changing data and no gap.
     for seq in 0..<2000 {
+      if seq == 1000 { try c.attenuation(c.origin + 10, 6, -67) }
       var block: Bytes = [80] + le(seq, 2) + [208]
       for j in 0..<20 {
         let k = 7 + 20 * seq + j
@@ -132,6 +133,9 @@ final class Compatibility: XCTestCase {
     }
     try c.file.close()
     let sample = try Recording.load(c.url, base)
+    let rows = try String(contentsOf: c.url, encoding: .utf8).split(separator: "\n")
+    XCTAssertEqual(try object(String(rows[0]))["attenuation_db"] as? Int, 18)
+    XCTAssertEqual(try object(String(rows[1001]))["attenuation_db"] as? Int, 6)
     XCTAssertEqual(sample.trace.edges, 80000)
     XCTAssertEqual(sample.trace.frames, 0)
     XCTAssertEqual(sample.trace.gaps, 0)
@@ -139,9 +143,11 @@ final class Compatibility: XCTestCase {
 
   func testGuide() throws {
     let show = try Show.parse(String(contentsOf: asset("dongguan", "json"), encoding: .utf8))
-    let lock = try SignalLock([76,0,159,6,0,0,164,208])
+    let lock = try SignalLock([76,0,159,6,0,1,190,208,0])
     XCTAssertEqual(lock.khz, 433920)
-    XCTAssertThrowsError(try SignalLock([76,0,159,6,0,9,164,208]))
+    XCTAssertThrowsError(try SignalLock([76,0,159,6,0,9,190,208,0]))
+    XCTAssertThrowsError(try SignalLock([76,0,159,6,0,0,190,208,0]))
+    XCTAssertThrowsError(try SignalLock([76,0,159,6,0,1,190,208,7]))
     XCTAssertThrowsError(try SignalLock([76]))
     // Three identical valid frames suffice, even at a steady colour.
     let hex = try show.encode([0xff0000,0xff0000,0xff0000,0xff0000])
@@ -220,7 +226,7 @@ final class Compatibility: XCTestCase {
   }
   func testOTA() throws {
     let image = try Firmware(asset("mobilerf", "bin"))
-    XCTAssertEqual(versionCode(image.version), 600)
+    XCTAssertEqual(versionCode(image.version), 601)
     var u = Upgrade(image: image)
     XCTAssertEqual(try u.next(182).count, 37)
     try u.ack([75, 79, 0] + le(65536))

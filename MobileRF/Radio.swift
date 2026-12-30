@@ -181,7 +181,7 @@ struct Board: Identifiable {
   var searching = false
   var searchError = ""
   var lightState = "unsure"
-  var scanSupported: Bool { versionCode(version) >= 600 }
+  var scanSupported: Bool { versionCode(version) >= 601 }
   var guideReady = false
   var waitLights = false
   var guide: CaptureGuide?
@@ -437,7 +437,7 @@ struct Board: Identifiable {
     guide = nil
     searchError = ""
     searching = true
-    begin([65])
+    begin([65,1])
   }
   private func locked(_ b: Bytes) {
     guard searching && !ending else { return }
@@ -510,6 +510,13 @@ struct Board: Identifiable {
     guard p === peer, let data = c.value, error == nil else { return }
     let b = Bytes(data)
     let now = clockTime
+    if b.first == 74, b.count == 3, guide != nil, let capture, [0,6,12,18].contains(b[1]) {
+      store(capture) {
+        try capture.attenuation(now, Int(b[1]), Int(Int8(bitPattern: b[2])))
+        return nil
+      }
+      return
+    }
     if b.first == 76 { locked(b); return }
     if b.first == 75, upgrade != nil {
       do {

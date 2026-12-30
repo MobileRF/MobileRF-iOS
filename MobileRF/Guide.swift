@@ -4,15 +4,16 @@ let colorChoices = ["红","橙","黄","绿","蓝","紫","粉","白","其他"]
 let neighborChoices = ["相同","不同","看不清"]
 
 struct SignalLock {
-  let khz: Int, profile: Int, gate: Int, dbm: Int
+  let khz: Int, profile: Int, gate: Int, dbm: Int, attenuation: Int
   init(_ packet: Bytes) throws {
-    try check(packet.count == 8 && packet[0] == 76)
+    try check(packet.count == 9 && packet[0] == 76)
     khz = packet.number(1)
     profile = Int(packet[5])
     gate = Int(Int8(bitPattern: packet[6]))
     dbm = Int(Int8(bitPattern: packet[7]))
-    try check(receiveBand(khz) && profiles.indices.contains(profile)
-              && (-115 ... -82).contains(gate) && (-92 ... 0).contains(dbm))
+    attenuation = Int(packet[8])
+    try check(receiveBand(khz) && (1...3).contains(profile) && [0,6,12,18].contains(attenuation)
+              && (-92 ... -18).contains(gate) && (-92 ... 0).contains(dbm))
   }
 }
 
@@ -72,7 +73,7 @@ struct GuidedReceiver: View {
     guard let g else {
       if !r.guideReady { return "只要现场控制的荧光棒亮着就能录，一直亮同一种颜色也可以。" }
       if !r.ready { return "给接收器通电，打开手机蓝牙，选择自己的设备。首次配对请核对数字并短按接收器上的 BOOT 键。" }
-      if !r.scanSupported { return "自动搜索需要固件 0.6.0 或更新版本。请在我的设备里选择使用内置固件。" }
+      if !r.scanSupported { return "自动搜索需要固件 0.6.1 或更新版本。请在我的设备里选择使用内置固件。" }
       return "请让天线保持无遮挡。收到数据后会自动录制 20 秒。"
     }
     if g.failed { return "请检查剩余空间和连接状态，再试一次。" }

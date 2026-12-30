@@ -239,6 +239,8 @@ final class Capture {
       header["capture"] = "unknown_lightstick"
       header["light_state"] = lightState
       header["scan_dbm"] = lock.dbm
+      header["attenuation_db"] = lock.attenuation
+      header["gate_scope"] = "acquisition"
     } else { header["protocol"] = try object(spec.raw) }
     try (json(header) + "\n").write(to: url, atomically: true, encoding: .utf8)
     file = try FileHandle(forWritingTo: url)
@@ -266,6 +268,11 @@ final class Capture {
     return reader.trace
   }
   var writeFailed = false
+  func attenuation(_ now: Double, _ db: Int, _ previousRSSI: Int) throws {
+    let row: JSON = ["model": "MobileRF-gain", "attenuation_db": db, "before_dbm": previousRSSI,
+                     "t_ms": Int((now - origin)*1000)]
+    try file.write(contentsOf: Data((try json(row) + "\n").utf8))
+  }
   func observe(_ now: Double, _ event: String, _ value: String = "") throws {
     let row: JSON = ["model": "MobileRF-observation", "event": event, "value": value, "t_ms": Int((now - origin)*1000)]
     try file.write(contentsOf: Data((try json(row) + "\n").utf8))

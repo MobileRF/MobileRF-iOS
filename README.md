@@ -6,9 +6,13 @@ SwiftUI 原生应用，支持 iOS / iPadOS 17 及以上。使用 CoreBluetooth �
 
 ## 荧光棒向导
 
-向导用于未知协议的连续灯控信号。接收器需固件 0.6.0 或更新版本。连接后点「亮着，开始搜索」。荧光棒常亮同一种颜色也可以。请保持前台，天线不要遮挡。
+向导用于未知协议的连续灯控信号。接收器需固件 0.6.1 或更新版本。连接后点「亮着，开始搜索」。荧光棒常亮同一种颜色也可以。请保持前台，天线不要遮挡。
 
-接收器每隔 100 kHz 扫描三个频段，按 RSSI 从强到弱尝试四种解调配置。沿用默认 −92 dBm 门限，检测到解调后的高低电平即连续录制 20 秒。可从数据流中间开始，不检查帧长、内容、重复、帧间间隔或协议。无线干扰也可能被录入，接收到数据无法证明来源。可提前结束、分享或重新搜索。
+接收器每隔 100 kHz 扫描三个频段，候选峰最低 −92 dBm。从最强频点开始，依次尝试 OOK 38.4、2-FSK、GFSK。OOK 9.6 仅留给手动接收。锁定门限按当前频点的扫描强度减 18 dB、最低 −92 dBm 设定。满足门限且解调出高低电平就连续录制 20 秒，不检查帧长、内容、重复或帧间间隔。无线干扰也可能被录入。
+
+自动录制期间，接收器每 100 ms 根据估计输入峰值调节 0、6、12、18 dB 衰减。锁定后不按信号强度或脉宽丢弃原始脉冲。手动接收仍使用手动门限。硬件时间分辨率、计时上限和 BLE 吞吐限制仍然存在。
+
+向导的 JSONL 头使用 gate_scope=acquisition 表示 gate_dbm 仅用于锁定。attenuation_db 为初始衰减，后续 MobileRF-gain 行记录档位变化、新衰减、切换前测得的 before_dbm 和手机收到通知的 t_ms。
 
 录制时可点选实际颜色、周围是否同色或熄灯。原始 JSONL 头标记 capture=unknown_lightstick，记录频点、解调配置、门限、扫描强度及 light_state，不附带场次协议。MobileRF-observation 的 event 为 color、nearby 或 light_off，t_ms 是从录制开始到点击的毫秒数。打开档案可查看标记；仅在手动重新解码时应用所选场次。
 
@@ -51,4 +55,4 @@ xcodebuild build -project MobileRF.xcodeproj -scheme MobileRF -configuration Rel
 
 代码依照 [GPL-2.0-or-later](LICENSE) 发布。灯控功能源自 [PlutoDroid](https://github.com/RightFS/PlutoDroid)。
 
-随 App 提供的 mobilerf.bin 来自 MobileRF-Firmware 0.6.0（5409dc9）。开发自己的分支时，请使用自己的签名密钥和更新地址。
+随 App 提供的 mobilerf.bin 来自 MobileRF-Firmware 0.6.1（481f2de）。开发自己的分支时，请使用自己的签名密钥和更新地址。
